@@ -118,7 +118,7 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill r" aria-label="Security scans + dependency advisories: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 26 open advisories (OSV.dev): 1 critical, 2 high, 9 moderate, 5 low, 9 unknown</div></div>
+    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 26 open advisories (OSV.dev): 1 critical, 2 high, 10 moderate, 5 low, 8 unknown</div></div>
    </div>
    <div class="check">
     <span class="pill r" aria-label="Updates merged promptly: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
@@ -262,6 +262,12 @@ footer a{color:var(--muted)}
      <td data-h="Summary">filelock: WindowsFileLock ignores mode: a 0o600 lock file and the ReadWriteLock database inherit the directory ACL</td>
     </tr>
     <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8wcq-xq25-7fhm" target="_blank" rel="noopener">GHSA-8wcq-xq25-7fhm</a></td>
+     <td data-h="Package">cookie 0.18.2</td>
+     <td data-h="Severity">moderate</td>
+     <td data-h="Summary">cookie: Private cookie nonces can repeat in processes that fork</td>
+    </tr>
+    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-c8m5-c952-6cm4" target="_blank" rel="noopener">GHSA-c8m5-c952-6cm4</a></td>
      <td data-h="Package">rustls 0.23.45</td>
      <td data-h="Severity">moderate</td>
@@ -375,12 +381,6 @@ footer a{color:var(--muted)}
      <td data-h="Severity">unknown</td>
      <td data-h="Summary">Stack overflow in `Url::origin()` on nested `blob:` URLs</td>
     </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0594" target="_blank" rel="noopener">RUSTSEC-2026-0594</a></td>
-     <td data-h="Package">cookie 0.18.2</td>
-     <td data-h="Severity">unknown</td>
-     <td data-h="Summary">Private cookie nonces can repeat in processes that fork</td>
-    </tr>
    </tbody>
   </table>
   <p style="margin:var(--s-3) 0 0;color:var(--muted);font-size:0.75rem">
@@ -488,7 +488,7 @@ footer a{color:var(--muted)}
 </div>
 
 <footer>
- Generated 2026-12-01 16:28 UTC
+ Generated 2026-12-01 20:25 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>
