@@ -22,7 +22,48 @@
       "workflow_run_url": "https://github.com/273v/kaos-mcp/actions/runs/35880882271",
       "head_sha": "d02ead86168ce46a7ad335aa44fd4ff42db7f432",
       "run_completed_at": "2026-09-23T15:21:26Z",
-      "matrix": [],
+      "matrix": [
+        {
+          "name": "test (linux-x64 / Python 3.15)",
+          "conclusion": "success",
+          "status": "completed",
+          "started_at": "2026-11-30T05:20:57Z",
+          "completed_at": "2026-11-30T05:22:26Z",
+          "duration_seconds": 89
+        },
+        {
+          "name": "test (linux-x64 / Python 3.14)",
+          "conclusion": "success",
+          "status": "completed",
+          "started_at": "2026-11-30T05:20:57Z",
+          "completed_at": "2026-11-30T05:21:15Z",
+          "duration_seconds": 18
+        },
+        {
+          "name": "test (macos-arm64 / Python 3.13)",
+          "conclusion": "cancelled",
+          "status": "completed",
+          "started_at": "2026-11-30T05:20:55Z",
+          "completed_at": "2026-11-30T05:20:56Z",
+          "duration_seconds": 1
+        },
+        {
+          "name": "test (windows-x64 / Python 3.13)",
+          "conclusion": "success",
+          "status": "completed",
+          "started_at": "2026-11-30T05:20:57Z",
+          "completed_at": "2026-11-30T05:21:44Z",
+          "duration_seconds": 47
+        },
+        {
+          "name": "test (linux-x64 / Python 3.14t)",
+          "conclusion": "success",
+          "status": "completed",
+          "started_at": "2026-11-30T05:20:57Z",
+          "completed_at": "2026-11-30T05:21:12Z",
+          "duration_seconds": 15
+        }
+      ],
       "compat_conclusion": "cancelled",
       "compat_run_url": "https://github.com/273v/kaos-mcp/actions/runs/46358973528",
       "compat_completed_at": "2026-11-30T05:22:27Z",
@@ -86,7 +127,7 @@
     },
     "freshness": {
       "days_since_last_commit": 71,
-      "days_since_last_release": 71,
+      "days_since_last_release": 72,
       "days_since_last_security_scan": 71
     },
     "supply_chain": {
@@ -196,7 +237,7 @@
         "NOTICE"
       ],
       "releases_90d": 2,
-      "median_pr_age_days": 38.142,
+      "median_pr_age_days": 38.29,
       "open_pr_count": 3,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 621,
