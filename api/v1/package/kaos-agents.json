@@ -251,7 +251,7 @@
         "NOTICE"
       ],
       "releases_90d": 1,
-      "median_pr_age_days": 26.352,
+      "median_pr_age_days": 26.519,
       "open_pr_count": 2,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 172,
@@ -902,6 +902,19 @@
           "url": "https://osv.dev/vulnerability/GHSA-xvh5-g6gv-559v"
         },
         {
+          "id": "GHSA-22wc-j8c9-7gxg",
+          "aliases": [
+            "CVE-2026-144395"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "moderate",
+          "informational": null,
+          "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+          "url": "https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg"
+        },
+        {
           "id": "GHSA-24rc-8hj2-v98c",
           "aliases": [
             "BIT-pillow-2026-96638",
@@ -1140,6 +1153,19 @@
           "url": "https://osv.dev/vulnerability/GHSA-9c4x-gm8v-wgc4"
         },
         {
+          "id": "GHSA-c7vg-7rqj-fjhq",
+          "aliases": [
+            "CVE-2026-144340"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "moderate",
+          "informational": null,
+          "summary": "filelock: Untrusted lock waits can stall release of private async locks",
+          "url": "https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq"
+        },
+        {
           "id": "GHSA-cwqr-hh33-gh44",
           "aliases": [
             "CVE-2026-112915"
@@ -1151,6 +1177,19 @@
           "informational": null,
           "summary": "filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout",
           "url": "https://osv.dev/vulnerability/GHSA-cwqr-hh33-gh44"
+        },
+        {
+          "id": "GHSA-cx2x-xp53-fq3w",
+          "aliases": [
+            "CVE-2026-144335"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "moderate",
+          "informational": null,
+          "summary": "filelock: Failed async lock construction disables fork resets for other locks",
+          "url": "https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w"
         },
         {
           "id": "GHSA-f9xw-jh8m-3mwq",
@@ -1192,6 +1231,19 @@
           "informational": null,
           "summary": "filelock: SoftReadWriteLock holder refresh writes through a hard link and hangs on a named pipe that another local user renames over its record",
           "url": "https://osv.dev/vulnerability/GHSA-fj95-fr6c-h845"
+        },
+        {
+          "id": "GHSA-fmp2-7mgr-gp5h",
+          "aliases": [
+            "CVE-2026-144334"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "moderate",
+          "informational": null,
+          "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+          "url": "https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h"
         },
         {
           "id": "GHSA-fq56-3cx3-fjxp",
@@ -1372,6 +1424,19 @@
           "url": "https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8"
         },
         {
+          "id": "GHSA-386w-3w6q-9c53",
+          "aliases": [
+            "CVE-2026-144405"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+          "url": "https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53"
+        },
+        {
           "id": "GHSA-567q-5qvw-pf92",
           "aliases": [
             "CVE-2026-112907"
@@ -1383,6 +1448,97 @@
           "informational": null,
           "summary": "filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break",
           "url": "https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92"
+        },
+        {
+          "id": "GHSA-57mc-wxv7-332q",
+          "aliases": [
+            "CVE-2026-144339"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Read-handle oplock stalls unrelated async tasks on Windows",
+          "url": "https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q"
+        },
+        {
+          "id": "GHSA-5qxg-3g64-7g62",
+          "aliases": [
+            "CVE-2026-144338"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+          "url": "https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62"
+        },
+        {
+          "id": "GHSA-6hxh-7x44-pwfg",
+          "aliases": [
+            "CVE-2026-144389"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+          "url": "https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg"
+        },
+        {
+          "id": "GHSA-6w8w-m5rc-xhvp",
+          "aliases": [
+            "CVE-2026-144403"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+          "url": "https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp"
+        },
+        {
+          "id": "GHSA-7mx6-8qvh-pvc4",
+          "aliases": [
+            "CVE-2026-144382"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+          "url": "https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4"
+        },
+        {
+          "id": "GHSA-8f2v-28m2-26xx",
+          "aliases": [
+            "CVE-2026-144388"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+          "url": "https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx"
+        },
+        {
+          "id": "GHSA-8gxc-gmm5-cjc4",
+          "aliases": [
+            "CVE-2026-144383"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Failed async release can unlock under a later holder",
+          "url": "https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4"
         },
         {
           "id": "GHSA-9j6q-wvj5-jgjg",
@@ -1411,6 +1567,58 @@
           "url": "https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5"
         },
         {
+          "id": "GHSA-f37p-fqrx-f498",
+          "aliases": [
+            "CVE-2026-144392"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+          "url": "https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498"
+        },
+        {
+          "id": "GHSA-f65c-c2qh-wf3m",
+          "aliases": [
+            "CVE-2026-144333"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Planted claims delay bounded StrictSoftFileLock acquires",
+          "url": "https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m"
+        },
+        {
+          "id": "GHSA-fff3-xpx8-wvvv",
+          "aliases": [
+            "CVE-2026-144394"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+          "url": "https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv"
+        },
+        {
+          "id": "GHSA-gqj6-5294-r46r",
+          "aliases": [
+            "CVE-2026-144381"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Strict soft lock can chmod unrelated directory",
+          "url": "https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r"
+        },
+        {
           "id": "GHSA-gx76-c99x-2c96",
           "aliases": [
             "CVE-2026-111749",
@@ -1423,16 +1631,159 @@
           "informational": null,
           "summary": "AIOHTTP: Cookie from subdomain can remove Host-Only Scope from existing cookies",
           "url": "https://osv.dev/vulnerability/GHSA-gx76-c99x-2c96"
+        },
+        {
+          "id": "GHSA-h4mc-mqxc-5vrm",
+          "aliases": [
+            "CVE-2026-144384"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+          "url": "https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm"
+        },
+        {
+          "id": "GHSA-hjx8-83j4-9x3q",
+          "aliases": [
+            "CVE-2026-144353"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+          "url": "https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q"
+        },
+        {
+          "id": "GHSA-j77v-qg7h-37qr",
+          "aliases": [
+            "CVE-2026-144387"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+          "url": "https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr"
+        },
+        {
+          "id": "GHSA-jcqr-c9r9-vgjh",
+          "aliases": [
+            "CVE-2026-144342"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+          "url": "https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh"
+        },
+        {
+          "id": "GHSA-jw9g-h6rh-jp8v",
+          "aliases": [
+            "CVE-2026-144393"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+          "url": "https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v"
+        },
+        {
+          "id": "GHSA-q5j8-xrw5-8mhf",
+          "aliases": [
+            "CVE-2026-144391"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+          "url": "https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf"
+        },
+        {
+          "id": "GHSA-qg3h-xpfc-449f",
+          "aliases": [
+            "CVE-2026-144336"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Crafted lock database delays free ReadWriteLock acquisition",
+          "url": "https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f"
+        },
+        {
+          "id": "GHSA-qhq2-c99f-cqjv",
+          "aliases": [
+            "CVE-2026-144404"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+          "url": "https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv"
+        },
+        {
+          "id": "GHSA-v72p-9mx4-gh3c",
+          "aliases": [
+            "CVE-2026-144352"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+          "url": "https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c"
+        },
+        {
+          "id": "GHSA-vggp-mrgc-7g8j",
+          "aliases": [
+            "CVE-2026-144385"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+          "url": "https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j"
+        },
+        {
+          "id": "GHSA-x3f4-g3q6-f985",
+          "aliases": [
+            "CVE-2026-144386"
+          ],
+          "package": "filelock",
+          "version": "4.0.1",
+          "ecosystem": "pypi",
+          "severity": "low",
+          "informational": null,
+          "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+          "url": "https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985"
         }
       ],
       "notices": [],
       "counts": {
         "critical": 6,
         "high": 38,
-        "moderate": 34,
-        "low": 4,
+        "moderate": 38,
+        "low": 27,
         "unknown": 0,
-        "total": 82
+        "total": 109
       },
       "errors": []
     },

@@ -98,7 +98,21 @@ footer a{color:var(--muted)}
 <section aria-labelledby="changes-h">
  <h2 id="changes-h">Changes since last sweep</h2>
  <div class="card">
-  <p style="color:var(--muted);margin:0">No signal changes detected since 2026-12-04.</p>
+  <p style="margin:0 0 var(--s-2);font-size:0.8125rem;color:var(--muted);font-family:var(--mono)">
+   2026-12-04 &rarr; 2026-12-05
+  </p>
+  <ul style="margin:0;padding-left:var(--s-5)">
+    <li>
+     <span class="pill g" aria-label="advisories_open: better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>advisories_open</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      26 &rarr; 53
+     </span>
+    </li>
+  </ul>
  </div>
 </section>
 
@@ -118,7 +132,7 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill r" aria-label="Security scans + dependency advisories: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 26 open advisories (OSV.dev): 1 critical, 2 high, 10 moderate, 5 low, 8 unknown</div></div>
+    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 53 open advisories (OSV.dev): 1 critical, 2 high, 14 moderate, 28 low, 8 unknown</div></div>
    </div>
    <div class="check">
     <span class="pill r" aria-label="Updates merged promptly: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
@@ -211,7 +225,7 @@ footer a{color:var(--muted)}
  <div class="card">
   <dl class="kv">
    <dt>Open advisories</dt><dd>
-26 <span style="color:var(--muted);font-size:0.75rem">across 348 locked dependencies (OSV.dev)</span>   </dd>
+53 <span style="color:var(--muted);font-size:0.75rem">across 348 locked dependencies (OSV.dev)</span>   </dd>
    <dt>Maintenance notices</dt><dd>
 <a href="https://osv.dev/vulnerability/RUSTSEC-2024-0436" target="_blank" rel="noopener">RUSTSEC-2024-0436</a> (paste, unmaintained)    <span style="color:var(--muted);font-size:0.75rem">&middot; informational, not counted as advisories</span>
    </dd>
@@ -244,6 +258,12 @@ footer a{color:var(--muted)}
      <td data-h="Summary">filelock ReadWriteLock: SQLite reopens the lock database by name, so a planted symlink or journal file makes the lock user's process overwrite or unlink its own files</td>
     </tr>
     <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg" target="_blank" rel="noopener">GHSA-22wc-j8c9-7gxg</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">moderate</td>
+     <td data-h="Summary">filelock: ReadWriteLock can overwrite victim-owned files through a directory swap</td>
+    </tr>
+    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v" target="_blank" rel="noopener">GHSA-42vr-xj54-vc7v</a></td>
      <td data-h="Package">pyjwt 2.14.0</td>
      <td data-h="Severity">moderate</td>
@@ -268,6 +288,12 @@ footer a{color:var(--muted)}
      <td data-h="Summary">cookie: Private cookie nonces can repeat in processes that fork</td>
     </tr>
     <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq" target="_blank" rel="noopener">GHSA-c7vg-7rqj-fjhq</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">moderate</td>
+     <td data-h="Summary">filelock: Untrusted lock waits can stall release of private async locks</td>
+    </tr>
+    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-c8m5-c952-6cm4" target="_blank" rel="noopener">GHSA-c8m5-c952-6cm4</a></td>
      <td data-h="Package">rustls 0.23.45</td>
      <td data-h="Severity">moderate</td>
@@ -278,6 +304,18 @@ footer a{color:var(--muted)}
      <td data-h="Package">filelock 3.29.0</td>
      <td data-h="Severity">moderate</td>
      <td data-h="Summary">filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w" target="_blank" rel="noopener">GHSA-cx2x-xp53-fq3w</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">moderate</td>
+     <td data-h="Summary">filelock: Failed async lock construction disables fork resets for other locks</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h" target="_blank" rel="noopener">GHSA-fmp2-7mgr-gp5h</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">moderate</td>
+     <td data-h="Summary">filelock: Planted Windows path prevents private soft-lock recovery</td>
     </tr>
     <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fq56-3cx3-fjxp" target="_blank" rel="noopener">GHSA-fq56-3cx3-fjxp</a></td>
@@ -304,10 +342,58 @@ footer a{color:var(--muted)}
      <td data-h="Summary">PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion</td>
     </tr>
     <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53" target="_blank" rel="noopener">GHSA-386w-3w6q-9c53</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">FileLock on Unix lets two processes hold one lock after another user removes the lock file</td>
+    </tr>
+    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92" target="_blank" rel="noopener">GHSA-567q-5qvw-pf92</a></td>
      <td data-h="Package">filelock 3.29.0</td>
      <td data-h="Severity">low</td>
      <td data-h="Summary">filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q" target="_blank" rel="noopener">GHSA-57mc-wxv7-332q</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Read-handle oplock stalls unrelated async tasks on Windows</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62" target="_blank" rel="noopener">GHSA-5qxg-3g64-7g62</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Shared-directory entries delay read-write locks beyond timeout</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg" target="_blank" rel="noopener">GHSA-6hxh-7x44-pwfg</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp" target="_blank" rel="noopener">GHSA-6w8w-m5rc-xhvp</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Mixed strict and soft locks can overlap after foreign sentinel removal</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4" target="_blank" rel="noopener">GHSA-7mx6-8qvh-pvc4</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Linux overflow UID can admit attacker-owned lock trees</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx" target="_blank" rel="noopener">GHSA-8f2v-28m2-26xx</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Temporary-directory exhaustion can expose files through strict lock publication</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4" target="_blank" rel="noopener">GHSA-8gxc-gmm5-cjc4</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Failed async release can unlock under a later holder</td>
     </tr>
     <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5" target="_blank" rel="noopener">GHSA-9vhv-jxww-xfm5</a></td>
@@ -316,10 +402,94 @@ footer a{color:var(--muted)}
      <td data-h="Summary">filelock: ReadWriteLock on Windows acts on SQLite side files another local user places beside its database</td>
     </tr>
     <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498" target="_blank" rel="noopener">GHSA-f37p-fqrx-f498</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Read-only oplock can hold strict lock acquisition past its timeout</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m" target="_blank" rel="noopener">GHSA-f65c-c2qh-wf3m</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Planted claims delay bounded StrictSoftFileLock acquires</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv" target="_blank" rel="noopener">GHSA-fff3-xpx8-wvvv</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r" target="_blank" rel="noopener">GHSA-gqj6-5294-r46r</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Strict soft lock can chmod unrelated directory</td>
+    </tr>
+    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-h2v8-394m-p7vv" target="_blank" rel="noopener">GHSA-h2v8-394m-p7vv</a></td>
      <td data-h="Package">rustls 0.23.45</td>
      <td data-h="Severity">low</td>
      <td data-h="Summary">Rustls: Brotli certificate decompression can allocate an attacker-controlled amount of memory up to 1 GiB before authentication.</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm" target="_blank" rel="noopener">GHSA-h4mc-mqxc-5vrm</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Soft locks admit overlapping holders with a foreign procfs mount</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q" target="_blank" rel="noopener">GHSA-hjx8-83j4-9x3q</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: ReadWriteLock can delete a private file from a leftover SQLite journal</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr" target="_blank" rel="noopener">GHSA-j77v-qg7h-37qr</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: SoftReadWriteLock timeout overrun on growing generation log</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh" target="_blank" rel="noopener">GHSA-jcqr-c9r9-vgjh</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Read-only local account can stall strict lock acquisition on Windows</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v" target="_blank" rel="noopener">GHSA-jw9g-h6rh-jp8v</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf" target="_blank" rel="noopener">GHSA-q5j8-xrw5-8mhf</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Writable strict sentinel can admit a soft lock beside its holder</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f" target="_blank" rel="noopener">GHSA-qg3h-xpfc-449f</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Crafted lock database delays free ReadWriteLock acquisition</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv" target="_blank" rel="noopener">GHSA-qhq2-c99f-cqjv</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: Read-only handles can strand strict lock claims on Windows</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c" target="_blank" rel="noopener">GHSA-v72p-9mx4-gh3c</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: ReadWriteLock write holds overlap on read-only SQLite header</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j" target="_blank" rel="noopener">GHSA-vggp-mrgc-7g8j</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: ReadWriteLock write holds overlap after WAL header race</td>
     </tr>
     <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-vp88-798v-h67f" target="_blank" rel="noopener">GHSA-vp88-798v-h67f</a></td>
@@ -332,6 +502,12 @@ footer a{color:var(--muted)}
      <td data-h="Package">rustls 0.23.45</td>
      <td data-h="Severity">low</td>
      <td data-h="Summary">rustls: An unauthenticated ServerHello poisons the per-name key-exchange record, so later ClientHellos carry only a classical X25519 share</td>
+    </tr>
+    <tr>
+     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985" target="_blank" rel="noopener">GHSA-x3f4-g3q6-f985</a></td>
+     <td data-h="Package">filelock 3.29.0</td>
+     <td data-h="Severity">low</td>
+     <td data-h="Summary">filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse</td>
     </tr>
     <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0381" target="_blank" rel="noopener">RUSTSEC-2026-0381</a></td>
@@ -488,7 +664,7 @@ footer a{color:var(--muted)}
 </div>
 
 <footer>
- Generated 2026-12-05 16:18 UTC
+ Generated 2026-12-05 20:21 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>
