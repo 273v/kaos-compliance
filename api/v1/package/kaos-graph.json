@@ -139,7 +139,7 @@
     },
     "freshness": {
       "days_since_last_commit": 74,
-      "days_since_last_release": 74,
+      "days_since_last_release": 75,
       "days_since_last_security_scan": 74
     },
     "supply_chain": {
@@ -274,7 +274,7 @@
         "NOTICE"
       ],
       "releases_90d": 2,
-      "median_pr_age_days": 42.058,
+      "median_pr_age_days": 42.224,
       "open_pr_count": 3,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 766,
@@ -342,6 +342,28 @@
           "informational": null,
           "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
           "url": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449"
+        },
+        {
+          "id": "RUSTSEC-2026-0649",
+          "aliases": [],
+          "package": "serde_json",
+          "version": "1.0.151",
+          "ecosystem": "cargo",
+          "severity": "unknown",
+          "informational": null,
+          "summary": "Deserializing RawValue from Map skips JSON validation",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649"
+        },
+        {
+          "id": "RUSTSEC-2026-0650",
+          "aliases": [],
+          "package": "serde_json",
+          "version": "1.0.151",
+          "ecosystem": "cargo",
+          "severity": "unknown",
+          "informational": null,
+          "summary": "Parsing Value from untrusted input can overflow stack",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650"
         }
       ],
       "notices": [],
@@ -350,8 +372,8 @@
         "high": 0,
         "moderate": 2,
         "low": 0,
-        "unknown": 0,
-        "total": 3
+        "unknown": 2,
+        "total": 5
       },
       "errors": []
     },

@@ -297,7 +297,7 @@
         "NOTICE"
       ],
       "releases_90d": 4,
-      "median_pr_age_days": 24.205,
+      "median_pr_age_days": 24.37,
       "open_pr_count": 4,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 602,
@@ -504,6 +504,28 @@
           "informational": "unsound",
           "summary": "xattr functions mark unwritten bytes as initialized when given a zero-length buffer",
           "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0486"
+        },
+        {
+          "id": "RUSTSEC-2026-0649",
+          "aliases": [],
+          "package": "serde_json",
+          "version": "1.0.151",
+          "ecosystem": "cargo",
+          "severity": "unknown",
+          "informational": null,
+          "summary": "Deserializing RawValue from Map skips JSON validation",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649"
+        },
+        {
+          "id": "RUSTSEC-2026-0650",
+          "aliases": [],
+          "package": "serde_json",
+          "version": "1.0.151",
+          "ecosystem": "cargo",
+          "severity": "unknown",
+          "informational": null,
+          "summary": "Parsing Value from untrusted input can overflow stack",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650"
         }
       ],
       "notices": [],
@@ -512,8 +534,8 @@
         "high": 0,
         "moderate": 0,
         "low": 0,
-        "unknown": 15,
-        "total": 16
+        "unknown": 17,
+        "total": 18
       },
       "errors": []
     },
