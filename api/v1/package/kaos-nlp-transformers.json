@@ -309,7 +309,7 @@
         "NOTICE"
       ],
       "releases_90d": 2,
-      "median_pr_age_days": 15.204,
+      "median_pr_age_days": 15.373,
       "open_pr_count": 3,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 812,
@@ -1062,6 +1062,17 @@
           "informational": null,
           "summary": "Parsing Value from untrusted input can overflow stack",
           "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650"
+        },
+        {
+          "id": "RUSTSEC-2026-0659",
+          "aliases": [],
+          "package": "serde_json",
+          "version": "1.0.151",
+          "ecosystem": "cargo",
+          "severity": "unknown",
+          "informational": null,
+          "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
+          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659"
         }
       ],
       "notices": [
@@ -1082,8 +1093,8 @@
         "high": 2,
         "moderate": 14,
         "low": 28,
-        "unknown": 10,
-        "total": 55
+        "unknown": 11,
+        "total": 56
       },
       "errors": []
     },
