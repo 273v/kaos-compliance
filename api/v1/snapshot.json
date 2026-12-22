@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T00:29:42Z",
+  "generated_at": "2026-12-22T04:21:03Z",
   "generator": {
     "name": "kaos-compliance",
     "version": "0.0.1"
   },
   "heartbeat": {
-    "last_full_sweep_at": "2026-12-22T00:29:42Z",
-    "last_light_sweep_at": "2026-12-22T00:29:42Z",
-    "last_security_sweep_at": "2026-12-22T00:29:42Z",
+    "last_full_sweep_at": "2026-12-22T04:21:03Z",
+    "last_light_sweep_at": "2026-12-22T04:21:03Z",
+    "last_security_sweep_at": "2026-12-22T04:21:03Z",
     "stale_threshold_hours": 26
   },
   "modules": [
@@ -135,7 +135,7 @@
       },
       "freshness": {
         "days_since_last_commit": 89,
-        "days_since_last_release": 89,
+        "days_since_last_release": 90,
         "days_since_last_security_scan": 89
       },
       "supply_chain": {
@@ -204,10 +204,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.833,
+        "conventional_commits_rate_90d": 1.0,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 6,
-        "unique_committers_90d": 2,
+        "commits_90d": 1,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -259,11 +259,11 @@
           "LICENSE",
           "NOTICE"
         ],
-        "releases_90d": 1,
-        "median_pr_age_days": 32.195,
+        "releases_90d": 0,
+        "median_pr_age_days": 32.354,
         "open_pr_count": 2,
         "open_issue_count": 0,
-        "time_to_pypi_seconds_median": 172,
+        "time_to_pypi_seconds_median": null,
         "errors": []
       },
       "code_metrics": {
@@ -797,6 +797,19 @@
             "informational": null,
             "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
             "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528"
+          },
+          {
+            "id": "GHSA-p9cj-vqc4-6qf6",
+            "aliases": [
+              "CVE-2026-145808"
+            ],
+            "package": "transformers",
+            "version": "5.17.0",
+            "ecosystem": "pypi",
+            "severity": "high",
+            "informational": null,
+            "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+            "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6"
           },
           {
             "id": "GHSA-pchr-8j38-3x4p",
@@ -1363,6 +1376,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -1788,11 +1814,11 @@
         "notices": [],
         "counts": {
           "critical": 6,
-          "high": 38,
-          "moderate": 38,
+          "high": 39,
+          "moderate": 39,
           "low": 27,
           "unknown": 0,
-          "total": 109
+          "total": 111
         },
         "errors": []
       },
@@ -1982,10 +2008,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.9,
+        "conventional_commits_rate_90d": 0.857,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 10,
-        "unique_committers_90d": 2,
+        "commits_90d": 7,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -2038,7 +2064,7 @@
           "NOTICE"
         ],
         "releases_90d": 6,
-        "median_pr_age_days": 56.654,
+        "median_pr_age_days": 56.813,
         "open_pr_count": 5,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 127,
@@ -2549,11 +2575,11 @@
         "errors": []
       },
       "governance": {
-        "dco_signoff_rate_90d": 0.889,
-        "conventional_commits_rate_90d": 0.778,
+        "dco_signoff_rate_90d": 0.833,
+        "conventional_commits_rate_90d": 0.833,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 9,
-        "unique_committers_90d": 2,
+        "commits_90d": 6,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -2605,11 +2631,11 @@
           "LICENSE",
           "NOTICE"
         ],
-        "releases_90d": 2,
-        "median_pr_age_days": 35.644,
+        "releases_90d": 1,
+        "median_pr_age_days": 35.804,
         "open_pr_count": 2,
         "open_issue_count": 0,
-        "time_to_pypi_seconds_median": 309,
+        "time_to_pypi_seconds_median": 491,
         "errors": []
       },
       "code_metrics": {
@@ -3380,6 +3406,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -3752,10 +3791,10 @@
         "counts": {
           "critical": 6,
           "high": 26,
-          "moderate": 24,
+          "moderate": 25,
           "low": 25,
           "unknown": 0,
-          "total": 81
+          "total": 82
         },
         "errors": []
       },
@@ -3940,8 +3979,8 @@
         "dco_signoff_rate_90d": 1.0,
         "conventional_commits_rate_90d": 1.0,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 4,
-        "unique_committers_90d": 2,
+        "commits_90d": 2,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -3994,7 +4033,7 @@
           "NOTICE"
         ],
         "releases_90d": 0,
-        "median_pr_age_days": 56.49,
+        "median_pr_age_days": 56.649,
         "open_pr_count": 3,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": null,
@@ -4259,10 +4298,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.8,
+        "conventional_commits_rate_90d": 0.667,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 10,
-        "unique_committers_90d": 2,
+        "commits_90d": 6,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -4320,7 +4359,7 @@
           "NOTICE"
         ],
         "releases_90d": 2,
-        "median_pr_age_days": 14.707,
+        "median_pr_age_days": 14.867,
         "open_pr_count": 3,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 766,
@@ -4617,10 +4656,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.833,
+        "conventional_commits_rate_90d": 0.667,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 6,
-        "unique_committers_90d": 2,
+        "commits_90d": 3,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -4673,7 +4712,7 @@
           "NOTICE"
         ],
         "releases_90d": 1,
-        "median_pr_age_days": 35.53,
+        "median_pr_age_days": 35.689,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 432,
@@ -4977,10 +5016,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.833,
+        "conventional_commits_rate_90d": 0.75,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 6,
-        "unique_committers_90d": 2,
+        "commits_90d": 4,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -5033,7 +5072,7 @@
           "NOTICE"
         ],
         "releases_90d": 1,
-        "median_pr_age_days": 35.496,
+        "median_pr_age_days": 35.655,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 175,
@@ -5677,6 +5716,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -5751,10 +5803,10 @@
         "counts": {
           "critical": 6,
           "high": 24,
-          "moderate": 18,
+          "moderate": 19,
           "low": 0,
           "unknown": 0,
-          "total": 48
+          "total": 49
         },
         "errors": []
       },
@@ -5884,7 +5936,7 @@
       },
       "freshness": {
         "days_since_last_commit": 89,
-        "days_since_last_release": 89,
+        "days_since_last_release": 90,
         "days_since_last_security_scan": 89
       },
       "supply_chain": {
@@ -5940,8 +5992,8 @@
         "dco_signoff_rate_90d": 1.0,
         "conventional_commits_rate_90d": 1.0,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 6,
-        "unique_committers_90d": 2,
+        "commits_90d": 1,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -5993,11 +6045,11 @@
           "LICENSE",
           "NOTICE"
         ],
-        "releases_90d": 2,
-        "median_pr_age_days": 56.13,
+        "releases_90d": 0,
+        "median_pr_age_days": 56.29,
         "open_pr_count": 3,
         "open_issue_count": 0,
-        "time_to_pypi_seconds_median": 621,
+        "time_to_pypi_seconds_median": null,
         "errors": []
       },
       "code_metrics": {
@@ -6283,10 +6335,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.778,
+        "conventional_commits_rate_90d": 0.667,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 9,
-        "unique_committers_90d": 2,
+        "commits_90d": 6,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -6344,7 +6396,7 @@
           "NOTICE"
         ],
         "releases_90d": 2,
-        "median_pr_age_days": 56.575,
+        "median_pr_age_days": 56.734,
         "open_pr_count": 3,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 242,
@@ -7132,6 +7184,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -7518,10 +7583,10 @@
         "counts": {
           "critical": 6,
           "high": 26,
-          "moderate": 26,
+          "moderate": 27,
           "low": 25,
           "unknown": 0,
-          "total": 83
+          "total": 84
         },
         "errors": []
       },
@@ -7699,8 +7764,8 @@
         "dco_signoff_rate_90d": 1.0,
         "conventional_commits_rate_90d": 1.0,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 5,
-        "unique_committers_90d": 2,
+        "commits_90d": 2,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -7753,7 +7818,7 @@
           "NOTICE"
         ],
         "releases_90d": 0,
-        "median_pr_age_days": 35.566,
+        "median_pr_age_days": 35.725,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": null,
@@ -8026,10 +8091,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.818,
+        "conventional_commits_rate_90d": 0.833,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 11,
-        "unique_committers_90d": 2,
+        "commits_90d": 6,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -8086,8 +8151,8 @@
           "LICENSE",
           "NOTICE"
         ],
-        "releases_90d": 4,
-        "median_pr_age_days": 35.542,
+        "releases_90d": 2,
+        "median_pr_age_days": 35.701,
         "open_pr_count": 4,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 602,
@@ -8473,7 +8538,7 @@
           "#85 chore(deps): Bump the deps-minor group across 1 directory with 8 updates",
           "#81 chore(deps): Bump the actions-all group across 1 directory with 7 updates"
         ],
-        "oldest_age_days": 56,
+        "oldest_age_days": 57,
         "dependabot_count": 3
       },
       "freshness": {
@@ -8587,10 +8652,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.636,
+        "conventional_commits_rate_90d": 0.556,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 11,
-        "unique_committers_90d": 2,
+        "commits_90d": 9,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -8648,7 +8713,7 @@
           "NOTICE"
         ],
         "releases_90d": 2,
-        "median_pr_age_days": 14.71,
+        "median_pr_age_days": 14.87,
         "open_pr_count": 3,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 812,
@@ -9618,10 +9683,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.833,
+        "conventional_commits_rate_90d": 0.5,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 6,
-        "unique_committers_90d": 2,
+        "commits_90d": 2,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -9674,7 +9739,7 @@
           "NOTICE"
         ],
         "releases_90d": 1,
-        "median_pr_age_days": 35.48,
+        "median_pr_age_days": 35.641,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 555,
@@ -10305,6 +10370,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -10366,10 +10444,10 @@
         "counts": {
           "critical": 6,
           "high": 24,
-          "moderate": 16,
+          "moderate": 17,
           "low": 0,
           "unknown": 0,
-          "total": 46
+          "total": 47
         },
         "errors": []
       },
@@ -10559,10 +10637,10 @@
         "errors": []
       },
       "governance": {
-        "dco_signoff_rate_90d": 0.667,
-        "conventional_commits_rate_90d": 0.867,
+        "dco_signoff_rate_90d": 0.545,
+        "conventional_commits_rate_90d": 0.909,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 15,
+        "commits_90d": 11,
         "unique_committers_90d": 2,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
@@ -10615,11 +10693,11 @@
           "LICENSE",
           "NOTICE"
         ],
-        "releases_90d": 3,
-        "median_pr_age_days": 28.223,
+        "releases_90d": 2,
+        "median_pr_age_days": 28.384,
         "open_pr_count": 3,
         "open_issue_count": 0,
-        "time_to_pypi_seconds_median": 223,
+        "time_to_pypi_seconds_median": 298,
         "errors": []
       },
       "code_metrics": {
@@ -11289,6 +11367,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -11350,10 +11441,10 @@
         "counts": {
           "critical": 6,
           "high": 26,
-          "moderate": 17,
+          "moderate": 18,
           "low": 0,
           "unknown": 0,
-          "total": 49
+          "total": 50
         },
         "errors": []
       },
@@ -11539,10 +11630,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.75,
+        "conventional_commits_rate_90d": 0.5,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 4,
-        "unique_committers_90d": 2,
+        "commits_90d": 2,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -11595,7 +11686,7 @@
           "NOTICE"
         ],
         "releases_90d": 1,
-        "median_pr_age_days": 35.418,
+        "median_pr_age_days": 35.579,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 496,
@@ -12226,6 +12317,19 @@
             "url": "https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2"
           },
           {
+            "id": "GHSA-rr9w-vmjp-9cg9",
+            "aliases": [
+              "CVE-2026-137940"
+            ],
+            "package": "pillow",
+            "version": "12.3.0",
+            "ecosystem": "pypi",
+            "severity": "moderate",
+            "informational": null,
+            "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+            "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+          },
+          {
             "id": "GHSA-vx6w-vv9f-6gvg",
             "aliases": [
               "BIT-pillow-2026-112899",
@@ -12287,10 +12391,10 @@
         "counts": {
           "critical": 6,
           "high": 24,
-          "moderate": 16,
+          "moderate": 17,
           "low": 0,
           "unknown": 0,
-          "total": 46
+          "total": 47
         },
         "errors": []
       },
@@ -12473,10 +12577,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.8,
+        "conventional_commits_rate_90d": 0.667,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 5,
-        "unique_committers_90d": 2,
+        "commits_90d": 3,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -12529,7 +12633,7 @@
           "NOTICE"
         ],
         "releases_90d": 1,
-        "median_pr_age_days": 35.419,
+        "median_pr_age_days": 35.58,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 169,
@@ -12779,7 +12883,7 @@
         "dco_signoff_rate_90d": 1.0,
         "conventional_commits_rate_90d": 1.0,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 8,
+        "commits_90d": 6,
         "unique_committers_90d": 2,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
@@ -12828,7 +12932,7 @@
           "NOTICE"
         ],
         "releases_90d": 0,
-        "median_pr_age_days": 35.663,
+        "median_pr_age_days": 35.823,
         "open_pr_count": 2,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": null,
@@ -13048,10 +13152,10 @@
       },
       "governance": {
         "dco_signoff_rate_90d": 1.0,
-        "conventional_commits_rate_90d": 0.8,
+        "conventional_commits_rate_90d": 0.75,
         "verified_commit_ratio_90d": 1.0,
-        "commits_90d": 10,
-        "unique_committers_90d": 2,
+        "commits_90d": 8,
+        "unique_committers_90d": 1,
         "branch_protection_enabled": true,
         "branch_protection_summary": {
           "source": "branches_api",
@@ -13104,7 +13208,7 @@
           "NOTICE"
         ],
         "releases_90d": 2,
-        "median_pr_age_days": 24.226,
+        "median_pr_age_days": 24.387,
         "open_pr_count": 3,
         "open_issue_count": 0,
         "time_to_pypi_seconds_median": 211,

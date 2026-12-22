@@ -187,10 +187,10 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": 0.667,
-      "conventional_commits_rate_90d": 0.867,
+      "dco_signoff_rate_90d": 0.545,
+      "conventional_commits_rate_90d": 0.909,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 15,
+      "commits_90d": 11,
       "unique_committers_90d": 2,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
@@ -243,11 +243,11 @@
         "LICENSE",
         "NOTICE"
       ],
-      "releases_90d": 3,
-      "median_pr_age_days": 28.223,
+      "releases_90d": 2,
+      "median_pr_age_days": 28.384,
       "open_pr_count": 3,
       "open_issue_count": 0,
-      "time_to_pypi_seconds_median": 223,
+      "time_to_pypi_seconds_median": 298,
       "errors": []
     },
     "code_metrics": {
@@ -917,6 +917,19 @@
           "url": "https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2"
         },
         {
+          "id": "GHSA-rr9w-vmjp-9cg9",
+          "aliases": [
+            "CVE-2026-137940"
+          ],
+          "package": "pillow",
+          "version": "12.3.0",
+          "ecosystem": "pypi",
+          "severity": "moderate",
+          "informational": null,
+          "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+          "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+        },
+        {
           "id": "GHSA-vx6w-vv9f-6gvg",
           "aliases": [
             "BIT-pillow-2026-112899",
@@ -978,10 +991,10 @@
       "counts": {
         "critical": 6,
         "high": 26,
-        "moderate": 17,
+        "moderate": 18,
         "low": 0,
         "unknown": 0,
-        "total": 49
+        "total": 50
       },
       "errors": []
     },

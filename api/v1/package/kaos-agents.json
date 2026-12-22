@@ -126,7 +126,7 @@
     },
     "freshness": {
       "days_since_last_commit": 89,
-      "days_since_last_release": 89,
+      "days_since_last_release": 90,
       "days_since_last_security_scan": 89
     },
     "supply_chain": {
@@ -195,10 +195,10 @@
     },
     "governance": {
       "dco_signoff_rate_90d": 1.0,
-      "conventional_commits_rate_90d": 0.833,
+      "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 6,
-      "unique_committers_90d": 2,
+      "commits_90d": 1,
+      "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
@@ -250,11 +250,11 @@
         "LICENSE",
         "NOTICE"
       ],
-      "releases_90d": 1,
-      "median_pr_age_days": 32.195,
+      "releases_90d": 0,
+      "median_pr_age_days": 32.354,
       "open_pr_count": 2,
       "open_issue_count": 0,
-      "time_to_pypi_seconds_median": 172,
+      "time_to_pypi_seconds_median": null,
       "errors": []
     },
     "code_metrics": {
@@ -788,6 +788,19 @@
           "informational": null,
           "summary": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)",
           "url": "https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528"
+        },
+        {
+          "id": "GHSA-p9cj-vqc4-6qf6",
+          "aliases": [
+            "CVE-2026-145808"
+          ],
+          "package": "transformers",
+          "version": "5.17.0",
+          "ecosystem": "pypi",
+          "severity": "high",
+          "informational": null,
+          "summary": "Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+          "url": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6"
         },
         {
           "id": "GHSA-pchr-8j38-3x4p",
@@ -1354,6 +1367,19 @@
           "url": "https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4"
         },
         {
+          "id": "GHSA-rr9w-vmjp-9cg9",
+          "aliases": [
+            "CVE-2026-137940"
+          ],
+          "package": "pillow",
+          "version": "12.3.0",
+          "ecosystem": "pypi",
+          "severity": "moderate",
+          "informational": null,
+          "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+          "url": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9"
+        },
+        {
           "id": "GHSA-vx6w-vv9f-6gvg",
           "aliases": [
             "BIT-pillow-2026-112899",
@@ -1779,11 +1805,11 @@
       "notices": [],
       "counts": {
         "critical": 6,
-        "high": 38,
-        "moderate": 38,
+        "high": 39,
+        "moderate": 39,
         "low": 27,
         "unknown": 0,
-        "total": 109
+        "total": 111
       },
       "errors": []
     },
