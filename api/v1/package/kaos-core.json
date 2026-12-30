@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.5",
       "pypi_url": "https://pypi.org/project/kaos-core/0.1.5/",
-      "main_head_sha": "b70c88fd982cf4f4b20c674e9a4c63f9895fa798",
+      "main_head_sha": "401ab45c9aadc4da339fb83fa1d326ac9c12a743",
       "latest_tag": "v0.1.5",
       "latest_tag_sha": "55f473fa9397a237797027c393d89b97858afe97",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-09-23T15:18:39Z"
+      "last_commit_at": "2026-12-30T19:42:42Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 35880600287,
-      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/35880600287",
-      "head_sha": "b70c88fd982cf4f4b20c674e9a4c63f9895fa798",
-      "run_completed_at": "2026-12-26T18:51:35Z",
+      "workflow_run_id": 52826032432,
+      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/52826032432",
+      "head_sha": "401ab45c9aadc4da339fb83fa1d326ac9c12a743",
+      "run_completed_at": "2026-12-30T19:43:26Z",
       "matrix": [
         {
           "name": "test (linux-x64 / Python 3.15)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 35880600288,
-      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/35880600288",
+      "workflow_run_id": 52826032472,
+      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/52826032472",
       "jobs": [
-        {
-          "name": "bandit (static security)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-09-23T15:18:53Z"
-        },
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-09-23T15:18:55Z"
+          "completed_at": "2026-12-30T19:42:59Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-09-23T15:18:53Z"
+          "completed_at": "2026-12-30T19:43:03Z"
+        },
+        {
+          "name": "bandit (static security)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2026-12-30T19:43:00Z"
         }
       ],
-      "run_completed_at": "2026-12-26T18:51:31Z",
+      "run_completed_at": "2026-12-30T19:43:03Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206766071,
       "full_workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/52206766071",
@@ -126,9 +126,9 @@
       "dependabot_count": 3
     },
     "freshness": {
-      "days_since_last_commit": 98,
-      "days_since_last_release": 189,
-      "days_since_last_security_scan": 3
+      "days_since_last_commit": 0,
+      "days_since_last_release": 190,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.5",
@@ -179,11 +179,11 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": null,
-      "conventional_commits_rate_90d": null,
-      "verified_commit_ratio_90d": null,
-      "commits_90d": 0,
-      "unique_committers_90d": 0,
+      "dco_signoff_rate_90d": 0.0,
+      "conventional_commits_rate_90d": 1.0,
+      "verified_commit_ratio_90d": 1.0,
+      "commits_90d": 1,
+      "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
@@ -236,7 +236,7 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 65.149,
+      "median_pr_age_days": 65.316,
       "open_pr_count": 3,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,

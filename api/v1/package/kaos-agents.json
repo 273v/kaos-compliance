@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.31",
       "pypi_url": "https://pypi.org/project/kaos-agents/0.1.31/",
-      "main_head_sha": "142e634b6c8c44249b624dfb968a328f79a0308c",
+      "main_head_sha": "2849c4c63dacfe685edea0ea2f1ac173d56d3bce",
       "latest_tag": "v0.1.31",
       "latest_tag_sha": "c7ef2bd735fc960e1aeda4049b8d812c868b7a7f",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-09-23T15:42:10Z"
+      "last_commit_at": "2026-12-30T19:42:26Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 35883495080,
-      "workflow_run_url": "https://github.com/273v/kaos-agents/actions/runs/35883495080",
-      "head_sha": "142e634b6c8c44249b624dfb968a328f79a0308c",
-      "run_completed_at": "2026-12-24T03:58:17Z",
+      "workflow_run_id": 52825987746,
+      "workflow_run_url": "https://github.com/273v/kaos-agents/actions/runs/52825987746",
+      "head_sha": "2849c4c63dacfe685edea0ea2f1ac173d56d3bce",
+      "run_completed_at": "2026-12-30T19:43:47Z",
       "matrix": [
         {
           "name": "test (macos-arm64 / Python 3.13)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 35883495091,
-      "workflow_run_url": "https://github.com/273v/kaos-agents/actions/runs/35883495091",
+      "workflow_run_id": 52825987786,
+      "workflow_run_url": "https://github.com/273v/kaos-agents/actions/runs/52825987786",
       "jobs": [
+        {
+          "name": "vulture (dead-code scan)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2026-12-30T19:42:46Z"
+        },
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-09-23T15:42:26Z"
+          "completed_at": "2026-12-30T19:42:44Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-09-23T15:42:31Z"
-        },
-        {
-          "name": "vulture (dead-code scan)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-09-23T15:42:23Z"
+          "completed_at": "2026-12-30T19:42:52Z"
         }
       ],
-      "run_completed_at": "2026-12-24T03:58:00Z",
+      "run_completed_at": "2026-12-30T19:42:52Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206513417,
       "full_workflow_run_url": "https://github.com/273v/kaos-agents/actions/runs/52206513417",
@@ -125,9 +125,9 @@
       "dependabot_count": 2
     },
     "freshness": {
-      "days_since_last_commit": 98,
+      "days_since_last_commit": 0,
       "days_since_last_release": 98,
-      "days_since_last_security_scan": 6
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.31",
@@ -194,11 +194,11 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": null,
-      "conventional_commits_rate_90d": null,
-      "verified_commit_ratio_90d": null,
-      "commits_90d": 0,
-      "unique_committers_90d": 0,
+      "dco_signoff_rate_90d": 0.0,
+      "conventional_commits_rate_90d": 1.0,
+      "verified_commit_ratio_90d": 1.0,
+      "commits_90d": 1,
+      "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
@@ -251,7 +251,7 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 40.854,
+      "median_pr_age_days": 41.02,
       "open_pr_count": 2,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,

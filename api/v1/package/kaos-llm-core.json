@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.15",
       "pypi_url": "https://pypi.org/project/kaos-llm-core/0.1.15/",
-      "main_head_sha": "b5da219752648caf59faf4d548c131579534b314",
+      "main_head_sha": "f58d6aff20fff19f13974fb60b66b8f9ed816333",
       "latest_tag": "v0.1.15",
       "latest_tag_sha": "0c13b9dacaf1c17368cad01f029449724486160c",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-09-23T16:01:12Z"
+      "last_commit_at": "2026-12-30T19:43:07Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 35885793617,
-      "workflow_run_url": "https://github.com/273v/kaos-llm-core/actions/runs/35885793617",
-      "head_sha": "b5da219752648caf59faf4d548c131579534b314",
-      "run_completed_at": "2026-12-26T19:08:14Z",
+      "workflow_run_id": 52826104830,
+      "workflow_run_url": "https://github.com/273v/kaos-llm-core/actions/runs/52826104830",
+      "head_sha": "f58d6aff20fff19f13974fb60b66b8f9ed816333",
+      "run_completed_at": "2026-12-30T19:44:28Z",
       "matrix": [
         {
           "name": "test (windows-x64 / Python 3.13)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 35885793482,
-      "workflow_run_url": "https://github.com/273v/kaos-llm-core/actions/runs/35885793482",
+      "workflow_run_id": 52826104789,
+      "workflow_run_url": "https://github.com/273v/kaos-llm-core/actions/runs/52826104789",
       "jobs": [
+        {
+          "name": "bandit (static security)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2026-12-30T19:43:29Z"
+        },
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-09-23T16:01:29Z"
+          "completed_at": "2026-12-30T19:43:26Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-09-23T16:01:29Z"
-        },
-        {
-          "name": "bandit (static security)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-09-23T16:01:29Z"
+          "completed_at": "2026-12-30T19:43:26Z"
         }
       ],
-      "run_completed_at": "2026-12-26T19:07:26Z",
+      "run_completed_at": "2026-12-30T19:43:30Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52207671856,
       "full_workflow_run_url": "https://github.com/273v/kaos-llm-core/actions/runs/52207671856",
@@ -121,13 +121,13 @@
         "#99 chore(deps): bump the deps-minor group across 1 directory with 8 updates",
         "#97 chore(deps): bump the actions-all group across 1 directory with 6 updates"
       ],
-      "oldest_age_days": 64,
+      "oldest_age_days": 65,
       "dependabot_count": 2
     },
     "freshness": {
-      "days_since_last_commit": 98,
+      "days_since_last_commit": 0,
       "days_since_last_release": 98,
-      "days_since_last_security_scan": 3
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.15",
@@ -181,11 +181,11 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": null,
-      "conventional_commits_rate_90d": null,
-      "verified_commit_ratio_90d": null,
-      "commits_90d": 0,
-      "unique_committers_90d": 0,
+      "dco_signoff_rate_90d": 0.0,
+      "conventional_commits_rate_90d": 1.0,
+      "verified_commit_ratio_90d": 1.0,
+      "commits_90d": 1,
+      "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
@@ -238,7 +238,7 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 44.154,
+      "median_pr_age_days": 44.322,
       "open_pr_count": 2,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,

@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.9",
       "pypi_url": "https://pypi.org/project/kaos-pdf/0.1.9/",
-      "main_head_sha": "b096afc92881f4ae4c1ec818972a496a9a91997e",
+      "main_head_sha": "4fdbdded325c194d165640e1f3219113fd10ea41",
       "latest_tag": "v0.1.9",
       "latest_tag_sha": "b096afc92881f4ae4c1ec818972a496a9a91997e",
-      "tag_at_head": true,
+      "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-11-06T04:23:30Z"
+      "last_commit_at": "2026-12-30T19:44:04Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 42162228468,
-      "workflow_run_url": "https://github.com/273v/kaos-pdf/actions/runs/42162228468",
-      "head_sha": "b096afc92881f4ae4c1ec818972a496a9a91997e",
-      "run_completed_at": "2026-11-06T04:27:43Z",
+      "workflow_run_id": 52826265544,
+      "workflow_run_url": "https://github.com/273v/kaos-pdf/actions/runs/52826265544",
+      "head_sha": "4fdbdded325c194d165640e1f3219113fd10ea41",
+      "run_completed_at": "2026-12-30T19:45:52Z",
       "matrix": [
         {
           "name": "test (macos-arm64 / Python 3.13)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 42162228386,
-      "workflow_run_url": "https://github.com/273v/kaos-pdf/actions/runs/42162228386",
+      "workflow_run_id": 52826265459,
+      "workflow_run_url": "https://github.com/273v/kaos-pdf/actions/runs/52826265459",
       "jobs": [
+        {
+          "name": "vulture (dead-code scan)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2026-12-30T19:44:20Z"
+        },
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-11-06T04:23:51Z"
+          "completed_at": "2026-12-30T19:44:27Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-11-06T04:23:50Z"
-        },
-        {
-          "name": "vulture (dead-code scan)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-11-06T04:23:54Z"
+          "completed_at": "2026-12-30T19:44:24Z"
         }
       ],
-      "run_completed_at": "2026-11-06T04:23:54Z",
+      "run_completed_at": "2026-12-30T19:44:28Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206932260,
       "full_workflow_run_url": "https://github.com/273v/kaos-pdf/actions/runs/52206932260",
@@ -122,13 +122,13 @@
         "#83 chore(deps): bump the actions-all group across 1 directory with 4 updates",
         "#76 fix: remove page furniture (CM/ECF bands, running page numbers) from OCRed pages"
       ],
-      "oldest_age_days": 67,
+      "oldest_age_days": 68,
       "dependabot_count": 2
     },
     "freshness": {
-      "days_since_last_commit": 54,
+      "days_since_last_commit": 0,
       "days_since_last_release": 54,
-      "days_since_last_security_scan": 54
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.9",
@@ -187,10 +187,10 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": 0.444,
+      "dco_signoff_rate_90d": 0.4,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 9,
+      "commits_90d": 10,
       "unique_committers_90d": 2,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
@@ -244,7 +244,7 @@
         "NOTICE"
       ],
       "releases_90d": 1,
-      "median_pr_age_days": 36.882,
+      "median_pr_age_days": 37.05,
       "open_pr_count": 3,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 141,
