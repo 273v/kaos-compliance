@@ -53,7 +53,7 @@ def _make_url_get_json(responses: dict[str, Any]):
             raise val
         return val
 
-    _fn.seen = seen  # ty: ignore[unresolved-attribute]
+    _fn.seen = seen  # ty: ignore[missing-attribute]
     return _fn
 
 
