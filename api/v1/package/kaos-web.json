@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.18",
       "pypi_url": "https://pypi.org/project/kaos-web/0.1.18/",
-      "main_head_sha": "f8578b9a465bfbeb2df7303d742a82a71983da68",
+      "main_head_sha": "0645e7b9690f79f43d869159354eadeeeb681e12",
       "latest_tag": "v0.1.18",
       "latest_tag_sha": "f03ef0269aa69531c081d634800caf725255bf79",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:44:31Z"
+      "last_commit_at": "2027-01-02T13:59:13Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826336480,
-      "workflow_run_url": "https://github.com/273v/kaos-web/actions/runs/52826336480",
-      "head_sha": "f8578b9a465bfbeb2df7303d742a82a71983da68",
-      "run_completed_at": "2026-12-30T19:46:10Z",
+      "workflow_run_id": 53307252625,
+      "workflow_run_url": "https://github.com/273v/kaos-web/actions/runs/53307252625",
+      "head_sha": "0645e7b9690f79f43d869159354eadeeeb681e12",
+      "run_completed_at": "2027-01-02T14:00:55Z",
       "matrix": [
         {
           "name": "test (linux-x64 / Python 3.14t)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826336487,
-      "workflow_run_url": "https://github.com/273v/kaos-web/actions/runs/52826336487",
+      "workflow_run_id": 53307252586,
+      "workflow_run_url": "https://github.com/273v/kaos-web/actions/runs/53307252586",
       "jobs": [
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:44:53Z"
-        },
-        {
-          "name": "bandit (static security)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-12-30T19:44:49Z"
+          "completed_at": "2027-01-02T13:59:24Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:45:03Z"
+          "completed_at": "2027-01-02T13:59:32Z"
+        },
+        {
+          "name": "bandit (static security)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2027-01-02T13:59:30Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:45:03Z",
+      "run_completed_at": "2027-01-02T13:59:33Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206892341,
       "full_workflow_run_url": "https://github.com/273v/kaos-web/actions/runs/52206892341",
@@ -116,19 +116,17 @@
       "full_run_completed_at": "2026-12-28T02:06:14Z"
     },
     "open_prs": {
-      "count": 3,
+      "count": 1,
       "titles": [
-        "#86 chore(deps): bump the deps-minor group across 1 directory with 9 updates",
-        "#84 test(extract): no-break spaces at span edges in Word-exported HTML",
-        "#81 chore(deps): bump the actions-all group across 1 directory with 6 updates"
+        "#84 test(extract): no-break spaces at span edges in Word-exported HTML"
       ],
-      "oldest_age_days": 66,
-      "dependabot_count": 2
+      "oldest_age_days": 35,
+      "dependabot_count": 0
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 97,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 98,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.18",
@@ -157,16 +155,17 @@
         "total_count": 2
       },
       "sbom": {
-        "components_count": 66,
+        "components_count": 65,
         "license_breakdown": {
-          "MIT": 36,
+          "MIT": 34,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 11,
           "Apache-2.0": 8,
           "Apache-2.0 OR BSD-3-Clause": 1,
           "ISC": 2,
           "MIT AND PSF-2.0": 1,
-          "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0": 1,
+          "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0": 1,
           "Apache-2.0 OR BSD-2-Clause": 1,
           "BSD-2-Clause": 2,
           "Python-2.0": 1,
@@ -182,50 +181,18 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": 0.75,
+      "dco_signoff_rate_90d": 0.5,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 4,
+      "commits_90d": 6,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "quality",
-            "test",
-            "build",
-            "bandit (static security)",
-            "gitleaks (incremental)",
-            "vulture (dead-code scan)"
-          ],
-          "checks": [
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -239,8 +206,8 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 34.23,
-      "open_pr_count": 3,
+      "median_pr_age_days": 35.885,
+      "open_pr_count": 1,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,
       "errors": []
@@ -264,85 +231,16 @@
     },
     "advisories": {
       "source": "osv.dev",
-      "scanned_components": 66,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.4.22",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "id": "GHSA-45c3-73f7-pv4m",
-          "aliases": [
-            "CVE-2026-114605"
-          ],
-          "package": "dnspython",
-          "version": "2.8.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "dnspython dns.name.from_wire_parser() excessive CPU use",
-          "url": "https://osv.dev/vulnerability/GHSA-45c3-73f7-pv4m"
-        },
-        {
-          "id": "GHSA-vvf4-9x63-8xvv",
-          "aliases": [
-            "CVE-2026-128089"
-          ],
-          "package": "dnspython",
-          "version": "2.8.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "dnspython has excessive memory and CPU use",
-          "url": "https://osv.dev/vulnerability/GHSA-vvf4-9x63-8xvv"
-        },
-        {
-          "id": "GHSA-42vr-xj54-vc7v",
-          "aliases": [
-            "CVE-2026-101918",
-            "PYSEC-2026-4141"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
-          "url": "https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v"
-        },
-        {
-          "id": "GHSA-x33g-cr3x-6449",
-          "aliases": [
-            "CVE-2026-102275",
-            "PYSEC-2026-4183"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
-          "url": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449"
-        }
-      ],
+      "scanned_components": 65,
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 1,
-        "high": 2,
-        "moderate": 2,
+        "critical": 0,
+        "high": 0,
+        "moderate": 0,
         "low": 0,
         "unknown": 0,
-        "total": 5
+        "total": 0
       },
       "errors": []
     },

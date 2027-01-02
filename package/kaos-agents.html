@@ -90,7 +90,7 @@ footer a{color:var(--muted)}
  <div class="triple">
   <span>License: Apache-2.0</span>
   <span>Runtime: Python 3.13+</span>
-  <span>Released: 2026-12-30</span>
+  <span>Released: 2027-01-02</span>
   <span><a href="https://github.com/273v/kaos-agents">Repository</a></span>
  </div>
 </header>
@@ -98,14 +98,48 @@ footer a{color:var(--muted)}
 <section aria-labelledby="changes-h">
  <h2 id="changes-h">Changes since last sweep</h2>
  <div class="card">
-  <p style="color:var(--muted);margin:0">No signal changes detected since 2026-12-31.</p>
+  <p style="margin:0 0 var(--s-2);font-size:0.8125rem;color:var(--muted);font-family:var(--mono)">
+   2027-01-01 &rarr; 2027-01-02
+  </p>
+  <ul style="margin:0;padding-left:var(--s-5)">
+    <li>
+     <span class="pill g" aria-label="updates_ok: better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>updates_ok</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      False &rarr; True
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="advisories_open: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>advisories_open</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      112 &rarr; 1
+     </span>
+    </li>
+    <li>
+     <span class="pill g" aria-label="Commits (90d): better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>Commits (90d)</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      1 &rarr; 3
+     </span>
+    </li>
+  </ul>
  </div>
 </section>
 
 <section aria-labelledby="sc-h">
  <div class="score-head">
   <h2 id="sc-h" style="margin:0">Trust scorecard</h2>
-  <div class="composite">Composite: 6/9 green</div>
+  <div class="composite">Composite: 7/9 green</div>
  </div>
  <div class="scorecard">
    <div class="check">
@@ -118,11 +152,11 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill r" aria-label="Security scans + dependency advisories: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 112 open advisories (OSV.dev): 7 critical, 39 high, 39 moderate, 27 low</div></div>
+    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 1 open advisories (OSV.dev): 1 moderate</div></div>
    </div>
    <div class="check">
-    <span class="pill r" aria-label="Updates merged promptly: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">2 open PR(s), 2 from Dependabot; oldest 73 day(s) old</div></div>
+    <span class="pill g" aria-label="Updates merged promptly: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
+    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">No open PRs</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Signed release artifacts: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -134,7 +168,7 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill g" aria-label="SBOM published: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
-    <div class="body"><div class="lab">SBOM published</div><div class="note">SBOM published — 145 components</div></div>
+    <div class="body"><div class="lab">SBOM published</div><div class="note">SBOM published — 151 components</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Branch protection: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -211,11 +245,11 @@ footer a{color:var(--muted)}
  <div class="card">
   <dl class="kv">
    <dt>Open advisories</dt><dd>
-112 <span style="color:var(--muted);font-size:0.75rem">across 145 locked dependencies (OSV.dev)</span>   </dd>
+1 <span style="color:var(--muted);font-size:0.75rem">across 151 locked dependencies (OSV.dev)</span>   </dd>
    <dt>Maintenance notices</dt><dd>
 0   </dd>
    <dt>Fixed in 90d</dt><dd><span style="color:var(--muted)">not tracked</span></dd>
-   <dt>Open Dependabot PRs</dt><dd>2</dd>
+   <dt>Open Dependabot PRs</dt><dd>0</dd>
    <dt>Suppressions (total)</dt>
    <dd>
      <span style="color:var(--muted)">not inspected (sibling clone absent)</span>
@@ -225,676 +259,10 @@ footer a{color:var(--muted)}
    <thead><tr><th scope="col">Advisory</th><th scope="col">Package</th><th scope="col">Severity</th><th scope="col">Summary</th></tr></thead>
    <tbody>
     <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-332p-7hrc-92wf" target="_blank" rel="noopener">GHSA-332p-7hrc-92wf</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5x8w-8jj5-q52h" target="_blank" rel="noopener">GHSA-5x8w-8jj5-q52h</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2" target="_blank" rel="noopener">GHSA-6q48-6c7w-9gw2</a></td>
-     <td data-h="Package">certifi 2026.7.22</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">certifi bundles emSign root CAs with compromised intermediate CA keys</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8g5g-8vmr-9782" target="_blank" rel="noopener">GHSA-8g5g-8vmr-9782</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow in ImagingJpegDecode</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35" target="_blank" rel="noopener">GHSA-9v8h-qqgm-4m35</a></td>
-     <td data-h="Package">pyarrow 25.0.1</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Brotli: Out-of-bounds write in the Brotli decoder ("Node2Shell") also affects the PyPI Brotli package</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-v9pv-5gc8-w2m6" target="_blank" rel="noopener">GHSA-v9pv-5gc8-w2m6</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow multi-frame loaders can reuse stale native image storage after mode transitions</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-w889-685w-c8fh" target="_blank" rel="noopener">GHSA-w889-685w-c8fh</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Argument Injection in Ghostscript call, potentially leading into RCE</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-22hg-r758-rrw9" target="_blank" rel="noopener">GHSA-22hg-r758-rrw9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Infinite loop in MIC n_frames when the embedded TIFF</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-24c4-3p7v-29cm" target="_blank" rel="noopener">GHSA-24c4-3p7v-29cm</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: Base64 multipart parts bypass client_max_size</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-27h8-gf7j-v5hc" target="_blank" rel="noopener">GHSA-27h8-gf7j-v5hc</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-28qf-cpwq-vmc2" target="_blank" rel="noopener">GHSA-28qf-cpwq-vmc2</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: Pure-Python parser request replay and buffer growth behind a declined upgrade</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-2g87-pp6c-29x5" target="_blank" rel="noopener">GHSA-2g87-pp6c-29x5</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">aiohttp: Multiple instances of excessive or unbounded memory/CPU use</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-3j72-p6qg-6xp7" target="_blank" rel="noopener">GHSA-3j72-p6qg-6xp7</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: TarIO negative size field causes infinite CPU-spin loop</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-3rp8-rxj8-mvjw" target="_blank" rel="noopener">GHSA-3rp8-rxj8-mvjw</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: WebSocket max_msg_size bypass via integer overflow</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-45c3-73f7-pv4m" target="_blank" rel="noopener">GHSA-45c3-73f7-pv4m</a></td>
-     <td data-h="Package">dnspython 2.8.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">dnspython dns.name.from_wire_parser() excessive CPU use</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8" target="_blank" rel="noopener">GHSA-58r4-6rv3-gfh8</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Out-of-bounds access in _imagingmorph on a zero-width image</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5rmc-48h2-hvcm" target="_blank" rel="noopener">GHSA-5rmc-48h2-hvcm</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: WebSocket receive queue limits bypassed by small or compressed messages</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5wr8-gcqf-gqf3" target="_blank" rel="noopener">GHSA-5wr8-gcqf-gqf3</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">aiohttp server lacks an initial request/header timeout</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9" target="_blank" rel="noopener">GHSA-5xm2-6676-qcp9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: APNG background disposal allocates full canvas before decompression bomb check</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-65qm-jvmh-6pqg" target="_blank" rel="noopener">GHSA-65qm-jvmh-6pqg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-78g4-xqwv-q3g8" target="_blank" rel="noopener">GHSA-78g4-xqwv-q3g8</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm" target="_blank" rel="noopener">GHSA-7mwm-ghpf-9vrm</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9v9v-9qvf-h2hj" target="_blank" rel="noopener">GHSA-9v9v-9qvf-h2hj</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9xw5-w5jj-pvcg" target="_blank" rel="noopener">GHSA-9xw5-w5jj-pvcg</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: File descriptor exhaustion in multipart requests</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-c6hw-5grf-ff96" target="_blank" rel="noopener">GHSA-c6hw-5grf-ff96</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-cp9v-662q-vvx9" target="_blank" rel="noopener">GHSA-cp9v-662q-vvx9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58" target="_blank" rel="noopener">GHSA-f2g6-542v-9j58</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-g4qv-2jxx-769h" target="_blank" rel="noopener">GHSA-g4qv-2jxx-769h</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-g7cr-3p24-7wf7" target="_blank" rel="noopener">GHSA-g7cr-3p24-7wf7</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw" target="_blank" rel="noopener">GHSA-g842-9rc4-69pw</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-gg2r-wvfm-q9rx" target="_blank" rel="noopener">GHSA-gg2r-wvfm-q9rx</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: MSP RLE decoder expands a tiny file into unbounded memory</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-h4cc-hm5h-fmm9" target="_blank" rel="noopener">GHSA-h4cc-hm5h-fmm9</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: Concatenated compressed streams cause excessive CPU use</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-j4m9-6w36-pw47" target="_blank" rel="noopener">GHSA-j4m9-6w36-pw47</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Invalid free in FreeType glyph rendering when a stroker is active</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm" target="_blank" rel="noopener">GHSA-jg86-v3jv-hrpm</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jm3w-gw2p-xjfj" target="_blank" rel="noopener">GHSA-jm3w-gw2p-xjfj</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: Event loop stall in add_domain() wildcard matching</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-mrfp-p49p-3hf2" target="_blank" rel="noopener">GHSA-mrfp-p49p-3hf2</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528" target="_blank" rel="noopener">GHSA-p4wg-p73j-c528</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6" target="_blank" rel="noopener">GHSA-p9cj-vqc4-6qf6</a></td>
-     <td data-h="Package">transformers 5.17.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-pchr-8j38-3x4p" target="_blank" rel="noopener">GHSA-pchr-8j38-3x4p</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-pw86-h8fm-j323" target="_blank" rel="noopener">GHSA-pw86-h8fm-j323</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: Unbounded buffering of data received during an upgrade request</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-q45j-58j2-45rg" target="_blank" rel="noopener">GHSA-q45j-58j2-45rg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-v4x8-3wr5-3wq8" target="_blank" rel="noopener">GHSA-v4x8-3wr5-3wq8</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">filelock ReadWriteLock: SQLite reopens the lock database by name, so a planted symlink or journal file makes the lock user's process overwrite or unlink its own files</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-vvf4-9x63-8xvv" target="_blank" rel="noopener">GHSA-vvf4-9x63-8xvv</a></td>
-     <td data-h="Package">dnspython 2.8.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">dnspython has excessive memory and CPU use</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xcvg-w56q-r89m" target="_blank" rel="noopener">GHSA-xcvg-w56q-r89m</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xgw8-8ccx-rmqh" target="_blank" rel="noopener">GHSA-xgw8-8ccx-rmqh</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">AIOHTTP: Too many URL-encoded form fields block the event loop</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xvh5-g6gv-559v" target="_blank" rel="noopener">GHSA-xvh5-g6gv-559v</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary"> Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-22wc-j8c9-7gxg" target="_blank" rel="noopener">GHSA-22wc-j8c9-7gxg</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: ReadWriteLock can overwrite victim-owned files through a directory swap</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c" target="_blank" rel="noopener">GHSA-24rc-8hj2-v98c</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-254f-3936-288h" target="_blank" rel="noopener">GHSA-254f-3936-288h</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v" target="_blank" rel="noopener">GHSA-42vr-xj54-vc7v</a></td>
-     <td data-h="Package">pyjwt 2.14.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-4558-3h8r-v8xp" target="_blank" rel="noopener">GHSA-4558-3h8r-v8xp</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-462x-pgg6-55fp" target="_blank" rel="noopener">GHSA-462x-pgg6-55fp</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-494j-54xm-rwp3" target="_blank" rel="noopener">GHSA-494j-54xm-rwp3</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">AIOHTTP: Secure attribute not enforced for shared cookie</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-4rm8-3hmm-39fg" target="_blank" rel="noopener">GHSA-4rm8-3hmm-39fg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-4rr5-89j8-mwwm" target="_blank" rel="noopener">GHSA-4rr5-89j8-mwwm</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-54p9-h82j-f925" target="_blank" rel="noopener">GHSA-54p9-h82j-f925</a></td>
-     <td data-h="Package">multidict 6.9.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Multidict: Reference leak in CIMultiDict/MultiDict items-view union and subtraction</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5pv8-vvhc-h7jv" target="_blank" rel="noopener">GHSA-5pv8-vvhc-h7jv</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">AIOHTTP: Unbounded cookie storage in client CookieJar</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-654x-cwwv-5j9c" target="_blank" rel="noopener">GHSA-654x-cwwv-5j9c</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6627-m3xw-93mp" target="_blank" rel="noopener">GHSA-6627-m3xw-93mp</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: StrictSoftFileLock creates its claim directories without the lock mode, so another local user with a write bit on them can end a live hold</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-69hj-f68j-2879" target="_blank" rel="noopener">GHSA-69hj-f68j-2879</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: UnixFileLock truncates and chmods any regular file another user renames or hard-links onto the lock path</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6cjc-53gc-5rqm" target="_blank" rel="noopener">GHSA-6cjc-53gc-5rqm</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">AIOHTTP: Connector pool exhaustion via Max-Age overflow</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-74r2-7ff9-mjj2" target="_blank" rel="noopener">GHSA-74r2-7ff9-mjj2</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8mx5-7m5m-r77g" target="_blank" rel="noopener">GHSA-8mx5-7m5m-r77g</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: WindowsFileLock ignores mode: a 0o600 lock file and the ReadWriteLock database inherit the directory ACL</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9c4x-gm8v-wgc4" target="_blank" rel="noopener">GHSA-9c4x-gm8v-wgc4</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: StrictSoftFileLock and SoftReadWriteLock adopt a protocol directory another user created first, losing mutual exclusion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-c7vg-7rqj-fjhq" target="_blank" rel="noopener">GHSA-c7vg-7rqj-fjhq</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: Untrusted lock waits can stall release of private async locks</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-cwqr-hh33-gh44" target="_blank" rel="noopener">GHSA-cwqr-hh33-gh44</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock ReadWriteLock: a crafted lock database makes every acquire stall or hang regardless of timeout</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-cx2x-xp53-fq3w" target="_blank" rel="noopener">GHSA-cx2x-xp53-fq3w</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: Failed async lock construction disables fork resets for other locks</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f9xw-jh8m-3mwq" target="_blank" rel="noopener">GHSA-f9xw-jh8m-3mwq</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">AIOHTTP: Absolute-form request targets can spoof Request.scheme</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fc9g-5qg7-mf45" target="_blank" rel="noopener">GHSA-fc9g-5qg7-mf45</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Quadratic GIF comment copying during save</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fj95-fr6c-h845" target="_blank" rel="noopener">GHSA-fj95-fr6c-h845</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: SoftReadWriteLock holder refresh writes through a hard link and hangs on a named pipe that another local user renames over its record</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fmp2-7mgr-gp5h" target="_blank" rel="noopener">GHSA-fmp2-7mgr-gp5h</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: Planted Windows path prevents private soft-lock recovery</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fq56-3cx3-fjxp" target="_blank" rel="noopener">GHSA-fq56-3cx3-fjxp</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: SoftFileLock stale-lock break removes a live lock file on a reused inode number and admits two holders</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-j8f7-rjxc-mr56" target="_blank" rel="noopener">GHSA-j8f7-rjxc-mr56</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: ReadWriteLock follows a symlink at the lock path into SQLite</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-m462-7rxw-wvpg" target="_blank" rel="noopener">GHSA-m462-7rxw-wvpg</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: StrictSoftFileLock follows a symbolic link swapped in at <path>.filelock and creates claim files in a directory another local user chooses</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-mf5v-w3w3-f6cg" target="_blank" rel="noopener">GHSA-mf5v-w3w3-f6cg</a></td>
-     <td data-h="Package">opentelemetry-api 1.44.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">OpenTelemetry Python API: Denial of service through quadratic-time traceparent parsing</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-p8hx-v2p6-rp84" target="_blank" rel="noopener">GHSA-p8hx-v2p6-rp84</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-pqxq-w44r-73xw" target="_blank" rel="noopener">GHSA-pqxq-w44r-73xw</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">AIOHTTP: Pure-Python parser request smuggling</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2" target="_blank" rel="noopener">GHSA-rfgq-q3w2-pmv2</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Image.quantize() with empty palette leaks uninitialized stack memory</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-rfpc-qcw5-3pc4" target="_blank" rel="noopener">GHSA-rfpc-qcw5-3pc4</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">filelock: SoftFileLock removes a live holder's marker when another user forges the PID in a writable marker</td>
-    </tr>
-    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9" target="_blank" rel="noopener">GHSA-rr9w-vmjp-9cg9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
+     <td data-h="Package">pillow 13.0.0</td>
      <td data-h="Severity">moderate</td>
      <td data-h="Summary">Pillow: ImageMath integer division and modulo can trigger a hardware exception</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-vx6w-vv9f-6gvg" target="_blank" rel="noopener">GHSA-vx6w-vv9f-6gvg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-wqgw-9xfh-qf2g" target="_blank" rel="noopener">GHSA-wqgw-9xfh-qf2g</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449" target="_blank" rel="noopener">GHSA-x33g-cr3x-6449</a></td>
-     <td data-h="Package">pyjwt 2.14.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xcq7-p3pf-p88h" target="_blank" rel="noopener">GHSA-xcq7-p3pf-p88h</a></td>
-     <td data-h="Package">opentelemetry-api 1.44.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">OpenTelemetry Python: Unbounded tracestate parsing in opentelemetry-api</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8" target="_blank" rel="noopener">GHSA-xgh8-jp6q-p5x8</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-386w-3w6q-9c53" target="_blank" rel="noopener">GHSA-386w-3w6q-9c53</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">FileLock on Unix lets two processes hold one lock after another user removes the lock file</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-567q-5qvw-pf92" target="_blank" rel="noopener">GHSA-567q-5qvw-pf92</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: On Windows an oplock on a soft lock's marker holds SoftFileLock.acquire() past its timeout and blocks the stale break</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-57mc-wxv7-332q" target="_blank" rel="noopener">GHSA-57mc-wxv7-332q</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Read-handle oplock stalls unrelated async tasks on Windows</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5qxg-3g64-7g62" target="_blank" rel="noopener">GHSA-5qxg-3g64-7g62</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Shared-directory entries delay read-write locks beyond timeout</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6hxh-7x44-pwfg" target="_blank" rel="noopener">GHSA-6hxh-7x44-pwfg</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6w8w-m5rc-xhvp" target="_blank" rel="noopener">GHSA-6w8w-m5rc-xhvp</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Mixed strict and soft locks can overlap after foreign sentinel removal</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-7mx6-8qvh-pvc4" target="_blank" rel="noopener">GHSA-7mx6-8qvh-pvc4</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Linux overflow UID can admit attacker-owned lock trees</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8f2v-28m2-26xx" target="_blank" rel="noopener">GHSA-8f2v-28m2-26xx</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Temporary-directory exhaustion can expose files through strict lock publication</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8gxc-gmm5-cjc4" target="_blank" rel="noopener">GHSA-8gxc-gmm5-cjc4</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Failed async release can unlock under a later holder</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9j6q-wvj5-jgjg" target="_blank" rel="noopener">GHSA-9j6q-wvj5-jgjg</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Symlink swap during SoftFileLock's writability check leaks whether a path exists and is writable by the lock taker</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9vhv-jxww-xfm5" target="_blank" rel="noopener">GHSA-9vhv-jxww-xfm5</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: ReadWriteLock on Windows acts on SQLite side files another local user places beside its database</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f37p-fqrx-f498" target="_blank" rel="noopener">GHSA-f37p-fqrx-f498</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Read-only oplock can hold strict lock acquisition past its timeout</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f65c-c2qh-wf3m" target="_blank" rel="noopener">GHSA-f65c-c2qh-wf3m</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Planted claims delay bounded StrictSoftFileLock acquires</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fff3-xpx8-wvvv" target="_blank" rel="noopener">GHSA-fff3-xpx8-wvvv</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-gqj6-5294-r46r" target="_blank" rel="noopener">GHSA-gqj6-5294-r46r</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Strict soft lock can chmod unrelated directory</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-gx76-c99x-2c96" target="_blank" rel="noopener">GHSA-gx76-c99x-2c96</a></td>
-     <td data-h="Package">aiohttp 3.14.3</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">AIOHTTP: Cookie from subdomain can remove Host-Only Scope from existing cookies</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-h4mc-mqxc-5vrm" target="_blank" rel="noopener">GHSA-h4mc-mqxc-5vrm</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Soft locks admit overlapping holders with a foreign procfs mount</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-hjx8-83j4-9x3q" target="_blank" rel="noopener">GHSA-hjx8-83j4-9x3q</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: ReadWriteLock can delete a private file from a leftover SQLite journal</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-j77v-qg7h-37qr" target="_blank" rel="noopener">GHSA-j77v-qg7h-37qr</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: SoftReadWriteLock timeout overrun on growing generation log</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jcqr-c9r9-vgjh" target="_blank" rel="noopener">GHSA-jcqr-c9r9-vgjh</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Read-only local account can stall strict lock acquisition on Windows</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jw9g-h6rh-jp8v" target="_blank" rel="noopener">GHSA-jw9g-h6rh-jp8v</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-q5j8-xrw5-8mhf" target="_blank" rel="noopener">GHSA-q5j8-xrw5-8mhf</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Writable strict sentinel can admit a soft lock beside its holder</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-qg3h-xpfc-449f" target="_blank" rel="noopener">GHSA-qg3h-xpfc-449f</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Crafted lock database delays free ReadWriteLock acquisition</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-qhq2-c99f-cqjv" target="_blank" rel="noopener">GHSA-qhq2-c99f-cqjv</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: Read-only handles can strand strict lock claims on Windows</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-v72p-9mx4-gh3c" target="_blank" rel="noopener">GHSA-v72p-9mx4-gh3c</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: ReadWriteLock write holds overlap on read-only SQLite header</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-vggp-mrgc-7g8j" target="_blank" rel="noopener">GHSA-vggp-mrgc-7g8j</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: ReadWriteLock write holds overlap after WAL header race</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-x3f4-g3q6-f985" target="_blank" rel="noopener">GHSA-x3f4-g3q6-f985</a></td>
-     <td data-h="Package">filelock 4.0.1</td>
-     <td data-h="Severity">low</td>
-     <td data-h="Summary">filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse</td>
     </tr>
    </tbody>
   </table>
@@ -925,9 +293,9 @@ footer a{color:var(--muted)}
    <dt>Maintainers</dt><dd>1</dd>
    <dt>Commits 90d</dt>
    <dd>
-    1
-<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-agents Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,6.0 14.8,6.0 15.7,6.0 16.5,6.0 17.4,6.0 18.2,6.0 19.1,6.0 19.9,6.0 20.8,6.0 21.6,6.0 22.5,6.0 23.3,6.0 24.2,6.0 25.1,6.0 25.9,6.0 26.8,6.0 27.6,6.0 28.5,6.0 29.3,6.0 30.2,6.0 31.0,6.0 31.9,6.0 32.7,6.0 33.6,6.0 34.4,6.0 35.3,6.0 36.2,6.0 37.0,6.0 37.9,6.0 38.7,6.0 39.6,6.0 40.4,6.0 41.3,6.0 42.1,6.0 43.0,6.0 43.8,6.0 44.7,6.0 45.6,6.0 46.4,6.0 47.3,6.0 48.1,6.0 49.0,6.0 49.8,6.0 50.7,6.0 51.5,6.0 52.4,6.0 53.2,6.0 54.1,6.0 54.9,6.0 55.8,6.0 56.7,6.0 57.5,6.0 58.4,6.0 59.2,6.0 60.1,6.0 60.9,6.0 61.8,6.0 62.6,6.0 63.5,6.0 64.3,6.0 65.2,6.0 66.0,6.0 66.9,6.0 67.8,6.0 68.6,6.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,12.7 77.1,12.7 78.0,12.7"></polyline><circle cx="78.0" cy="12.7" r="1.5" fill="currentColor"></circle></svg>   </dd>
-   <dt>Releases 90d</dt><dd>—<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-agents Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
+    3
+<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-agents Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,6.0 14.0,6.0 14.8,6.0 15.7,6.0 16.5,6.0 17.4,6.0 18.2,6.0 19.1,6.0 19.9,6.0 20.8,6.0 21.6,6.0 22.5,6.0 23.3,6.0 24.2,6.0 25.1,6.0 25.9,6.0 26.8,6.0 27.6,6.0 28.5,6.0 29.3,6.0 30.2,6.0 31.0,6.0 31.9,6.0 32.7,6.0 33.6,6.0 34.4,6.0 35.3,6.0 36.2,6.0 37.0,6.0 37.9,6.0 38.7,6.0 39.6,6.0 40.4,6.0 41.3,6.0 42.1,6.0 43.0,6.0 43.8,6.0 44.7,6.0 45.6,6.0 46.4,6.0 47.3,6.0 48.1,6.0 49.0,6.0 49.8,6.0 50.7,6.0 51.5,6.0 52.4,6.0 53.2,6.0 54.1,6.0 54.9,6.0 55.8,6.0 56.7,6.0 57.5,6.0 58.4,6.0 59.2,6.0 60.1,6.0 60.9,6.0 61.8,6.0 62.6,6.0 63.5,6.0 64.3,6.0 65.2,6.0 66.0,6.0 66.9,6.0 67.8,6.0 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,12.7 76.3,12.7 77.1,12.7 78.0,10.0"></polyline><circle cx="78.0" cy="10.0" r="1.5" fill="currentColor"></circle></svg>   </dd>
+   <dt>Releases 90d</dt><dd>—<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-agents Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
   </dl>
  </div>
 </section>
@@ -982,7 +350,7 @@ footer a{color:var(--muted)}
  </div>
  <div class="card">
   <ul>
-<li><a href="https://github.com/273v/kaos-agents">Repository</a></li><li><a href="https://pypi.org/project/kaos-agents/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-agents/actions/runs/52825987746">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-agents/actions/runs/52825987786">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-agents.json"><code>api/v1/package/kaos-agents.json</code> &mdash; downloadable evidence bundle</a></li>
+<li><a href="https://github.com/273v/kaos-agents">Repository</a></li><li><a href="https://pypi.org/project/kaos-agents/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-agents/actions/runs/53309488072">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-agents/actions/runs/53309488034">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-agents.json"><code>api/v1/package/kaos-agents.json</code> &mdash; downloadable evidence bundle</a></li>
   </ul>
  </div>
 </section>
@@ -1003,7 +371,7 @@ footer a{color:var(--muted)}
 </div>
 
 <footer>
- Generated 2027-01-01 00:34 UTC
+ Generated 2027-01-02 16:18 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>

@@ -125,7 +125,7 @@ footer a{color:var(--muted)}
   </nav>
  </div>
  <div class="meta" aria-label="Last generated">
-  Generated 2027-01-01 00:34 UTC
+  Generated 2027-01-02 16:18 UTC
  </div>
 </header>
 
@@ -536,17 +536,6 @@ footer a{color:var(--muted)}
       <tr>
        <td class="pkg" data-h="Package"><a href="package/kaos-agents.html">kaos-agents</a></td>
        <td data-h="Status"><span class="pill g" aria-label="Documented parser gap: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
-       <td class="mono" data-h="Component">protobuf</td>
-       <td class="mono" data-h="License">Apache-2.0</td>
-       <td data-h="Decision">
-<a href="license-policy.html#protobuf">Known license; parser fix tracked</a><br><span class="mono">audit B.4</span>       </td>
-       <td data-h="Explanation" class="finding-note">
-         PyPI license metadata gap; offline license book fallback
-       </td>
-      </tr>
-      <tr>
-       <td class="pkg" data-h="Package"><a href="package/kaos-agents.html">kaos-agents</a></td>
-       <td data-h="Status"><span class="pill g" aria-label="Documented parser gap: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
        <td class="mono" data-h="Component">py-rust-stemmers</td>
        <td class="mono" data-h="License">BSD-3-Clause</td>
        <td data-h="Decision">
@@ -608,20 +597,6 @@ footer a{color:var(--muted)}
       <tr id="license-findings-kaos-content">
        <td class="pkg" data-h="Package"><a href="package/kaos-content.html">kaos-content</a></td>
        <td data-h="Status"><span class="pill g" aria-label="Approved exception: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
-       <td class="mono" data-h="Component">certifi</td>
-       <td class="mono" data-h="License">MPL-2.0</td>
-       <td data-h="Decision">
-<a href="license-policy.html#certifi">Allowed by policy</a><br><span class="mono">audit A.1</span>       </td>
-       <td data-h="Explanation" class="finding-note">
-         <details>
-          <summary>Show rationale</summary>
-          <p>certifi ships the Mozilla CA bundle as cacert.pem plus a 30-line Python wrapper. MPL-2.0 is file-scoped (MPL-2.0 §3.3): obligations attach to the modified file, not the consuming codebase. We ship cacert.pem unmodified. This is the same posture requests, httpx, urllib3, aiohttp, boto3 take; Mozilla's own MPL FAQ confirms this interpretation. Standard enterprise legal-review outcome.</p>
-         </details>
-       </td>
-      </tr>
-      <tr>
-       <td class="pkg" data-h="Package"><a href="package/kaos-content.html">kaos-content</a></td>
-       <td data-h="Status"><span class="pill g" aria-label="Approved exception: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
        <td class="mono" data-h="Component">hypothesis</td>
        <td class="mono" data-h="License">MPL-2.0</td>
        <td data-h="Decision">
@@ -631,17 +606,6 @@ footer a{color:var(--muted)}
           <summary>Show rationale</summary>
           <p>hypothesis is a dev/test-only dependency declared in [dependency-groups].dev, never in [project].dependencies. A consumer who pip-installs kaos-content does not receive hypothesis. MPL-2.0 obligations cannot reach a shipped wheel.</p>
          </details>
-       </td>
-      </tr>
-      <tr>
-       <td class="pkg" data-h="Package"><a href="package/kaos-content.html">kaos-content</a></td>
-       <td data-h="Status"><span class="pill g" aria-label="Documented parser gap: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
-       <td class="mono" data-h="Component">imagehash</td>
-       <td class="mono" data-h="License">BSD-2-Clause</td>
-       <td data-h="Decision">
-<a href="license-policy.html#imagehash">Known license; parser fix tracked</a><br><span class="mono">audit B.4</span>       </td>
-       <td data-h="Explanation" class="finding-note">
-         Widen text-mine window
        </td>
       </tr>
       <tr>
@@ -707,17 +671,6 @@ footer a{color:var(--muted)}
        <td class="mono" data-h="License">MIT</td>
        <td data-h="Decision">
 <a href="license-policy.html#azure-core">Known license; parser fix tracked</a><br><span class="mono">audit B.4</span>       </td>
-       <td data-h="Explanation" class="finding-note">
-         Offline license book fallback
-       </td>
-      </tr>
-      <tr>
-       <td class="pkg" data-h="Package"><a href="package/kaos-llm-client.html">kaos-llm-client</a></td>
-       <td data-h="Status"><span class="pill g" aria-label="Documented parser gap: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
-       <td class="mono" data-h="Component">azure-identity</td>
-       <td class="mono" data-h="License">MIT</td>
-       <td data-h="Decision">
-<a href="license-policy.html#azure-identity">Known license; parser fix tracked</a><br><span class="mono">audit B.4</span>       </td>
        <td data-h="Explanation" class="finding-note">
          Offline license book fallback
        </td>
@@ -804,6 +757,17 @@ footer a{color:var(--muted)}
           <summary>Show rationale</summary>
           <p>certifi ships the Mozilla CA bundle as cacert.pem plus a 30-line Python wrapper. MPL-2.0 is file-scoped (MPL-2.0 §3.3): obligations attach to the modified file, not the consuming codebase. We ship cacert.pem unmodified. This is the same posture requests, httpx, urllib3, aiohttp, boto3 take; Mozilla's own MPL FAQ confirms this interpretation. Standard enterprise legal-review outcome.</p>
          </details>
+       </td>
+      </tr>
+      <tr>
+       <td class="pkg" data-h="Package"><a href="package/kaos-nlp-core.html">kaos-nlp-core</a></td>
+       <td data-h="Status"><span class="pill y" aria-label="Unknown license: Warn"><span class="gly" aria-hidden="true">⚠</span><span class="wd" aria-hidden="true">Warn</span></span></td>
+       <td class="mono" data-h="Component">core_detect</td>
+       <td class="mono" data-h="License">unknown</td>
+       <td data-h="Decision">
+<a href="license-policy.html">Needs triage</a>       </td>
+       <td data-h="Explanation" class="finding-note">
+         No parser-gap or allowlist entry exists for this component.
        </td>
       </tr>
       <tr>
@@ -904,17 +868,6 @@ footer a{color:var(--muted)}
        <td class="mono" data-h="License">Unlicense OR MIT</td>
        <td data-h="Decision">
 <a href="license-policy.html#same-file">Known license; parser fix tracked</a><br><span class="mono">audit B.3</span>       </td>
-       <td data-h="Explanation" class="finding-note">
-         crates.io enrichment retry
-       </td>
-      </tr>
-      <tr>
-       <td class="pkg" data-h="Package"><a href="package/kaos-nlp-core.html">kaos-nlp-core</a></td>
-       <td data-h="Status"><span class="pill g" aria-label="Documented parser gap: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
-       <td class="mono" data-h="Component">siphasher</td>
-       <td class="mono" data-h="License">MIT OR Apache-2.0</td>
-       <td data-h="Decision">
-<a href="license-policy.html#siphasher">Known license; parser fix tracked</a><br><span class="mono">audit B.3</span>       </td>
        <td data-h="Explanation" class="finding-note">
          crates.io enrichment retry
        </td>
@@ -1280,17 +1233,6 @@ footer a{color:var(--muted)}
       </tr>
       <tr>
        <td class="pkg" data-h="Package"><a href="package/kaos-pdf.html">kaos-pdf</a></td>
-       <td data-h="Status"><span class="pill g" aria-label="Documented parser gap: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
-       <td class="mono" data-h="Component">protobuf</td>
-       <td class="mono" data-h="License">Apache-2.0</td>
-       <td data-h="Decision">
-<a href="license-policy.html#protobuf">Known license; parser fix tracked</a><br><span class="mono">audit B.4</span>       </td>
-       <td data-h="Explanation" class="finding-note">
-         PyPI license metadata gap; offline license book fallback
-       </td>
-      </tr>
-      <tr>
-       <td class="pkg" data-h="Package"><a href="package/kaos-pdf.html">kaos-pdf</a></td>
        <td data-h="Status"><span class="pill g" aria-label="Approved exception: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></td>
        <td class="mono" data-h="Component">tqdm</td>
        <td class="mono" data-h="License">MPL-2.0 AND MIT</td>
@@ -1356,103 +1298,103 @@ footer a{color:var(--muted)}
   <div class="lic-list">
     <div class="lic g">
      <span class="spdx">MIT</span>
-     <span class="bar" role="img" aria-label="MIT: 598 of 1593 components">
-      <span style="width:37%"></span>
+     <span class="bar" role="img" aria-label="MIT: 588 of 1618 components">
+      <span style="width:36%"></span>
      </span>
-     <span class="ct">598</span>
+     <span class="ct">588</span>
      <span class="pill-wrap"><span class="pill g" aria-label="MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">MIT OR Apache-2.0</span>
-     <span class="bar" role="img" aria-label="MIT OR Apache-2.0: 283 of 1593 components">
-      <span style="width:17%"></span>
+     <span class="bar" role="img" aria-label="MIT OR Apache-2.0: 295 of 1618 components">
+      <span style="width:18%"></span>
      </span>
-     <span class="ct">283</span>
+     <span class="ct">295</span>
      <span class="pill-wrap"><span class="pill g" aria-label="MIT OR Apache-2.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">BSD-3-Clause</span>
-     <span class="bar" role="img" aria-label="BSD-3-Clause: 200 of 1593 components">
+     <span class="bar" role="img" aria-label="BSD-3-Clause: 207 of 1618 components">
       <span style="width:12%"></span>
      </span>
-     <span class="ct">200</span>
+     <span class="ct">207</span>
      <span class="pill-wrap"><span class="pill g" aria-label="BSD-3-Clause: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0</span>
-     <span class="bar" role="img" aria-label="Apache-2.0: 173 of 1593 components">
-      <span style="width:10%"></span>
+     <span class="bar" role="img" aria-label="Apache-2.0: 179 of 1618 components">
+      <span style="width:11%"></span>
      </span>
-     <span class="ct">173</span>
+     <span class="ct">179</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
+     <span class="spdx">Apache-2.0 OR MIT</span>
+     <span class="bar" role="img" aria-label="Apache-2.0 OR MIT: 37 of 1618 components">
+      <span style="width:2%"></span>
+     </span>
+     <span class="ct">37</span>
+     <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 OR MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+    </div>
+    <div class="lic g">
      <span class="spdx">Unicode-3.0</span>
-     <span class="bar" role="img" aria-label="Unicode-3.0: 36 of 1593 components">
+     <span class="bar" role="img" aria-label="Unicode-3.0: 36 of 1618 components">
       <span style="width:2%"></span>
      </span>
      <span class="ct">36</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Unicode-3.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">Apache-2.0 OR MIT</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 OR MIT: 34 of 1593 components">
+     <span class="spdx">BSD-2-Clause</span>
+     <span class="bar" role="img" aria-label="BSD-2-Clause: 34 of 1618 components">
       <span style="width:2%"></span>
      </span>
      <span class="ct">34</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 OR MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
-     <span class="spdx">BSD-2-Clause</span>
-     <span class="bar" role="img" aria-label="BSD-2-Clause: 33 of 1593 components">
-      <span style="width:2%"></span>
-     </span>
-     <span class="ct">33</span>
      <span class="pill-wrap"><span class="pill g" aria-label="BSD-2-Clause: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
-    <div class="lic g">
+    <div class="lic y">
      <span class="spdx">LicenseRef-unknown-ec5c82d8</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-ec5c82d8: 24 of 1593 components">
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-ec5c82d8: 24 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">24</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-ec5c82d8: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
-     <span class="spdx">ISC</span>
-     <span class="bar" role="img" aria-label="ISC: 19 of 1593 components">
-      <span style="width:1%"></span>
-     </span>
-     <span class="ct">19</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="ISC: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+     <span class="pill-wrap"><span class="pill y" aria-label="LicenseRef-unknown-ec5c82d8: Warn"><span class="gly" aria-hidden="true">⚠</span><span class="wd" aria-hidden="true">Warn</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 OR BSD-2-Clause</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 OR BSD-2-Clause: 18 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 OR BSD-2-Clause: 18 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">18</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 OR BSD-2-Clause: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">MPL-2.0</span>
-     <span class="bar" role="img" aria-label="MPL-2.0: 18 of 1593 components">
+     <span class="spdx">ISC</span>
+     <span class="bar" role="img" aria-label="ISC: 18 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">18</span>
+     <span class="pill-wrap"><span class="pill g" aria-label="ISC: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+    </div>
+    <div class="lic g">
+     <span class="spdx">MPL-2.0</span>
+     <span class="bar" role="img" aria-label="MPL-2.0: 17 of 1618 components">
+      <span style="width:1%"></span>
+     </span>
+     <span class="ct">17</span>
      <span class="pill-wrap"><span class="pill g" aria-label="MPL-2.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">PSF-2.0</span>
-     <span class="bar" role="img" aria-label="PSF-2.0: 18 of 1593 components">
+     <span class="bar" role="img" aria-label="PSF-2.0: 17 of 1618 components">
       <span style="width:1%"></span>
      </span>
-     <span class="ct">18</span>
+     <span class="ct">17</span>
      <span class="pill-wrap"><span class="pill g" aria-label="PSF-2.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">Python-2.0</span>
-     <span class="bar" role="img" aria-label="Python-2.0: 17 of 1593 components">
+     <span class="bar" role="img" aria-label="Python-2.0: 17 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">17</span>
@@ -1460,31 +1402,39 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 OR BSD-3-Clause</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 OR BSD-3-Clause: 16 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 OR BSD-3-Clause: 15 of 1618 components">
       <span style="width:1%"></span>
      </span>
-     <span class="ct">16</span>
+     <span class="ct">15</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 OR BSD-3-Clause: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0</span>
-     <span class="bar" role="img" aria-label="BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0: 12 of 1593 components">
+     <span class="spdx">MIT-0</span>
+     <span class="bar" role="img" aria-label="MIT-0: 15 of 1618 components">
+      <span style="width:1%"></span>
+     </span>
+     <span class="ct">15</span>
+     <span class="pill-wrap"><span class="pill g" aria-label="MIT-0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+    </div>
+    <div class="lic g">
+     <span class="spdx">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0</span>
+     <span class="bar" role="img" aria-label="BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0: 12 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">12</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+     <span class="pill-wrap"><span class="pill g" aria-label="BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT: 11 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT: 9 of 1618 components">
       <span style="width:1%"></span>
      </span>
-     <span class="ct">11</span>
+     <span class="ct">9</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">Unlicense OR MIT</span>
-     <span class="bar" role="img" aria-label="Unlicense OR MIT: 8 of 1593 components">
+     <span class="bar" role="img" aria-label="Unlicense OR MIT: 8 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">8</span>
@@ -1492,31 +1442,23 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">MIT-CMU</span>
-     <span class="bar" role="img" aria-label="MIT-CMU: 7 of 1593 components">
+     <span class="bar" role="img" aria-label="MIT-CMU: 7 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">7</span>
      <span class="pill-wrap"><span class="pill g" aria-label="MIT-CMU: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
-    <div class="lic g">
-     <span class="spdx">BSD-2-Clause OR Apache-2.0 OR MIT</span>
-     <span class="bar" role="img" aria-label="BSD-2-Clause OR Apache-2.0 OR MIT: 6 of 1593 components">
-      <span style="width:1%"></span>
-     </span>
-     <span class="ct">6</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="BSD-2-Clause OR Apache-2.0 OR MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
+    <div class="lic y">
      <span class="spdx">LicenseRef-unknown-30d4520d</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-30d4520d: 6 of 1593 components">
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-30d4520d: 6 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">6</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-30d4520d: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+     <span class="pill-wrap"><span class="pill y" aria-label="LicenseRef-unknown-30d4520d: Warn"><span class="gly" aria-hidden="true">⚠</span><span class="wd" aria-hidden="true">Warn</span></span></span>
     </div>
     <div class="lic r">
      <span class="spdx">MIT OR Apache-2.0 OR LGPL-2.1-or-later</span>
-     <span class="bar" role="img" aria-label="MIT OR Apache-2.0 OR LGPL-2.1-or-later: 5 of 1593 components">
+     <span class="bar" role="img" aria-label="MIT OR Apache-2.0 OR LGPL-2.1-or-later: 5 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">5</span>
@@ -1524,7 +1466,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">MPL-2.0 AND MIT</span>
-     <span class="bar" role="img" aria-label="MPL-2.0 AND MIT: 5 of 1593 components">
+     <span class="bar" role="img" aria-label="MPL-2.0 AND MIT: 5 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">5</span>
@@ -1532,7 +1474,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">(MIT OR Apache-2.0) AND Unicode-3.0</span>
-     <span class="bar" role="img" aria-label="(MIT OR Apache-2.0) AND Unicode-3.0: 4 of 1593 components">
+     <span class="bar" role="img" aria-label="(MIT OR Apache-2.0) AND Unicode-3.0: 4 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">4</span>
@@ -1540,31 +1482,39 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 WITH LLVM-exception</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 WITH LLVM-exception: 4 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 WITH LLVM-exception: 4 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">4</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 WITH LLVM-exception: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
+     <span class="spdx">BSD-2-Clause OR Apache-2.0 OR MIT</span>
+     <span class="bar" role="img" aria-label="BSD-2-Clause OR Apache-2.0 OR MIT: 4 of 1618 components">
+      <span style="width:1%"></span>
+     </span>
+     <span class="ct">4</span>
+     <span class="pill-wrap"><span class="pill g" aria-label="BSD-2-Clause OR Apache-2.0 OR MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+    </div>
+    <div class="lic g">
+     <span class="spdx">BSD-3-Clause AND MIT</span>
+     <span class="bar" role="img" aria-label="BSD-3-Clause AND MIT: 4 of 1618 components">
+      <span style="width:1%"></span>
+     </span>
+     <span class="ct">4</span>
+     <span class="pill-wrap"><span class="pill g" aria-label="BSD-3-Clause AND MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+    </div>
+    <div class="lic g">
      <span class="spdx">Zlib</span>
-     <span class="bar" role="img" aria-label="Zlib: 4 of 1593 components">
+     <span class="bar" role="img" aria-label="Zlib: 4 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">4</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Zlib: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">LicenseRef-unknown-e3b0c442</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-e3b0c442: 3 of 1593 components">
-      <span style="width:1%"></span>
-     </span>
-     <span class="ct">3</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-e3b0c442: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
      <span class="spdx">0BSD OR MIT OR Apache-2.0</span>
-     <span class="bar" role="img" aria-label="0BSD OR MIT OR Apache-2.0: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="0BSD OR MIT OR Apache-2.0: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
@@ -1572,7 +1522,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 OR BSL-1.0</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 OR BSL-1.0: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 OR BSL-1.0: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
@@ -1580,7 +1530,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 OR ISC OR MIT</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 OR ISC OR MIT: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 OR ISC OR MIT: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
@@ -1588,39 +1538,39 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 OR MIT OR Zlib</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 OR MIT OR Zlib: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 OR MIT OR Zlib: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 OR MIT OR Zlib: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
-    <div class="lic g">
-     <span class="spdx">LicenseRef-unknown-15934bcf</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-15934bcf: 2 of 1593 components">
-      <span style="width:1%"></span>
-     </span>
-     <span class="ct">2</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-15934bcf: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
+    <div class="lic y">
      <span class="spdx">LicenseRef-unknown-7dcb5226</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-7dcb5226: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-7dcb5226: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-7dcb5226: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+     <span class="pill-wrap"><span class="pill y" aria-label="LicenseRef-unknown-7dcb5226: Warn"><span class="gly" aria-hidden="true">⚠</span><span class="wd" aria-hidden="true">Warn</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">LicenseRef-unknown-df4fa55c</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-df4fa55c: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-df4fa55c: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
      <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-df4fa55c: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
+     <span class="spdx">LicenseRef-unknown-e3b0c442</span>
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-e3b0c442: 2 of 1618 components">
+      <span style="width:1%"></span>
+     </span>
+     <span class="ct">2</span>
+     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-e3b0c442: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+    </div>
+    <div class="lic g">
      <span class="spdx">MIT AND PSF-2.0</span>
-     <span class="bar" role="img" aria-label="MIT AND PSF-2.0: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="MIT AND PSF-2.0: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
@@ -1628,7 +1578,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">MIT OR Zlib OR Apache-2.0</span>
-     <span class="bar" role="img" aria-label="MIT OR Zlib OR Apache-2.0: 2 of 1593 components">
+     <span class="bar" role="img" aria-label="MIT OR Zlib OR Apache-2.0: 2 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">2</span>
@@ -1636,7 +1586,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">0BSD</span>
-     <span class="bar" role="img" aria-label="0BSD: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="0BSD: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1644,23 +1594,23 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Apache-2.0 AND ISC</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 AND ISC: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="Apache-2.0 AND ISC: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
      <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 AND ISC: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">Apache-2.0 AND MIT</span>
-     <span class="bar" role="img" aria-label="Apache-2.0 AND MIT: 1 of 1593 components">
+     <span class="spdx">BSD-3-Clause AND BSD-2-Clause</span>
+     <span class="bar" role="img" aria-label="BSD-3-Clause AND BSD-2-Clause: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="Apache-2.0 AND MIT: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
+     <span class="pill-wrap"><span class="pill g" aria-label="BSD-3-Clause AND BSD-2-Clause: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
      <span class="spdx">CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception</span>
-     <span class="bar" role="img" aria-label="CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1668,23 +1618,15 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">CC0-1.0 OR MIT-0 OR Apache-2.0</span>
-     <span class="bar" role="img" aria-label="CC0-1.0 OR MIT-0 OR Apache-2.0: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="CC0-1.0 OR MIT-0 OR Apache-2.0: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
      <span class="pill-wrap"><span class="pill g" aria-label="CC0-1.0 OR MIT-0 OR Apache-2.0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">LicenseRef-unknown-257a8106</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-257a8106: 1 of 1593 components">
-      <span style="width:1%"></span>
-     </span>
-     <span class="ct">1</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="LicenseRef-unknown-257a8106: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
      <span class="spdx">LicenseRef-unknown-a7af1b0a</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-a7af1b0a: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-a7af1b0a: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1692,7 +1634,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">LicenseRef-unknown-cb277f17</span>
-     <span class="bar" role="img" aria-label="LicenseRef-unknown-cb277f17: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="LicenseRef-unknown-cb277f17: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1700,7 +1642,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">MIT AND BSD-3-Clause</span>
-     <span class="bar" role="img" aria-label="MIT AND BSD-3-Clause: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="MIT AND BSD-3-Clause: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1708,23 +1650,15 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">MIT OR Apache-2.0 OR Zlib</span>
-     <span class="bar" role="img" aria-label="MIT OR Apache-2.0 OR Zlib: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="MIT OR Apache-2.0 OR Zlib: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
      <span class="pill-wrap"><span class="pill g" aria-label="MIT OR Apache-2.0 OR Zlib: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
     </div>
     <div class="lic g">
-     <span class="spdx">MIT-0</span>
-     <span class="bar" role="img" aria-label="MIT-0: 1 of 1593 components">
-      <span style="width:1%"></span>
-     </span>
-     <span class="ct">1</span>
-     <span class="pill-wrap"><span class="pill g" aria-label="MIT-0: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span></span>
-    </div>
-    <div class="lic g">
      <span class="spdx">Unlicense</span>
-     <span class="bar" role="img" aria-label="Unlicense: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="Unlicense: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1732,7 +1666,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="lic g">
      <span class="spdx">Zlib OR Apache-2.0 OR MIT</span>
-     <span class="bar" role="img" aria-label="Zlib OR Apache-2.0 OR MIT: 1 of 1593 components">
+     <span class="bar" role="img" aria-label="Zlib OR Apache-2.0 OR MIT: 1 of 1618 components">
       <span style="width:1%"></span>
      </span>
      <span class="ct">1</span>
@@ -1985,14 +1919,14 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 60</span>
-       <span class="chip g">Apache-2.0 &times; 36</span>
-       <span class="chip g">BSD-3-Clause &times; 25</span>
+       <span class="chip g">MIT &times; 61</span>
+       <span class="chip g">Apache-2.0 &times; 40</span>
+       <span class="chip g">BSD-3-Clause &times; 29</span>
        <span class="chip g">BSD-2-Clause &times; 4</span>
-       <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 2</span>
        <span class="chip g">ISC &times; 2</span>
-       <span class="chip g">PSF-2.0 &times; 2</span>
        <span class="chip g">Python-2.0 &times; 2</span>
+       <span class="chip g">0BSD &times; 1</span>
+       <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2018,13 +1952,13 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 29</span>
+       <span class="chip g">MIT &times; 28</span>
        <span class="chip g">BSD-3-Clause &times; 12</span>
        <span class="chip g">Apache-2.0 &times; 8</span>
        <span class="chip g">BSD-2-Clause &times; 4</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
      </span>
     </dd>
@@ -2051,14 +1985,14 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 26</span>
-       <span class="chip g">Apache-2.0 &times; 10</span>
+       <span class="chip g">MIT &times; 24</span>
+       <span class="chip g">Apache-2.0 &times; 11</span>
        <span class="chip g">BSD-3-Clause &times; 9</span>
-       <span class="chip g">BSD-2-Clause &times; 2</span>
-       <span class="chip g">MPL-2.0 &times; 2</span>
+       <span class="chip g">BSD-2-Clause &times; 3</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
-       <span class="chip g">ISC &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND MIT &times; 1</span>
+       <span class="chip g">MIT AND BSD-3-Clause &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2084,14 +2018,14 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 26</span>
+       <span class="chip g">MIT &times; 25</span>
        <span class="chip g">BSD-3-Clause &times; 9</span>
        <span class="chip g">Apache-2.0 &times; 2</span>
        <span class="chip g">BSD-2-Clause &times; 2</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
+       <span class="chip g">MIT-0 &times; 1</span>
        <span class="chip g">MPL-2.0 &times; 1</span>
-       <span class="chip g">PSF-2.0 &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2118,13 +2052,13 @@ footer a{color:var(--muted)}
     <dd>
      <span class="pchips">
        <span class="chip g">MIT OR Apache-2.0 &times; 37</span>
-       <span class="chip g">MIT &times; 35</span>
+       <span class="chip g">MIT &times; 34</span>
        <span class="chip g">BSD-3-Clause &times; 11</span>
        <span class="chip g">Apache-2.0 &times; 9</span>
        <span class="chip g">Apache-2.0 OR MIT &times; 3</span>
-       <span class="chip g">Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT &times; 2</span>
-       <span class="chip g">BSD-2-Clause OR Apache-2.0 OR MIT &times; 2</span>
        <span class="chip g">Python-2.0 &times; 2</span>
+       <span class="chip g">(MIT OR Apache-2.0) AND Unicode-3.0 &times; 1</span>
+       <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2153,11 +2087,11 @@ footer a{color:var(--muted)}
        <span class="chip g">MIT &times; 36</span>
        <span class="chip g">BSD-3-Clause &times; 10</span>
        <span class="chip g">Apache-2.0 &times; 7</span>
-       <span class="chip g">LicenseRef-unknown-e3b0c442 &times; 2</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
        <span class="chip g">BSD-2-Clause &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
+       <span class="chip g">LicenseRef-unknown-e3b0c442 &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2183,13 +2117,13 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 32</span>
+       <span class="chip g">MIT &times; 31</span>
        <span class="chip g">BSD-3-Clause &times; 10</span>
        <span class="chip g">Apache-2.0 &times; 9</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
        <span class="chip g">BSD-2-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
      </span>
     </dd>
@@ -2216,14 +2150,14 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 29</span>
+       <span class="chip g">MIT &times; 28</span>
        <span class="chip g">BSD-3-Clause &times; 10</span>
        <span class="chip g">Apache-2.0 &times; 5</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
        <span class="chip g">BSD-2-Clause &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
-       <span class="chip g">MPL-2.0 &times; 1</span>
+       <span class="chip g">MIT-0 &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2250,7 +2184,7 @@ footer a{color:var(--muted)}
     <dd>
      <span class="pchips">
        <span class="chip g">MIT &times; 36</span>
-       <span class="chip g">BSD-3-Clause &times; 17</span>
+       <span class="chip g">BSD-3-Clause &times; 19</span>
        <span class="chip g">Apache-2.0 &times; 13</span>
        <span class="chip g">MIT OR Apache-2.0 &times; 12</span>
        <span class="chip g">BSD-2-Clause &times; 2</span>
@@ -2312,13 +2246,13 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT OR Apache-2.0 &times; 88</span>
-       <span class="chip g">MIT &times; 31</span>
+       <span class="chip g">MIT OR Apache-2.0 &times; 96</span>
+       <span class="chip g">MIT &times; 33</span>
        <span class="chip g">Unicode-3.0 &times; 18</span>
-       <span class="chip g">Apache-2.0 OR MIT &times; 14</span>
-       <span class="chip g">LicenseRef-unknown-ec5c82d8 &times; 11</span>
+       <span class="chip g">Apache-2.0 OR MIT &times; 16</span>
+       <span class="chip y">LicenseRef-unknown-ec5c82d8 &times; 11</span>
+       <span class="chip g">Apache-2.0 &times; 9</span>
        <span class="chip g">BSD-3-Clause &times; 9</span>
-       <span class="chip g">Apache-2.0 &times; 8</span>
        <span class="chip g">Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT &times; 4</span>
      </span>
     </dd>
@@ -2332,7 +2266,7 @@ footer a{color:var(--muted)}
  </details>
  <details class="pkg-detail">
   <summary>
-   <span class="pname">kaos-nlp-transformers <span class="pmeta">0.1.10</span></span>
+   <span class="pname">kaos-nlp-transformers <span class="pmeta">0.1.12</span></span>
    <span class="pmeta">
 <span class="pill y" aria-label="SBOM (manifest only): Warn"><span class="gly" aria-hidden="true">⚠</span><span class="wd" aria-hidden="true">Warn</span></span>
  <span class="pill r" aria-label="No attestation: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>   </span>
@@ -2341,16 +2275,16 @@ footer a{color:var(--muted)}
    <dl class="kv">
     <dt>SBOM</dt>
     <dd>
-       <a href="api/v1/sbom/kaos-nlp-transformers-0.1.10.cdx.json">CycloneDX (mirror)</a> &middot;        <a href="https://github.com/273v/kaos-nlp-transformers/releases/download/v0.1.10/kaos-nlp-transformers-0.1.10.cdx.json">CycloneDX (GitHub Release)</a>    </dd>
+       <a href="api/v1/sbom/kaos-nlp-transformers-0.1.12.cdx.json">CycloneDX (mirror)</a> &middot;        <a href="https://github.com/273v/kaos-nlp-transformers/releases/download/v0.1.12/kaos-nlp-transformers-0.1.12.cdx.json">CycloneDX (GitHub Release)</a>    </dd>
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT OR Apache-2.0 &times; 146</span>
-       <span class="chip g">MIT &times; 74</span>
+       <span class="chip g">MIT OR Apache-2.0 &times; 150</span>
+       <span class="chip g">MIT &times; 75</span>
        <span class="chip g">Apache-2.0 &times; 20</span>
        <span class="chip g">Unicode-3.0 &times; 18</span>
-       <span class="chip g">Apache-2.0 OR MIT &times; 16</span>
-       <span class="chip g">BSD-3-Clause &times; 15</span>
+       <span class="chip g">Apache-2.0 OR MIT &times; 17</span>
+       <span class="chip g">BSD-3-Clause &times; 16</span>
        <span class="chip g">LicenseRef-unknown-ec5c82d8 &times; 13</span>
        <span class="chip g">Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT &times; 5</span>
      </span>
@@ -2378,13 +2312,13 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 33</span>
+       <span class="chip g">MIT &times; 32</span>
        <span class="chip g">BSD-3-Clause &times; 12</span>
        <span class="chip g">Apache-2.0 &times; 8</span>
        <span class="chip g">BSD-2-Clause &times; 2</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
      </span>
     </dd>
@@ -2411,13 +2345,13 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 38</span>
+       <span class="chip g">MIT &times; 37</span>
        <span class="chip g">BSD-3-Clause &times; 15</span>
        <span class="chip g">Apache-2.0 &times; 12</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
        <span class="chip g">BSD-2-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
      </span>
     </dd>
@@ -2444,13 +2378,13 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 30</span>
+       <span class="chip g">MIT &times; 28</span>
        <span class="chip g">BSD-3-Clause &times; 11</span>
        <span class="chip g">Apache-2.0 &times; 8</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
        <span class="chip g">BSD-2-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
      </span>
     </dd>
@@ -2477,14 +2411,14 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 30</span>
+       <span class="chip g">MIT &times; 29</span>
        <span class="chip g">BSD-3-Clause &times; 10</span>
        <span class="chip g">Apache-2.0 &times; 6</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
        <span class="chip g">BSD-2-Clause &times; 1</span>
        <span class="chip g">ISC &times; 1</span>
-       <span class="chip g">MPL-2.0 &times; 1</span>
+       <span class="chip g">MIT-0 &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2541,14 +2475,14 @@ footer a{color:var(--muted)}
     <dt>Top licenses</dt>
     <dd>
      <span class="pchips">
-       <span class="chip g">MIT &times; 36</span>
+       <span class="chip g">MIT &times; 34</span>
        <span class="chip g">BSD-3-Clause &times; 11</span>
        <span class="chip g">Apache-2.0 &times; 8</span>
        <span class="chip g">BSD-2-Clause &times; 2</span>
        <span class="chip g">ISC &times; 2</span>
        <span class="chip g">Apache-2.0 OR BSD-2-Clause &times; 1</span>
        <span class="chip g">Apache-2.0 OR BSD-3-Clause &times; 1</span>
-       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 &times; 1</span>
+       <span class="chip g">BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0 &times; 1</span>
      </span>
     </dd>
     <dt>Wheel matrix</dt>
@@ -2580,7 +2514,7 @@ footer a{color:var(--muted)}
 </main>
 
 <footer>
- Generated 2027-01-01 00:34 UTC
+ Generated 2027-01-02 16:18 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>

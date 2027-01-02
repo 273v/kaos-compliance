@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.15",
       "pypi_url": "https://pypi.org/project/kaos-nlp-core/0.1.15/",
-      "main_head_sha": "9e85c560fc8528e2deefb8b47b07dd9035184545",
+      "main_head_sha": "c727756b6d524e88969879d8cace0c358068d122",
       "latest_tag": "v0.1.15",
       "latest_tag_sha": "1227a0527befb89e203a36e7036f625ca1cc56c4",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:43:40Z"
+      "last_commit_at": "2027-01-02T14:06:24Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826195199,
-      "workflow_run_url": "https://github.com/273v/kaos-nlp-core/actions/runs/52826195199",
-      "head_sha": "9e85c560fc8528e2deefb8b47b07dd9035184545",
-      "run_completed_at": "2026-12-30T19:47:22Z",
+      "workflow_run_id": 53308089310,
+      "workflow_run_url": "https://github.com/273v/kaos-nlp-core/actions/runs/53308089310",
+      "head_sha": "c727756b6d524e88969879d8cace0c358068d122",
+      "run_completed_at": "2027-01-02T14:09:22Z",
       "matrix": [
         {
           "name": "test (linux-x64 / Python 3.14t)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826195167,
-      "workflow_run_url": "https://github.com/273v/kaos-nlp-core/actions/runs/52826195167",
+      "workflow_run_id": 53308089437,
+      "workflow_run_url": "https://github.com/273v/kaos-nlp-core/actions/runs/53308089437",
       "jobs": [
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:44:19Z"
-        },
-        {
-          "name": "vulture (dead-code scan)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-12-30T19:44:01Z"
+          "completed_at": "2027-01-02T14:06:42Z"
         },
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:44:01Z"
+          "completed_at": "2027-01-02T14:06:41Z"
+        },
+        {
+          "name": "vulture (dead-code scan)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2027-01-02T14:06:40Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:44:19Z",
+      "run_completed_at": "2027-01-02T14:06:42Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206501078,
       "full_workflow_run_url": "https://github.com/273v/kaos-nlp-core/actions/runs/52206501078",
@@ -128,20 +128,17 @@
       "full_run_completed_at": "2026-12-28T02:05:23Z"
     },
     "open_prs": {
-      "count": 4,
+      "count": 1,
       "titles": [
-        "#104 chore(deps): bump the cargo-minor group across 1 directory with 12 updates",
-        "#103 chore(deps): bump the deps-minor group across 1 directory with 8 updates",
-        "#96 chore(deps): bump the actions-all group across 1 directory with 7 updates",
-        "#84 chore(deps): bump zstd from 0.13.3 to 0.14.0"
+        "#104 chore(deps): bump the cargo-minor group across 1 directory with 12 updates"
       ],
-      "oldest_age_days": 94,
-      "dependabot_count": 4
+      "oldest_age_days": 19,
+      "dependabot_count": 1
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 93,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 94,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.15",
@@ -178,34 +175,36 @@
         "total_count": 6
       },
       "sbom": {
-        "components_count": 211,
+        "components_count": 226,
         "license_breakdown": {
-          "MIT": 31,
+          "MIT": 33,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 9,
-          "Apache-2.0": 8,
+          "Apache-2.0": 9,
           "Apache-2.0 OR BSD-3-Clause": 1,
-          "MIT OR Apache-2.0": 88,
-          "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0": 1,
+          "MIT OR Apache-2.0": 96,
+          "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0": 1,
           "Apache-2.0 OR BSD-2-Clause": 1,
           "BSD-2-Clause": 3,
           "PSF-2.0": 1,
           "0BSD OR MIT OR Apache-2.0": 1,
           "Unlicense OR MIT": 3,
-          "Apache-2.0 OR MIT": 14,
+          "Apache-2.0 OR MIT": 16,
           "CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception": 1,
           "CC0-1.0 OR MIT-0 OR Apache-2.0": 1,
+          "LicenseRef-unknown-ec5c82d8": 11,
           "LicenseRef-unknown-7dcb5226": 1,
           "Zlib": 2,
           "LicenseRef-unknown-30d4520d": 4,
           "Unicode-3.0": 18,
           "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT": 4,
-          "LicenseRef-unknown-ec5c82d8": 11,
           "MIT OR Zlib OR Apache-2.0": 1,
           "MIT OR Apache-2.0 OR LGPL-2.1-or-later": 2,
           "Apache-2.0 WITH LLVM-exception": 1,
           "(MIT OR Apache-2.0) AND Unicode-3.0": 1,
-          "BSD-2-Clause OR Apache-2.0 OR MIT": 2
+          "BSD-2-Clause OR Apache-2.0 OR MIT": 2,
+          "BSD-3-Clause AND BSD-2-Clause": 1
         },
         "weak_copyleft": [
           "certifi",
@@ -213,6 +212,7 @@
         ],
         "strong_copyleft": [],
         "unknown_license": [
+          "core_detect",
           "fnv",
           "fst",
           "matrixmultiply",
@@ -221,7 +221,6 @@
           "rawpointer",
           "rusty-fork",
           "same-file",
-          "siphasher",
           "utf8-ranges",
           "version_check",
           "wait-timeout",
@@ -238,52 +237,15 @@
       "dco_signoff_rate_90d": 0.5,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 2,
+      "commits_90d": 4,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "quality",
-            "test",
-            "build",
-            "bandit (static security)",
-            "gitleaks (incremental)",
-            "vulture (dead-code scan)",
-            "rust-test (no PyO3)"
-          ],
-          "checks": [
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            },
-            {
-              "context": "rust-test (no PyO3)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -297,8 +259,8 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 45.544,
-      "open_pr_count": 4,
+      "median_pr_age_days": 19.034,
+      "open_pr_count": 1,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,
       "errors": []
@@ -312,7 +274,7 @@
         "tests_count": 1931
       },
       "rust": {
-        "src_loc": 28282,
+        "src_loc": 28182,
         "tests_loc": 1560,
         "src_files": 87,
         "tests_files": 11,
@@ -322,231 +284,16 @@
     },
     "advisories": {
       "source": "osv.dev",
-      "scanned_components": 211,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.2.25",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "id": "RUSTSEC-2026-0391",
-          "aliases": [],
-          "package": "zstd",
-          "version": "0.13.3",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Data from an abandoned stream leaks into the next stream on a reused context",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0391"
-        },
-        {
-          "id": "RUSTSEC-2026-0395",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Use-after-free with `CParameter::StableInBuffer`",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0395"
-        },
-        {
-          "id": "RUSTSEC-2026-0396",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "`Seekable` reads a NULL or out-of-bounds seek table",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0396"
-        },
-        {
-          "id": "RUSTSEC-2026-0397",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "`OutBuffer::around_pos` exposes uninitialized memory",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0397"
-        },
-        {
-          "id": "RUSTSEC-2026-0398",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "`Seekable::decompress` sets a `Vec` length beyond its capacity for offsets past the end",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0398"
-        },
-        {
-          "id": "RUSTSEC-2026-0399",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Use-after-free through `init_using_cdict` and `init_using_ddict`",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0399"
-        },
-        {
-          "id": "RUSTSEC-2026-0400",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Use-after-free of a dictionary after a one-shot call on a context with an open stream",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0400"
-        },
-        {
-          "id": "RUSTSEC-2026-0401",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Out-of-bounds read in `train_from_buffer` when sample sizes overflow",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0401"
-        },
-        {
-          "id": "RUSTSEC-2026-0402",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Heap buffer overflow in `CCtx::try_clone` on a multithreaded context",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0402"
-        },
-        {
-          "id": "RUSTSEC-2026-0403",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Uninitialized memory exposed when streaming decompression of a legacy frame fails",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0403"
-        },
-        {
-          "id": "RUSTSEC-2026-0404",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Double free in `DCtx::try_clone`",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0404"
-        },
-        {
-          "id": "RUSTSEC-2026-0405",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Out-of-bounds read with an out-of-range `InBuffer::pos`",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0405"
-        },
-        {
-          "id": "RUSTSEC-2026-0406",
-          "aliases": [],
-          "package": "zstd-safe",
-          "version": "7.3.0",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "Use-after-free when changing a multithreaded context with an unfinished frame",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0406"
-        },
-        {
-          "id": "RUSTSEC-2026-0410",
-          "aliases": [],
-          "package": "zstd-sys",
-          "version": "2.1.0+zstd.1.5.7",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "WebAssembly allocator shim corrupts memory on allocation failure",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0410"
-        },
-        {
-          "id": "RUSTSEC-2026-0486",
-          "aliases": [
-            "GHSA-jh2m-fhpj-3vr7"
-          ],
-          "package": "rustix",
-          "version": "1.1.5",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": "unsound",
-          "summary": "xattr functions mark unwritten bytes as initialized when given a zero-length buffer",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0486"
-        },
-        {
-          "id": "RUSTSEC-2026-0649",
-          "aliases": [],
-          "package": "serde_json",
-          "version": "1.0.151",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Deserializing RawValue from Map skips JSON validation",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649"
-        },
-        {
-          "id": "RUSTSEC-2026-0650",
-          "aliases": [],
-          "package": "serde_json",
-          "version": "1.0.151",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Parsing Value from untrusted input can overflow stack",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650"
-        },
-        {
-          "id": "RUSTSEC-2026-0659",
-          "aliases": [],
-          "package": "serde_json",
-          "version": "1.0.151",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659"
-        }
-      ],
+      "scanned_components": 226,
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 1,
+        "critical": 0,
         "high": 0,
         "moderate": 0,
         "low": 0,
-        "unknown": 18,
-        "total": 19
+        "unknown": 0,
+        "total": 0
       },
       "errors": []
     },

@@ -90,7 +90,7 @@ footer a{color:var(--muted)}
  <div class="triple">
   <span>License: Apache-2.0</span>
   <span>Runtime: Python 3.13+</span>
-  <span>Released: 2026-12-30</span>
+  <span>Released: 2027-01-02</span>
   <span><a href="https://github.com/273v/kaos-citations">Repository</a></span>
  </div>
 </header>
@@ -98,14 +98,68 @@ footer a{color:var(--muted)}
 <section aria-labelledby="changes-h">
  <h2 id="changes-h">Changes since last sweep</h2>
  <div class="card">
-  <p style="color:var(--muted);margin:0">No signal changes detected since 2026-12-31.</p>
+  <p style="margin:0 0 var(--s-2);font-size:0.8125rem;color:var(--muted);font-family:var(--mono)">
+   2027-01-01 &rarr; 2027-01-02
+  </p>
+  <ul style="margin:0;padding-left:var(--s-5)">
+    <li>
+     <span class="pill g" aria-label="updates_ok: better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>updates_ok</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      False &rarr; True
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="advisories_open: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>advisories_open</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      21 &rarr; 0
+     </span>
+    </li>
+    <li>
+     <span class="pill g" aria-label="Commits (90d): better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>Commits (90d)</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      2 &rarr; 4
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="Lines of code: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>Lines of code</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      10541 &rarr; 10540
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="Source LoC: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>Source LoC</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      7880 &rarr; 7879
+     </span>
+    </li>
+  </ul>
  </div>
 </section>
 
 <section aria-labelledby="sc-h">
  <div class="score-head">
   <h2 id="sc-h" style="margin:0">Trust scorecard</h2>
-  <div class="composite">Composite: 6/9 green</div>
+  <div class="composite">Composite: 7/9 green</div>
  </div>
  <div class="scorecard">
    <div class="check">
@@ -118,11 +172,11 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill r" aria-label="Security scans + dependency advisories: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 21 open advisories (OSV.dev): 2 critical, 7 high, 12 moderate</div></div>
+    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 0 open advisories across 61 locked dependencies (OSV.dev)</div></div>
    </div>
    <div class="check">
-    <span class="pill r" aria-label="Updates merged promptly: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">5 open PR(s), 5 from Dependabot; oldest 91 day(s) old</div></div>
+    <span class="pill g" aria-label="Updates merged promptly: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
+    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">No open PRs</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Signed release artifacts: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -211,147 +265,16 @@ footer a{color:var(--muted)}
  <div class="card">
   <dl class="kv">
    <dt>Open advisories</dt><dd>
-21 <span style="color:var(--muted);font-size:0.75rem">across 61 locked dependencies (OSV.dev)</span>   </dd>
+0 <span style="color:var(--muted);font-size:0.75rem">across 61 locked dependencies (OSV.dev)</span>   </dd>
    <dt>Maintenance notices</dt><dd>
 0   </dd>
    <dt>Fixed in 90d</dt><dd><span style="color:var(--muted)">not tracked</span></dd>
-   <dt>Open Dependabot PRs</dt><dd>5</dd>
+   <dt>Open Dependabot PRs</dt><dd>0</dd>
    <dt>Suppressions (total)</dt>
    <dd>
      <span style="color:var(--muted)">not inspected (sibling clone absent)</span>
    </dd>
   </dl>
-  <table class="grid" style="margin-top:var(--s-3)" aria-label="Open advisories against locked dependencies">
-   <thead><tr><th scope="col">Advisory</th><th scope="col">Package</th><th scope="col">Severity</th><th scope="col">Summary</th></tr></thead>
-   <tbody>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2" target="_blank" rel="noopener">GHSA-6q48-6c7w-9gw2</a></td>
-     <td data-h="Package">certifi 2026.5.20</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">certifi bundles emSign root CAs with compromised intermediate CA keys</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-ffc3-869f-jxw9" target="_blank" rel="noopener">GHSA-ffc3-869f-jxw9</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9j54-fg26-wv3r" target="_blank" rel="noopener">GHSA-9j54-fg26-wv3r</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">PyJWT: PyJWK accepts empty HMAC keys, bypassing PyJWT's empty-key validation</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9v7f-9g4p-ffgj" target="_blank" rel="noopener">GHSA-9v7f-9g4p-ffgj</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">PyJWT: PyJWKClient follows redirects when fetching JWKS</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-p4g4-x82p-q773" target="_blank" rel="noopener">GHSA-p4g4-x82p-q773</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-pxh4-856f-4h89" target="_blank" rel="noopener">GHSA-pxh4-856f-4h89</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99" target="_blank" rel="noopener">GHSA-qx49-fqc8-xw99</a></td>
-     <td data-h="Package">mcp 1.28.1</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Model Context Protocol Python SDK: OAuth client could send credentials to an authorization server chosen by the MCP server</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-r6x4-923q-g947" target="_blank" rel="noopener">GHSA-r6x4-923q-g947</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">PyJWT BOM Bypass</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-w2cx-738m-mc7w" target="_blank" rel="noopener">GHSA-w2cx-738m-mc7w</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">PyJWT accepts public JWK containers as HMAC secrets</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-2gx3-rcp4-g85q" target="_blank" rel="noopener">GHSA-2gx3-rcp4-g85q</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v" target="_blank" rel="noopener">GHSA-42vr-xj54-vc7v</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5h93-6whr-6q8j" target="_blank" rel="noopener">GHSA-5h93-6whr-6q8j</a></td>
-     <td data-h="Package">mcp 1.28.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Model Context Protocol Python SDK: HTTP client transports followed cross-origin redirects carrying custom headers and bodies</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-84m7-p3x7-pcfv" target="_blank" rel="noopener">GHSA-84m7-p3x7-pcfv</a></td>
-     <td data-h="Package">mcp 1.28.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">MCP Python SDK: Unbounded Session Accumulation in StreamableHTTP Transport Enables Resource Exhaustion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8wjv-2p76-3863" target="_blank" rel="noopener">GHSA-8wjv-2p76-3863</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Uncaught RecursionError in jwt.decode() on deeply nested token header</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-gvp8-978c-rx2q" target="_blank" rel="noopener">GHSA-gvp8-978c-rx2q</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT.decode() reintroduces options-dict mutation, enabling silent claim-verification bypass on dict reuse</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-hxm8-2xgr-2p9m" target="_blank" rel="noopener">GHSA-hxm8-2xgr-2p9m</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Non-canonical signature segments enable raw-token revocation bypass</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jwrc-g2q2-pq5p" target="_blank" rel="noopener">GHSA-jwrc-g2q2-pq5p</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-rwrf-2pqf-9j8j" target="_blank" rel="noopener">GHSA-rwrf-2pqf-9j8j</a></td>
-     <td data-h="Package">mcp 1.28.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Model Context Protocol Python SDK: Client fetched server-chosen $ref URLs while validating tool results against output schemas</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-w4fh-qvv9-3v23" target="_blank" rel="noopener">GHSA-w4fh-qvv9-3v23</a></td>
-     <td data-h="Package">mcp 1.28.1</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Model Context Protocol Python SDK: Server bearer-token authentication accepts tokens issued for a different resource server</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-w6j9-cwv2-h6wq" target="_blank" rel="noopener">GHSA-w6j9-cwv2-h6wq</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449" target="_blank" rel="noopener">GHSA-x33g-cr3x-6449</a></td>
-     <td data-h="Package">pyjwt 2.13.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion</td>
-    </tr>
-   </tbody>
-  </table>
   <p style="margin:var(--s-3) 0 0;color:var(--muted);font-size:0.75rem">
    Suppressions are markers that silence a linter, type-checker, or
    security scanner. See <a href="security.html#sup-h">security.html</a>
@@ -379,9 +302,9 @@ footer a{color:var(--muted)}
    <dt>Maintainers</dt><dd>1</dd>
    <dt>Commits 90d</dt>
    <dd>
-    2
-<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-citations Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,5.3 14.8,5.3 15.7,5.3 16.5,5.3 17.4,5.3 18.2,5.3 19.1,5.3 19.9,5.3 20.8,5.3 21.6,5.3 22.5,5.3 23.3,5.3 24.2,5.3 25.1,5.3 25.9,5.3 26.8,5.3 27.6,5.3 28.5,5.3 29.3,5.3 30.2,5.3 31.0,5.3 31.9,5.3 32.7,5.3 33.6,5.3 34.4,5.3 35.3,5.3 36.2,4.2 37.0,4.2 37.9,4.2 38.7,4.2 39.6,4.2 40.4,4.2 41.3,4.2 42.1,4.2 43.0,4.2 43.8,4.2 44.7,4.2 45.6,4.2 46.4,4.2 47.3,4.2 48.1,4.2 49.0,4.2 49.8,4.2 50.7,4.2 51.5,4.2 52.4,4.2 53.2,4.2 54.1,4.2 54.9,4.2 55.8,4.2 56.7,4.2 57.5,4.2 58.4,4.2 59.2,4.2 60.1,4.2 60.9,4.2 61.8,4.2 62.6,4.2 63.5,4.2 64.3,4.2 65.2,4.2 66.0,4.2 66.9,4.2 67.8,4.2 68.6,4.2 69.5,9.6 70.3,9.6 71.2,9.6 72.0,9.6 72.9,9.6 73.7,9.6 74.6,14.0 75.4,14.0 76.3,12.9 77.1,12.9 78.0,12.9"></polyline><circle cx="78.0" cy="12.9" r="1.5" fill="currentColor"></circle></svg>   </dd>
-   <dt>Releases 90d</dt><dd>1<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-citations Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,4.4 2.9,4.4 3.7,4.4 4.6,4.4 5.4,4.4 6.3,4.4 7.1,4.4 8.0,4.4 8.8,4.4 9.7,4.4 10.5,4.4 11.4,4.4 12.2,4.4 13.1,4.4 14.0,4.4 14.8,4.4 15.7,4.4 16.5,4.4 17.4,4.4 18.2,4.4 19.1,4.4 19.9,4.4 20.8,4.4 21.6,4.4 22.5,4.4 23.3,4.4 24.2,4.4 25.1,4.4 25.9,4.4 26.8,4.4 27.6,4.4 28.5,4.4 29.3,4.4 30.2,4.4 31.0,4.4 31.9,4.4 32.7,4.4 33.6,4.4 34.4,4.4 35.3,4.4 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,4.4 70.3,4.4 71.2,4.4 72.0,4.4 72.9,4.4 73.7,4.4 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
+    4
+<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-citations Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,5.3 14.0,5.3 14.8,5.3 15.7,5.3 16.5,5.3 17.4,5.3 18.2,5.3 19.1,5.3 19.9,5.3 20.8,5.3 21.6,5.3 22.5,5.3 23.3,5.3 24.2,5.3 25.1,5.3 25.9,5.3 26.8,5.3 27.6,5.3 28.5,5.3 29.3,5.3 30.2,5.3 31.0,5.3 31.9,5.3 32.7,5.3 33.6,5.3 34.4,5.3 35.3,4.2 36.2,4.2 37.0,4.2 37.9,4.2 38.7,4.2 39.6,4.2 40.4,4.2 41.3,4.2 42.1,4.2 43.0,4.2 43.8,4.2 44.7,4.2 45.6,4.2 46.4,4.2 47.3,4.2 48.1,4.2 49.0,4.2 49.8,4.2 50.7,4.2 51.5,4.2 52.4,4.2 53.2,4.2 54.1,4.2 54.9,4.2 55.8,4.2 56.7,4.2 57.5,4.2 58.4,4.2 59.2,4.2 60.1,4.2 60.9,4.2 61.8,4.2 62.6,4.2 63.5,4.2 64.3,4.2 65.2,4.2 66.0,4.2 66.9,4.2 67.8,4.2 68.6,9.6 69.5,9.6 70.3,9.6 71.2,9.6 72.0,9.6 72.9,9.6 73.7,14.0 74.6,14.0 75.4,12.9 76.3,12.9 77.1,12.9 78.0,10.7"></polyline><circle cx="78.0" cy="10.7" r="1.5" fill="currentColor"></circle></svg>   </dd>
+   <dt>Releases 90d</dt><dd>1<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-citations Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,4.4 2.9,4.4 3.7,4.4 4.6,4.4 5.4,4.4 6.3,4.4 7.1,4.4 8.0,4.4 8.8,4.4 9.7,4.4 10.5,4.4 11.4,4.4 12.2,4.4 13.1,4.4 14.0,4.4 14.8,4.4 15.7,4.4 16.5,4.4 17.4,4.4 18.2,4.4 19.1,4.4 19.9,4.4 20.8,4.4 21.6,4.4 22.5,4.4 23.3,4.4 24.2,4.4 25.1,4.4 25.9,4.4 26.8,4.4 27.6,4.4 28.5,4.4 29.3,4.4 30.2,4.4 31.0,4.4 31.9,4.4 32.7,4.4 33.6,4.4 34.4,4.4 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,4.4 69.5,4.4 70.3,4.4 71.2,4.4 72.0,4.4 72.9,4.4 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
   </dl>
  </div>
 </section>
@@ -390,7 +313,7 @@ footer a{color:var(--muted)}
  <h2 id="cm-h">Code surface area</h2>
  <div class="card">
    <div class="code-viz">
-    <svg class="activity-svg activity-stack" width="112" height="18" viewBox="0 0 112 18" role="img" aria-label="kaos-citations code surface: Python source 7880, Python tests 2661, Rust source 0, Rust tests 0 lines"><rect x="0.5" y="4.5" width="111" height="9" rx="2" fill="none" stroke="var(--border)"></rect><rect x="1.0" y="5" width="82.2" height="8" fill="var(--primary)"></rect><rect x="83.2" y="5" width="27.8" height="8" fill="var(--accent)"></rect></svg>
+    <svg class="activity-svg activity-stack" width="112" height="18" viewBox="0 0 112 18" role="img" aria-label="kaos-citations code surface: Python source 7879, Python tests 2661, Rust source 0, Rust tests 0 lines"><rect x="0.5" y="4.5" width="111" height="9" rx="2" fill="none" stroke="var(--border)"></rect><rect x="1.0" y="5" width="82.2" height="8" fill="var(--primary)"></rect><rect x="83.2" y="5" width="27.8" height="8" fill="var(--accent)"></rect></svg>
     <div class="code-legend" aria-hidden="true">
      <span><i class="sw py-src"></i>Py src</span>
      <span><i class="sw py-tests"></i>Py tests</span>
@@ -400,7 +323,7 @@ footer a{color:var(--muted)}
    </div>
   <dl class="kv">
    <dt>Python source (LoC)</dt>
-   <dd>7,880 across 31 files</dd>
+   <dd>7,879 across 31 files</dd>
    <dt>Python tests (LoC)</dt>
    <dd>2,661 across 23 files</dd>
    <dt>Rust source (LoC)</dt>
@@ -408,7 +331,7 @@ footer a{color:var(--muted)}
    <dt>Rust tests (LoC)</dt>
    <dd>—</dd>
    <dt>Source lines of code</dt>
-   <dd>10,541 LoC<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-citations Lines of code: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,14.0 2.9,14.0 3.7,14.0 4.6,14.0 5.4,14.0 6.3,14.0 7.1,14.0 8.0,14.0 8.8,14.0 9.7,14.0 10.5,14.0 11.4,14.0 12.2,14.0 13.1,14.0 14.0,14.0 14.8,14.0 15.7,14.0 16.5,14.0 17.4,14.0 18.2,14.0 19.1,14.0 19.9,14.0 20.8,14.0 21.6,14.0 22.5,14.0 23.3,14.0 24.2,14.0 25.1,14.0 25.9,14.0 26.8,14.0 27.6,14.0 28.5,14.0 29.3,14.0 30.2,14.0 31.0,14.0 31.9,14.0 32.7,14.0 33.6,14.0 34.4,14.0 35.3,14.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,2.0 70.3,2.0 71.2,2.0 72.0,2.0 72.9,2.0 73.7,2.0 74.6,2.0 75.4,2.0 76.3,2.0 77.1,2.0 78.0,2.0"></polyline><circle cx="78.0" cy="2.0" r="1.5" fill="currentColor"></circle></svg></dd>
+   <dd>10,540 LoC<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-citations Lines of code: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,14.0 2.9,14.0 3.7,14.0 4.6,14.0 5.4,14.0 6.3,14.0 7.1,14.0 8.0,14.0 8.8,14.0 9.7,14.0 10.5,14.0 11.4,14.0 12.2,14.0 13.1,14.0 14.0,14.0 14.8,14.0 15.7,14.0 16.5,14.0 17.4,14.0 18.2,14.0 19.1,14.0 19.9,14.0 20.8,14.0 21.6,14.0 22.5,14.0 23.3,14.0 24.2,14.0 25.1,14.0 25.9,14.0 26.8,14.0 27.6,14.0 28.5,14.0 29.3,14.0 30.2,14.0 31.0,14.0 31.9,14.0 32.7,14.0 33.6,14.0 34.4,14.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,2.0 70.3,2.0 71.2,2.0 72.0,2.0 72.9,2.0 73.7,2.0 74.6,2.0 75.4,2.0 76.3,2.0 77.1,2.0 78.0,2.2"></polyline><circle cx="78.0" cy="2.2" r="1.5" fill="currentColor"></circle></svg></dd>
   </dl>
   <p style="color:var(--muted);font-size:0.75rem;margin-top:var(--s-3)">
    Counts non-blank, non-comment lines (sloc). Excludes <code>.venv</code>,
@@ -436,7 +359,7 @@ footer a{color:var(--muted)}
  </div>
  <div class="card">
   <ul>
-<li><a href="https://github.com/273v/kaos-citations">Repository</a></li><li><a href="https://pypi.org/project/kaos-citations/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-citations/actions/runs/52825465211">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-citations/actions/runs/52825465192">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-citations.json"><code>api/v1/package/kaos-citations.json</code> &mdash; downloadable evidence bundle</a></li>
+<li><a href="https://github.com/273v/kaos-citations">Repository</a></li><li><a href="https://pypi.org/project/kaos-citations/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-citations/actions/runs/53307174190">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-citations/actions/runs/53307174150">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-citations.json"><code>api/v1/package/kaos-citations.json</code> &mdash; downloadable evidence bundle</a></li>
   </ul>
  </div>
 </section>
@@ -457,7 +380,7 @@ footer a{color:var(--muted)}
 </div>
 
 <footer>
- Generated 2027-01-01 00:34 UTC
+ Generated 2027-01-02 16:18 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>

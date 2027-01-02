@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.4",
       "pypi_url": "https://pypi.org/project/kaos-tabular/0.1.4/",
-      "main_head_sha": "2e2d88bcb7837ae54e990ab1e9d21c4fee80a2e8",
+      "main_head_sha": "897cffeb26c8d20b9196c54fa948658c169336c2",
       "latest_tag": "v0.1.4",
       "latest_tag_sha": "8d91256345ff1355c79cf02291da85fb823d9923",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:44:21Z"
+      "last_commit_at": "2027-01-02T14:19:15Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826314862,
-      "workflow_run_url": "https://github.com/273v/kaos-tabular/actions/runs/52826314862",
-      "head_sha": "2e2d88bcb7837ae54e990ab1e9d21c4fee80a2e8",
-      "run_completed_at": "2026-12-30T19:44:51Z",
+      "workflow_run_id": 53309562386,
+      "workflow_run_url": "https://github.com/273v/kaos-tabular/actions/runs/53309562386",
+      "head_sha": "897cffeb26c8d20b9196c54fa948658c169336c2",
+      "run_completed_at": "2027-01-02T14:19:40Z",
       "matrix": [
         {
           "name": "test (windows-x64 / Python 3.13)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826314861,
-      "workflow_run_url": "https://github.com/273v/kaos-tabular/actions/runs/52826314861",
+      "workflow_run_id": 53309562380,
+      "workflow_run_url": "https://github.com/273v/kaos-tabular/actions/runs/53309562380",
       "jobs": [
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:44:40Z"
+          "completed_at": "2027-01-02T14:19:29Z"
         },
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:44:41Z"
+          "completed_at": "2027-01-02T14:19:29Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:44:45Z"
+          "completed_at": "2027-01-02T14:19:32Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:44:45Z",
+      "run_completed_at": "2027-01-02T14:19:32Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206905569,
       "full_workflow_run_url": "https://github.com/273v/kaos-tabular/actions/runs/52206905569",
@@ -116,18 +116,15 @@
       "full_run_completed_at": "2026-12-28T02:06:09Z"
     },
     "open_prs": {
-      "count": 2,
-      "titles": [
-        "#61 chore(deps): bump the deps-minor group across 1 directory with 4 updates",
-        "#59 chore(deps): bump the actions-all group across 1 directory with 6 updates"
-      ],
-      "oldest_age_days": 66,
-      "dependabot_count": 2
+      "count": 0,
+      "titles": [],
+      "oldest_age_days": null,
+      "dependabot_count": 0
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 99,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 101,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.4",
@@ -158,8 +155,9 @@
       "sbom": {
         "components_count": 53,
         "license_breakdown": {
-          "MIT": 30,
+          "MIT": 29,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 10,
           "Apache-2.0": 6,
           "Apache-2.0 OR BSD-3-Clause": 1,
@@ -179,50 +177,18 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": 0.0,
+      "dco_signoff_rate_90d": 0.333,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 1,
+      "commits_90d": 3,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "bandit (static security)",
-            "vulture (dead-code scan)",
-            "quality",
-            "test",
-            "build",
-            "gitleaks (incremental)"
-          ],
-          "checks": [
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            },
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -236,19 +202,19 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 45.422,
-      "open_pr_count": 2,
+      "median_pr_age_days": null,
+      "open_pr_count": 0,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,
       "errors": []
     },
     "code_metrics": {
       "python": {
-        "src_loc": 2657,
-        "tests_loc": 2880,
+        "src_loc": 2664,
+        "tests_loc": 2904,
         "src_files": 11,
         "tests_files": 21,
-        "tests_count": 317
+        "tests_count": 319
       },
       "rust": {
         "src_loc": 0,
@@ -262,58 +228,15 @@
     "advisories": {
       "source": "osv.dev",
       "scanned_components": 53,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.4.22",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "id": "GHSA-42vr-xj54-vc7v",
-          "aliases": [
-            "CVE-2026-101918",
-            "PYSEC-2026-4141"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
-          "url": "https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v"
-        },
-        {
-          "id": "GHSA-x33g-cr3x-6449",
-          "aliases": [
-            "CVE-2026-102275",
-            "PYSEC-2026-4183"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
-          "url": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449"
-        }
-      ],
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 1,
+        "critical": 0,
         "high": 0,
-        "moderate": 2,
+        "moderate": 0,
         "low": 0,
         "unknown": 0,
-        "total": 3
+        "total": 0
       },
       "errors": []
     },

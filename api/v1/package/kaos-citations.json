@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.8",
       "pypi_url": "https://pypi.org/project/kaos-citations/0.1.8/",
-      "main_head_sha": "0ba5b6308122bde7fe342da8e184d1cfd6e4b425",
+      "main_head_sha": "533cc88e2f91bb9c2e6077411056e3b3c9a2f713",
       "latest_tag": "v0.1.8",
       "latest_tag_sha": "1bd0075eb3a35ac9624b5fba6e9f4e5778cd65ed",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:39:21Z"
+      "last_commit_at": "2027-01-02T13:58:28Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52825465211,
-      "workflow_run_url": "https://github.com/273v/kaos-citations/actions/runs/52825465211",
-      "head_sha": "0ba5b6308122bde7fe342da8e184d1cfd6e4b425",
-      "run_completed_at": "2026-12-30T19:40:19Z",
+      "workflow_run_id": 53307174190,
+      "workflow_run_url": "https://github.com/273v/kaos-citations/actions/runs/53307174190",
+      "head_sha": "533cc88e2f91bb9c2e6077411056e3b3c9a2f713",
+      "run_completed_at": "2027-01-02T13:59:06Z",
       "matrix": [
         {
           "name": "test (macos-arm64 / Python 3.13)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52825465192,
-      "workflow_run_url": "https://github.com/273v/kaos-citations/actions/runs/52825465192",
+      "workflow_run_id": 53307174150,
+      "workflow_run_url": "https://github.com/273v/kaos-citations/actions/runs/53307174150",
       "jobs": [
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:39:40Z"
+          "completed_at": "2027-01-02T13:58:45Z"
         },
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:39:38Z"
+          "completed_at": "2027-01-02T13:58:44Z"
         },
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:39:43Z"
+          "completed_at": "2027-01-02T13:58:40Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:39:43Z",
+      "run_completed_at": "2027-01-02T13:58:46Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52208281879,
       "full_workflow_run_url": "https://github.com/273v/kaos-citations/actions/runs/52208281879",
@@ -116,21 +116,15 @@
       "full_run_completed_at": "2026-12-28T02:17:28Z"
     },
     "open_prs": {
-      "count": 5,
-      "titles": [
-        "#69 chore(deps): Bump the deps-minor group across 1 directory with 6 updates",
-        "#66 chore(deps): Bump the actions-all group across 1 directory with 6 updates",
-        "#65 chore(deps): Bump certifi from 2026.5.20 to 2026.10.19",
-        "#64 chore(deps): Bump mcp from 1.28.1 to 1.30.0",
-        "#60 chore(deps): Bump pyjwt from 2.13.0 to 2.15.0"
-      ],
-      "oldest_age_days": 91,
-      "dependabot_count": 5
+      "count": 0,
+      "titles": [],
+      "oldest_age_days": null,
+      "dependabot_count": 0
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 48,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 50,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.8",
@@ -161,13 +155,14 @@
       "sbom": {
         "components_count": 61,
         "license_breakdown": {
-          "MIT": 29,
+          "MIT": 28,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 12,
           "BSD-2-Clause": 4,
           "Apache-2.0": 8,
           "Apache-2.0 OR BSD-3-Clause": 1,
-          "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0": 1,
+          "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0": 1,
           "Apache-2.0 OR BSD-2-Clause": 1,
           "Python-2.0": 1,
           "LicenseRef-unknown-df4fa55c": 1,
@@ -186,50 +181,18 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": 0.5,
+      "dco_signoff_rate_90d": 0.25,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 2,
+      "commits_90d": 4,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "bandit (static security)",
-            "vulture (dead-code scan)",
-            "quality",
-            "test",
-            "build",
-            "gitleaks (incremental)"
-          ],
-          "checks": [
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            },
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -243,15 +206,15 @@
         "NOTICE"
       ],
       "releases_90d": 1,
-      "median_pr_age_days": 66.656,
-      "open_pr_count": 5,
+      "median_pr_age_days": null,
+      "open_pr_count": 0,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": 144,
       "errors": []
     },
     "code_metrics": {
       "python": {
-        "src_loc": 7880,
+        "src_loc": 7879,
         "tests_loc": 2661,
         "src_files": 31,
         "tests_files": 23,
@@ -269,302 +232,15 @@
     "advisories": {
       "source": "osv.dev",
       "scanned_components": 61,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.5.20",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "id": "GHSA-ffc3-869f-jxw9",
-          "aliases": [
-            "CVE-2026-102268",
-            "PYSEC-2026-4145"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "PyJWT: Asymmetric-PEM detection bypass: whitespace/line-ending-mutated public keys skip the HS/asymmetric confusion guard",
-          "url": "https://osv.dev/vulnerability/GHSA-ffc3-869f-jxw9"
-        },
-        {
-          "id": "GHSA-9j54-fg26-wv3r",
-          "aliases": [
-            "CVE-2026-102266",
-            "PYSEC-2026-4143"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "PyJWT: PyJWK accepts empty HMAC keys, bypassing PyJWT's empty-key validation",
-          "url": "https://osv.dev/vulnerability/GHSA-9j54-fg26-wv3r"
-        },
-        {
-          "id": "GHSA-9v7f-9g4p-ffgj",
-          "aliases": [
-            "CVE-2026-102267",
-            "PYSEC-2026-4144"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "PyJWT: PyJWKClient follows redirects when fetching JWKS",
-          "url": "https://osv.dev/vulnerability/GHSA-9v7f-9g4p-ffgj"
-        },
-        {
-          "id": "GHSA-p4g4-x82p-q773",
-          "aliases": [
-            "CVE-2026-102271",
-            "PYSEC-2026-4149"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "PyJWT: Public keys in DER form are accepted as HMAC secrets, bypassing the CVE-2022-29217 guard",
-          "url": "https://osv.dev/vulnerability/GHSA-p4g4-x82p-q773"
-        },
-        {
-          "id": "GHSA-pxh4-856f-4h89",
-          "aliases": [],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "PyJWT: HS256/384/512 verify accepts empty HMAC key via oct JWK (PyJWK/PyJWKClient) enabling token forgery",
-          "url": "https://osv.dev/vulnerability/GHSA-pxh4-856f-4h89"
-        },
-        {
-          "id": "GHSA-qx49-fqc8-xw99",
-          "aliases": [
-            "CVE-2026-115563"
-          ],
-          "package": "mcp",
-          "version": "1.28.1",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "Model Context Protocol Python SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
-          "url": "https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99"
-        },
-        {
-          "id": "GHSA-r6x4-923q-g947",
-          "aliases": [
-            "CVE-2026-102272",
-            "PYSEC-2026-4150"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "PyJWT BOM Bypass",
-          "url": "https://osv.dev/vulnerability/GHSA-r6x4-923q-g947"
-        },
-        {
-          "id": "GHSA-w2cx-738m-mc7w",
-          "aliases": [
-            "CVE-2026-102273",
-            "PYSEC-2026-4151"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "PyJWT accepts public JWK containers as HMAC secrets",
-          "url": "https://osv.dev/vulnerability/GHSA-w2cx-738m-mc7w"
-        },
-        {
-          "id": "GHSA-2gx3-rcp4-g85q",
-          "aliases": [
-            "CVE-2026-101917",
-            "PYSEC-2026-4140"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: PyJWKClient still amplifies unauthenticated JWKS fetches on unknown kid values (incomplete fix of CVE-2026-48524)",
-          "url": "https://osv.dev/vulnerability/GHSA-2gx3-rcp4-g85q"
-        },
-        {
-          "id": "GHSA-42vr-xj54-vc7v",
-          "aliases": [
-            "CVE-2026-101918",
-            "PYSEC-2026-4141"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
-          "url": "https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v"
-        },
-        {
-          "id": "GHSA-5h93-6whr-6q8j",
-          "aliases": [
-            "CVE-2026-116685"
-          ],
-          "package": "mcp",
-          "version": "1.28.1",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "Model Context Protocol Python SDK: HTTP client transports followed cross-origin redirects carrying custom headers and bodies",
-          "url": "https://osv.dev/vulnerability/GHSA-5h93-6whr-6q8j"
-        },
-        {
-          "id": "GHSA-84m7-p3x7-pcfv",
-          "aliases": [
-            "CVE-2026-59951"
-          ],
-          "package": "mcp",
-          "version": "1.28.1",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "MCP Python SDK: Unbounded Session Accumulation in StreamableHTTP Transport Enables Resource Exhaustion",
-          "url": "https://osv.dev/vulnerability/GHSA-84m7-p3x7-pcfv"
-        },
-        {
-          "id": "GHSA-8wjv-2p76-3863",
-          "aliases": [
-            "CVE-2026-102265",
-            "PYSEC-2026-4142"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Uncaught RecursionError in jwt.decode() on deeply nested token header",
-          "url": "https://osv.dev/vulnerability/GHSA-8wjv-2p76-3863"
-        },
-        {
-          "id": "GHSA-gvp8-978c-rx2q",
-          "aliases": [
-            "CVE-2026-103001",
-            "PYSEC-2026-4146"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT.decode() reintroduces options-dict mutation, enabling silent claim-verification bypass on dict reuse",
-          "url": "https://osv.dev/vulnerability/GHSA-gvp8-978c-rx2q"
-        },
-        {
-          "id": "GHSA-hxm8-2xgr-2p9m",
-          "aliases": [
-            "CVE-2026-102269",
-            "PYSEC-2026-4147"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Non-canonical signature segments enable raw-token revocation bypass",
-          "url": "https://osv.dev/vulnerability/GHSA-hxm8-2xgr-2p9m"
-        },
-        {
-          "id": "GHSA-jwrc-g2q2-pq5p",
-          "aliases": [
-            "CVE-2026-102270",
-            "PYSEC-2026-4148"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.",
-          "url": "https://osv.dev/vulnerability/GHSA-jwrc-g2q2-pq5p"
-        },
-        {
-          "id": "GHSA-rwrf-2pqf-9j8j",
-          "aliases": [
-            "CVE-2026-116686"
-          ],
-          "package": "mcp",
-          "version": "1.28.1",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "Model Context Protocol Python SDK: Client fetched server-chosen $ref URLs while validating tool results against output schemas",
-          "url": "https://osv.dev/vulnerability/GHSA-rwrf-2pqf-9j8j"
-        },
-        {
-          "id": "GHSA-w4fh-qvv9-3v23",
-          "aliases": [
-            "CVE-2026-116684"
-          ],
-          "package": "mcp",
-          "version": "1.28.1",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "Model Context Protocol Python SDK: Server bearer-token authentication accepts tokens issued for a different resource server",
-          "url": "https://osv.dev/vulnerability/GHSA-w4fh-qvv9-3v23"
-        },
-        {
-          "id": "GHSA-w6j9-cwv2-h6wq",
-          "aliases": [
-            "CVE-2026-102274",
-            "PYSEC-2026-4152"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set",
-          "url": "https://osv.dev/vulnerability/GHSA-w6j9-cwv2-h6wq"
-        },
-        {
-          "id": "GHSA-x33g-cr3x-6449",
-          "aliases": [
-            "CVE-2026-102275",
-            "PYSEC-2026-4183"
-          ],
-          "package": "pyjwt",
-          "version": "2.13.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
-          "url": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449"
-        }
-      ],
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 2,
-        "high": 7,
-        "moderate": 12,
+        "critical": 0,
+        "high": 0,
+        "moderate": 0,
         "low": 0,
         "unknown": 0,
-        "total": 21
+        "total": 0
       },
       "errors": []
     },

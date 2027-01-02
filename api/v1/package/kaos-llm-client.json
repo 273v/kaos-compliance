@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.11",
       "pypi_url": "https://pypi.org/project/kaos-llm-client/0.1.11/",
-      "main_head_sha": "4b22d262547e0710209dcc6ebc6a3e95d4b4d311",
+      "main_head_sha": "e2d0997a62d9e4e986e124ed24bfa930ddc819eb",
       "latest_tag": "v0.1.11",
       "latest_tag_sha": "603749485b40cb4c8cce14c1e84238b6f9027c4d",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:42:59Z"
+      "last_commit_at": "2027-01-02T14:18:42Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826080453,
-      "workflow_run_url": "https://github.com/273v/kaos-llm-client/actions/runs/52826080453",
-      "head_sha": "4b22d262547e0710209dcc6ebc6a3e95d4b4d311",
-      "run_completed_at": "2026-12-30T19:43:33Z",
+      "workflow_run_id": 53309501902,
+      "workflow_run_url": "https://github.com/273v/kaos-llm-client/actions/runs/53309501902",
+      "head_sha": "e2d0997a62d9e4e986e124ed24bfa930ddc819eb",
+      "run_completed_at": "2027-01-02T14:19:12Z",
       "matrix": [
         {
           "name": "test (windows-x64 / Python 3.13)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826080686,
-      "workflow_run_url": "https://github.com/273v/kaos-llm-client/actions/runs/52826080686",
+      "workflow_run_id": 53309501939,
+      "workflow_run_url": "https://github.com/273v/kaos-llm-client/actions/runs/53309501939",
       "jobs": [
         {
-          "name": "vulture (dead-code scan)",
+          "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:43:21Z"
+          "completed_at": "2027-01-02T14:18:56Z"
         },
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:43:33Z"
+          "completed_at": "2027-01-02T14:18:54Z"
         },
         {
-          "name": "gitleaks (incremental)",
+          "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:43:20Z"
+          "completed_at": "2027-01-02T14:18:56Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:43:33Z",
+      "run_completed_at": "2027-01-02T14:18:56Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206504751,
       "full_workflow_run_url": "https://github.com/273v/kaos-llm-client/actions/runs/52206504751",
@@ -116,18 +116,15 @@
       "full_run_completed_at": "2026-12-28T02:02:51Z"
     },
     "open_prs": {
-      "count": 2,
-      "titles": [
-        "#67 chore(deps): bump the deps-minor group across 1 directory with 6 updates",
-        "#65 chore(deps): bump the actions-all group across 1 directory with 6 updates"
-      ],
-      "oldest_age_days": 66,
-      "dependabot_count": 2
+      "count": 0,
+      "titles": [],
+      "oldest_age_days": null,
+      "dependabot_count": 0
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 99,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 101,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.11",
@@ -159,8 +156,9 @@
         "components_count": 62,
         "license_breakdown": {
           "MIT": 36,
-          "LicenseRef-unknown-e3b0c442": 2,
+          "LicenseRef-unknown-e3b0c442": 1,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 10,
           "Apache-2.0": 7,
           "Apache-2.0 OR BSD-3-Clause": 1,
@@ -175,8 +173,7 @@
         ],
         "strong_copyleft": [],
         "unknown_license": [
-          "azure-core",
-          "azure-identity"
+          "azure-core"
         ],
         "sbom_artifact_path": "data/sbom/kaos-llm-client-0.1.11.cdx.json"
       },
@@ -186,47 +183,15 @@
       "dco_signoff_rate_90d": 0.0,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 1,
+      "commits_90d": 3,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "bandit (static security)",
-            "vulture (dead-code scan)",
-            "quality",
-            "test",
-            "build",
-            "gitleaks (incremental)"
-          ],
-          "checks": [
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            },
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -240,8 +205,8 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 45.532,
-      "open_pr_count": 2,
+      "median_pr_age_days": null,
+      "open_pr_count": 0,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,
       "errors": []
@@ -266,100 +231,15 @@
     "advisories": {
       "source": "osv.dev",
       "scanned_components": 62,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.4.22",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "id": "GHSA-8988-9cw3-xx77",
-          "aliases": [
-            "CVE-2026-97687",
-            "PYSEC-2026-4175"
-          ],
-          "package": "urllib3",
-          "version": "2.7.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "urllib3: HTTPS proxy TLS configuration may be ignored or overridden",
-          "url": "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77"
-        },
-        {
-          "id": "GHSA-vxq7-64xx-v4gw",
-          "aliases": [
-            "CVE-2026-97689",
-            "PYSEC-2026-4177"
-          ],
-          "package": "urllib3",
-          "version": "2.7.0",
-          "ecosystem": "pypi",
-          "severity": "high",
-          "informational": null,
-          "summary": "urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory",
-          "url": "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw"
-        },
-        {
-          "id": "GHSA-42vr-xj54-vc7v",
-          "aliases": [
-            "CVE-2026-101918",
-            "PYSEC-2026-4141"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
-          "url": "https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v"
-        },
-        {
-          "id": "GHSA-gh4c-6fx4-qh6g",
-          "aliases": [
-            "CVE-2026-97688",
-            "PYSEC-2026-4176"
-          ],
-          "package": "urllib3",
-          "version": "2.7.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "urllib3: Chunked Deflate streaming can enter an infinite loop",
-          "url": "https://osv.dev/vulnerability/GHSA-gh4c-6fx4-qh6g"
-        },
-        {
-          "id": "GHSA-x33g-cr3x-6449",
-          "aliases": [
-            "CVE-2026-102275",
-            "PYSEC-2026-4183"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
-          "url": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449"
-        }
-      ],
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 1,
-        "high": 2,
-        "moderate": 3,
+        "critical": 0,
+        "high": 0,
+        "moderate": 0,
         "low": 0,
         "unknown": 0,
-        "total": 6
+        "total": 0
       },
       "errors": []
     },

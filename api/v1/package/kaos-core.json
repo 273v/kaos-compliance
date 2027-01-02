@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.5",
       "pypi_url": "https://pypi.org/project/kaos-core/0.1.5/",
-      "main_head_sha": "401ab45c9aadc4da339fb83fa1d326ac9c12a743",
+      "main_head_sha": "d6f20c7d69ddf59ac424b05c5861f922f1342433",
       "latest_tag": "v0.1.5",
       "latest_tag_sha": "55f473fa9397a237797027c393d89b97858afe97",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:42:42Z"
+      "last_commit_at": "2027-01-02T14:18:55Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826032432,
-      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/52826032432",
-      "head_sha": "401ab45c9aadc4da339fb83fa1d326ac9c12a743",
-      "run_completed_at": "2026-12-30T19:43:26Z",
+      "workflow_run_id": 53309525299,
+      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/53309525299",
+      "head_sha": "d6f20c7d69ddf59ac424b05c5861f922f1342433",
+      "run_completed_at": "2027-01-02T14:19:22Z",
       "matrix": [
         {
           "name": "test (linux-x64 / Python 3.15)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826032472,
-      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/52826032472",
+      "workflow_run_id": 53309525259,
+      "workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/53309525259",
       "jobs": [
+        {
+          "name": "bandit (static security)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2027-01-02T14:19:11Z"
+        },
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:42:59Z"
+          "completed_at": "2027-01-02T14:19:10Z"
         },
         {
           "name": "gitleaks (incremental)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:43:03Z"
-        },
-        {
-          "name": "bandit (static security)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-12-30T19:43:00Z"
+          "completed_at": "2027-01-02T14:19:05Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:43:03Z",
+      "run_completed_at": "2027-01-02T14:19:12Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52206766071,
       "full_workflow_run_url": "https://github.com/273v/kaos-core/actions/runs/52206766071",
@@ -116,19 +116,15 @@
       "full_run_completed_at": "2026-12-28T02:05:12Z"
     },
     "open_prs": {
-      "count": 3,
-      "titles": [
-        "#76 chore(deps): bump the deps-minor group across 1 directory with 8 updates",
-        "#71 chore(deps): bump the actions-all group across 1 directory with 6 updates",
-        "#70 chore(deps): bump certifi from 2026.4.22 to 2026.10.19"
-      ],
-      "oldest_age_days": 67,
-      "dependabot_count": 3
+      "count": 0,
+      "titles": [],
+      "oldest_age_days": null,
+      "dependabot_count": 0
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 191,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 192,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.5",
@@ -159,8 +155,9 @@
       "sbom": {
         "components_count": 44,
         "license_breakdown": {
-          "MIT": 26,
+          "MIT": 25,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 9,
           "Apache-2.0": 2,
           "Apache-2.0 OR BSD-3-Clause": 1,
@@ -182,47 +179,15 @@
       "dco_signoff_rate_90d": 0.0,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 1,
+      "commits_90d": 3,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "bandit (static security)",
-            "vulture (dead-code scan)",
-            "quality",
-            "test",
-            "build",
-            "gitleaks (incremental)"
-          ],
-          "checks": [
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            },
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -236,8 +201,8 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 66.492,
-      "open_pr_count": 3,
+      "median_pr_age_days": null,
+      "open_pr_count": 0,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,
       "errors": []
@@ -262,30 +227,15 @@
     "advisories": {
       "source": "osv.dev",
       "scanned_components": 44,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.4.22",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        }
-      ],
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 1,
+        "critical": 0,
         "high": 0,
         "moderate": 0,
         "low": 0,
         "unknown": 0,
-        "total": 1
+        "total": 0
       },
       "errors": []
     },

@@ -90,7 +90,7 @@ footer a{color:var(--muted)}
  <div class="triple">
   <span>License: Apache-2.0</span>
   <span>Runtime: Python 3.13+</span>
-  <span>Released: 2026-12-30</span>
+  <span>Released: 2027-01-02</span>
   <span><a href="https://github.com/273v/kaos-graph">Repository</a></span>
  </div>
 </header>
@@ -98,14 +98,78 @@ footer a{color:var(--muted)}
 <section aria-labelledby="changes-h">
  <h2 id="changes-h">Changes since last sweep</h2>
  <div class="card">
-  <p style="color:var(--muted);margin:0">No signal changes detected since 2026-12-31.</p>
+  <p style="margin:0 0 var(--s-2);font-size:0.8125rem;color:var(--muted);font-family:var(--mono)">
+   2027-01-01 &rarr; 2027-01-02
+  </p>
+  <ul style="margin:0;padding-left:var(--s-5)">
+    <li>
+     <span class="pill g" aria-label="updates_ok: better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>updates_ok</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      False &rarr; True
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="advisories_open: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>advisories_open</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      6 &rarr; 0
+     </span>
+    </li>
+    <li>
+     <span class="pill g" aria-label="Commits (90d): better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>Commits (90d)</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      1 &rarr; 3
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="Lines of code: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>Lines of code</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      17011 &rarr; 14759
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="Source LoC: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>Source LoC</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      12448 &rarr; 10196
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="Source + test files: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>Source + test files</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      78 &rarr; 73
+     </span>
+    </li>
+  </ul>
  </div>
 </section>
 
 <section aria-labelledby="sc-h">
  <div class="score-head">
   <h2 id="sc-h" style="margin:0">Trust scorecard</h2>
-  <div class="composite">Composite: 6/9 green</div>
+  <div class="composite">Composite: 7/9 green</div>
  </div>
  <div class="scorecard">
    <div class="check">
@@ -118,11 +182,11 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill r" aria-label="Security scans + dependency advisories: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 6 open advisories (OSV.dev): 1 critical, 2 moderate, 3 unknown</div></div>
+    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 0 open advisories across 110 locked dependencies (OSV.dev)</div></div>
    </div>
    <div class="check">
-    <span class="pill r" aria-label="Updates merged promptly: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">3 open PR(s), 3 from Dependabot; oldest 66 day(s) old</div></div>
+    <span class="pill g" aria-label="Updates merged promptly: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
+    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">No open PRs</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Signed release artifacts: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -134,7 +198,7 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill g" aria-label="SBOM published: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
-    <div class="body"><div class="lab">SBOM published</div><div class="note">SBOM published — 114 components</div></div>
+    <div class="body"><div class="lab">SBOM published</div><div class="note">SBOM published — 110 components</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Branch protection: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -211,57 +275,16 @@ footer a{color:var(--muted)}
  <div class="card">
   <dl class="kv">
    <dt>Open advisories</dt><dd>
-6 <span style="color:var(--muted);font-size:0.75rem">across 114 locked dependencies (OSV.dev)</span>   </dd>
+0 <span style="color:var(--muted);font-size:0.75rem">across 110 locked dependencies (OSV.dev)</span>   </dd>
    <dt>Maintenance notices</dt><dd>
 0   </dd>
    <dt>Fixed in 90d</dt><dd><span style="color:var(--muted)">not tracked</span></dd>
-   <dt>Open Dependabot PRs</dt><dd>3</dd>
+   <dt>Open Dependabot PRs</dt><dd>0</dd>
    <dt>Suppressions (total)</dt>
    <dd>
      <span style="color:var(--muted)">not inspected (sibling clone absent)</span>
    </dd>
   </dl>
-  <table class="grid" style="margin-top:var(--s-3)" aria-label="Open advisories against locked dependencies">
-   <thead><tr><th scope="col">Advisory</th><th scope="col">Package</th><th scope="col">Severity</th><th scope="col">Summary</th></tr></thead>
-   <tbody>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2" target="_blank" rel="noopener">GHSA-6q48-6c7w-9gw2</a></td>
-     <td data-h="Package">certifi 2026.5.20</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">certifi bundles emSign root CAs with compromised intermediate CA keys</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v" target="_blank" rel="noopener">GHSA-42vr-xj54-vc7v</a></td>
-     <td data-h="Package">pyjwt 2.14.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449" target="_blank" rel="noopener">GHSA-x33g-cr3x-6449</a></td>
-     <td data-h="Package">pyjwt 2.14.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0649" target="_blank" rel="noopener">RUSTSEC-2026-0649</a></td>
-     <td data-h="Package">serde_json 1.0.151</td>
-     <td data-h="Severity">unknown</td>
-     <td data-h="Summary">Deserializing RawValue from Map skips JSON validation</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0650" target="_blank" rel="noopener">RUSTSEC-2026-0650</a></td>
-     <td data-h="Package">serde_json 1.0.151</td>
-     <td data-h="Severity">unknown</td>
-     <td data-h="Summary">Parsing Value from untrusted input can overflow stack</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/RUSTSEC-2026-0659" target="_blank" rel="noopener">RUSTSEC-2026-0659</a></td>
-     <td data-h="Package">serde_json 1.0.151</td>
-     <td data-h="Severity">unknown</td>
-     <td data-h="Summary">Deserialization of `bool` in a map key can produce non-UTF-8 error message</td>
-    </tr>
-   </tbody>
-  </table>
   <p style="margin:var(--s-3) 0 0;color:var(--muted);font-size:0.75rem">
    Suppressions are markers that silence a linter, type-checker, or
    security scanner. See <a href="security.html#sup-h">security.html</a>
@@ -289,9 +312,9 @@ footer a{color:var(--muted)}
    <dt>Maintainers</dt><dd>1</dd>
    <dt>Commits 90d</dt>
    <dd>
-    1
-<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-graph Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,4.0 14.8,4.0 15.7,4.0 16.5,4.0 17.4,4.0 18.2,4.0 19.1,4.0 19.9,4.0 20.8,4.0 21.6,4.0 22.5,4.0 23.3,4.0 24.2,4.0 25.1,4.0 25.9,4.0 26.8,4.0 27.6,4.0 28.5,4.0 29.3,4.0 30.2,4.0 31.0,4.0 31.9,4.0 32.7,4.0 33.6,4.0 34.4,4.0 35.3,4.0 36.2,4.0 37.0,4.0 37.9,4.0 38.7,4.0 39.6,4.0 40.4,4.0 41.3,4.0 42.1,4.0 43.0,4.0 43.8,4.0 44.7,4.0 45.6,4.0 46.4,4.0 47.3,4.0 48.1,4.0 49.0,4.0 49.8,4.0 50.7,4.0 51.5,4.0 52.4,4.0 53.2,4.0 54.1,4.0 54.9,4.0 55.8,4.0 56.7,4.0 57.5,4.0 58.4,4.0 59.2,4.0 60.1,4.0 60.9,4.0 61.8,4.0 62.6,4.0 63.5,4.0 64.3,4.0 65.2,4.0 66.0,4.0 66.9,4.0 67.8,4.0 68.6,4.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,13.0 77.1,13.0 78.0,13.0"></polyline><circle cx="78.0" cy="13.0" r="1.5" fill="currentColor"></circle></svg>   </dd>
-   <dt>Releases 90d</dt><dd>—<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-graph Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
+    3
+<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-graph Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,4.0 14.0,4.0 14.8,4.0 15.7,4.0 16.5,4.0 17.4,4.0 18.2,4.0 19.1,4.0 19.9,4.0 20.8,4.0 21.6,4.0 22.5,4.0 23.3,4.0 24.2,4.0 25.1,4.0 25.9,4.0 26.8,4.0 27.6,4.0 28.5,4.0 29.3,4.0 30.2,4.0 31.0,4.0 31.9,4.0 32.7,4.0 33.6,4.0 34.4,4.0 35.3,4.0 36.2,4.0 37.0,4.0 37.9,4.0 38.7,4.0 39.6,4.0 40.4,4.0 41.3,4.0 42.1,4.0 43.0,4.0 43.8,4.0 44.7,4.0 45.6,4.0 46.4,4.0 47.3,4.0 48.1,4.0 49.0,4.0 49.8,4.0 50.7,4.0 51.5,4.0 52.4,4.0 53.2,4.0 54.1,4.0 54.9,4.0 55.8,4.0 56.7,4.0 57.5,4.0 58.4,4.0 59.2,4.0 60.1,4.0 60.9,4.0 61.8,4.0 62.6,4.0 63.5,4.0 64.3,4.0 65.2,4.0 66.0,4.0 66.9,4.0 67.8,4.0 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,13.0 76.3,13.0 77.1,13.0 78.0,11.0"></polyline><circle cx="78.0" cy="11.0" r="1.5" fill="currentColor"></circle></svg>   </dd>
+   <dt>Releases 90d</dt><dd>—<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-graph Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
   </dl>
  </div>
 </section>
@@ -300,7 +323,7 @@ footer a{color:var(--muted)}
  <h2 id="cm-h">Code surface area</h2>
  <div class="card">
    <div class="code-viz">
-    <svg class="activity-svg activity-stack" width="112" height="18" viewBox="0 0 112 18" role="img" aria-label="kaos-graph code surface: Python source 3656, Python tests 4563, Rust source 8792, Rust tests 0 lines"><rect x="0.5" y="4.5" width="111" height="9" rx="2" fill="none" stroke="var(--border)"></rect><rect x="1.0" y="5" width="23.6" height="8" fill="var(--primary)"></rect><rect x="24.6" y="5" width="29.5" height="8" fill="var(--accent)"></rect><rect x="54.1" y="5" width="56.9" height="8" fill="var(--aw-color-copper)"></rect></svg>
+    <svg class="activity-svg activity-stack" width="112" height="18" viewBox="0 0 112 18" role="img" aria-label="kaos-graph code surface: Python source 3656, Python tests 4563, Rust source 6540, Rust tests 0 lines"><rect x="0.5" y="4.5" width="111" height="9" rx="2" fill="none" stroke="var(--border)"></rect><rect x="1.0" y="5" width="27.2" height="8" fill="var(--primary)"></rect><rect x="28.2" y="5" width="34.0" height="8" fill="var(--accent)"></rect><rect x="62.3" y="5" width="48.7" height="8" fill="var(--aw-color-copper)"></rect></svg>
     <div class="code-legend" aria-hidden="true">
      <span><i class="sw py-src"></i>Py src</span>
      <span><i class="sw py-tests"></i>Py tests</span>
@@ -314,11 +337,11 @@ footer a{color:var(--muted)}
    <dt>Python tests (LoC)</dt>
    <dd>4,563 across 21 files</dd>
    <dt>Rust source (LoC)</dt>
-   <dd>8,792 across 25 files</dd>
+   <dd>6,540 across 20 files</dd>
    <dt>Rust tests (LoC)</dt>
    <dd>—</dd>
    <dt>Source lines of code</dt>
-   <dd>17,011 LoC<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-graph Lines of code: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,14.0 2.9,14.0 3.7,14.0 4.6,14.0 5.4,14.0 6.3,14.0 7.1,14.0 8.0,14.0 8.8,14.0 9.7,14.0 10.5,14.0 11.4,14.0 12.2,14.0 13.1,14.0 14.0,14.0 14.8,14.0 15.7,14.0 16.5,14.0 17.4,14.0 18.2,14.0 19.1,14.0 19.9,14.0 20.8,14.0 21.6,14.0 22.5,14.0 23.3,14.0 24.2,14.0 25.1,14.0 25.9,14.0 26.8,14.0 27.6,14.0 28.5,14.0 29.3,14.0 30.2,14.0 31.0,14.0 31.9,14.0 32.7,14.0 33.6,14.0 34.4,14.0 35.3,14.0 36.2,14.0 37.0,14.0 37.9,14.0 38.7,14.0 39.6,14.0 40.4,14.0 41.3,14.0 42.1,14.0 43.0,14.0 43.8,14.0 44.7,14.0 45.6,14.0 46.4,14.0 47.3,14.0 48.1,14.0 49.0,14.0 49.8,14.0 50.7,14.0 51.5,14.0 52.4,14.0 53.2,14.0 54.1,14.0 54.9,14.0 55.8,14.0 56.7,14.0 57.5,14.0 58.4,14.0 59.2,14.0 60.1,14.0 60.9,14.0 61.8,14.0 62.6,14.0 63.5,14.0 64.3,14.0 65.2,14.0 66.0,14.0 66.9,14.0 67.8,14.0 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
+   <dd>14,759 LoC<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-graph Lines of code: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,2.0 70.3,2.0 71.2,2.0 72.0,2.0 72.9,2.0 73.7,2.0 74.6,2.0 75.4,2.0 76.3,2.0 77.1,2.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
   </dl>
   <p style="color:var(--muted);font-size:0.75rem;margin-top:var(--s-3)">
    Counts non-blank, non-comment lines (sloc). Excludes <code>.venv</code>,
@@ -346,7 +369,7 @@ footer a{color:var(--muted)}
  </div>
  <div class="card">
   <ul>
-<li><a href="https://github.com/273v/kaos-graph">Repository</a></li><li><a href="https://pypi.org/project/kaos-graph/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-graph/actions/runs/52826056944">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-graph/actions/runs/52826057077">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-graph.json"><code>api/v1/package/kaos-graph.json</code> &mdash; downloadable evidence bundle</a></li>
+<li><a href="https://github.com/273v/kaos-graph">Repository</a></li><li><a href="https://pypi.org/project/kaos-graph/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-graph/actions/runs/53307705184">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-graph/actions/runs/53307705177">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-graph.json"><code>api/v1/package/kaos-graph.json</code> &mdash; downloadable evidence bundle</a></li>
   </ul>
  </div>
 </section>
@@ -367,7 +390,7 @@ footer a{color:var(--muted)}
 </div>
 
 <footer>
- Generated 2027-01-01 00:34 UTC
+ Generated 2027-01-02 16:18 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>

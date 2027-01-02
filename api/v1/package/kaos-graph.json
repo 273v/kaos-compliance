@@ -8,20 +8,20 @@
     "identity": {
       "pypi_version": "0.1.6",
       "pypi_url": "https://pypi.org/project/kaos-graph/0.1.6/",
-      "main_head_sha": "fd13115fa9338ad7cf886a5dfa77464a78e46b1f",
+      "main_head_sha": "c388c5c798fa5eaa9a76b2d1176077ac383930ed",
       "latest_tag": "v0.1.6",
       "latest_tag_sha": "38642dcae5dc4c93376bad546ffc88cdcf5357a3",
       "tag_at_head": false,
       "commits_past_tag": null,
       "repo_visibility": "public",
-      "last_commit_at": "2026-12-30T19:42:51Z"
+      "last_commit_at": "2027-01-02T14:03:02Z"
     },
     "ci": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826056944,
-      "workflow_run_url": "https://github.com/273v/kaos-graph/actions/runs/52826056944",
-      "head_sha": "fd13115fa9338ad7cf886a5dfa77464a78e46b1f",
-      "run_completed_at": "2026-12-30T19:44:32Z",
+      "workflow_run_id": 53307705184,
+      "workflow_run_url": "https://github.com/273v/kaos-graph/actions/runs/53307705184",
+      "head_sha": "c388c5c798fa5eaa9a76b2d1176077ac383930ed",
+      "run_completed_at": "2027-01-02T14:04:20Z",
       "matrix": [
         {
           "name": "test (linux-x64 / Python 3.14t)",
@@ -73,29 +73,29 @@
     },
     "security": {
       "workflow_conclusion": "success",
-      "workflow_run_id": 52826057077,
-      "workflow_run_url": "https://github.com/273v/kaos-graph/actions/runs/52826057077",
+      "workflow_run_id": 53307705177,
+      "workflow_run_url": "https://github.com/273v/kaos-graph/actions/runs/53307705177",
       "jobs": [
         {
           "name": "bandit (static security)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:43:08Z"
-        },
-        {
-          "name": "gitleaks (incremental)",
-          "conclusion": "success",
-          "status": "completed",
-          "completed_at": "2026-12-30T19:43:07Z"
+          "completed_at": "2027-01-02T14:03:19Z"
         },
         {
           "name": "vulture (dead-code scan)",
           "conclusion": "success",
           "status": "completed",
-          "completed_at": "2026-12-30T19:43:10Z"
+          "completed_at": "2027-01-02T14:03:14Z"
+        },
+        {
+          "name": "gitleaks (incremental)",
+          "conclusion": "success",
+          "status": "completed",
+          "completed_at": "2027-01-02T14:03:16Z"
         }
       ],
-      "run_completed_at": "2026-12-30T19:43:11Z",
+      "run_completed_at": "2027-01-02T14:03:19Z",
       "full_workflow_conclusion": "failure",
       "full_workflow_run_id": 52207602423,
       "full_workflow_run_url": "https://github.com/273v/kaos-graph/actions/runs/52207602423",
@@ -128,19 +128,15 @@
       "full_run_completed_at": "2026-12-28T02:13:56Z"
     },
     "open_prs": {
-      "count": 3,
-      "titles": [
-        "#71 build(deps): bump the cargo-minor group across 1 directory with 2 updates",
-        "#70 build(deps): bump the deps-minor group across 1 directory with 9 updates",
-        "#66 build(deps): bump the actions-all group across 1 directory with 7 updates"
-      ],
-      "oldest_age_days": 66,
-      "dependabot_count": 3
+      "count": 0,
+      "titles": [],
+      "oldest_age_days": null,
+      "dependabot_count": 0
     },
     "freshness": {
-      "days_since_last_commit": 1,
-      "days_since_last_release": 99,
-      "days_since_last_security_scan": 1
+      "days_since_last_commit": 0,
+      "days_since_last_release": 101,
+      "days_since_last_security_scan": 0
     },
     "supply_chain": {
       "pypi_version": "0.1.6",
@@ -177,16 +173,17 @@
         "total_count": 6
       },
       "sbom": {
-        "components_count": 114,
+        "components_count": 110,
         "license_breakdown": {
-          "MIT": 35,
+          "MIT": 34,
           "MPL-2.0": 1,
+          "MIT-0": 1,
           "BSD-3-Clause": 11,
           "Apache-2.0": 9,
           "Apache-2.0 OR BSD-3-Clause": 1,
           "Python-2.0": 2,
           "MIT OR Apache-2.0": 37,
-          "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0": 1,
+          "BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0": 1,
           "Apache-2.0 OR BSD-2-Clause": 1,
           "BSD-2-Clause": 1,
           "ISC": 1,
@@ -197,9 +194,7 @@
           "MIT OR Apache-2.0 OR LGPL-2.1-or-later": 1,
           "Apache-2.0 OR BSL-1.0": 1,
           "Apache-2.0 WITH LLVM-exception": 1,
-          "(MIT OR Apache-2.0) AND Unicode-3.0": 1,
-          "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT": 2,
-          "BSD-2-Clause OR Apache-2.0 OR MIT": 2
+          "(MIT OR Apache-2.0) AND Unicode-3.0": 1
         },
         "weak_copyleft": [
           "certifi",
@@ -212,55 +207,18 @@
       "errors": []
     },
     "governance": {
-      "dco_signoff_rate_90d": 0.0,
+      "dco_signoff_rate_90d": 0.333,
       "conventional_commits_rate_90d": 1.0,
       "verified_commit_ratio_90d": 1.0,
-      "commits_90d": 1,
+      "commits_90d": 3,
       "unique_committers_90d": 1,
       "branch_protection_enabled": true,
       "branch_protection_summary": {
         "source": "branches_api",
         "required_status_checks": {
-          "enforcement_level": "everyone",
-          "contexts": [
-            "bandit (static security)",
-            "vulture (dead-code scan)",
-            "quality",
-            "test",
-            "rust-test (no PyO3)",
-            "build",
-            "gitleaks (incremental)"
-          ],
-          "checks": [
-            {
-              "context": "bandit (static security)",
-              "app_id": 15368
-            },
-            {
-              "context": "vulture (dead-code scan)",
-              "app_id": 15368
-            },
-            {
-              "context": "quality",
-              "app_id": 15368
-            },
-            {
-              "context": "test",
-              "app_id": 15368
-            },
-            {
-              "context": "rust-test (no PyO3)",
-              "app_id": 15368
-            },
-            {
-              "context": "build",
-              "app_id": 15368
-            },
-            {
-              "context": "gitleaks (incremental)",
-              "app_id": 15368
-            }
-          ]
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
         },
         "required_pull_request_reviews": null,
         "required_signatures": null
@@ -274,8 +232,8 @@
         "NOTICE"
       ],
       "releases_90d": 0,
-      "median_pr_age_days": 24.71,
-      "open_pr_count": 3,
+      "median_pr_age_days": null,
+      "open_pr_count": 0,
       "open_issue_count": 0,
       "time_to_pypi_seconds_median": null,
       "errors": []
@@ -289,102 +247,26 @@
         "tests_count": 417
       },
       "rust": {
-        "src_loc": 8792,
+        "src_loc": 6540,
         "tests_loc": 0,
-        "src_files": 25,
+        "src_files": 20,
         "tests_files": 0,
-        "tests_count": 181
+        "tests_count": 178
       },
       "errors": []
     },
     "advisories": {
       "source": "osv.dev",
-      "scanned_components": 114,
-      "open": [
-        {
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "aliases": [
-            "CVE-2026-144304",
-            "PYSEC-2026-4320"
-          ],
-          "package": "certifi",
-          "version": "2026.5.20",
-          "ecosystem": "pypi",
-          "severity": "critical",
-          "informational": null,
-          "summary": "certifi bundles emSign root CAs with compromised intermediate CA keys",
-          "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
-        },
-        {
-          "id": "GHSA-42vr-xj54-vc7v",
-          "aliases": [
-            "CVE-2026-101918",
-            "PYSEC-2026-4141"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)",
-          "url": "https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v"
-        },
-        {
-          "id": "GHSA-x33g-cr3x-6449",
-          "aliases": [
-            "CVE-2026-102275",
-            "PYSEC-2026-4183"
-          ],
-          "package": "pyjwt",
-          "version": "2.14.0",
-          "ecosystem": "pypi",
-          "severity": "moderate",
-          "informational": null,
-          "summary": "PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion",
-          "url": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449"
-        },
-        {
-          "id": "RUSTSEC-2026-0649",
-          "aliases": [],
-          "package": "serde_json",
-          "version": "1.0.151",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Deserializing RawValue from Map skips JSON validation",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0649"
-        },
-        {
-          "id": "RUSTSEC-2026-0650",
-          "aliases": [],
-          "package": "serde_json",
-          "version": "1.0.151",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Parsing Value from untrusted input can overflow stack",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0650"
-        },
-        {
-          "id": "RUSTSEC-2026-0659",
-          "aliases": [],
-          "package": "serde_json",
-          "version": "1.0.151",
-          "ecosystem": "cargo",
-          "severity": "unknown",
-          "informational": null,
-          "summary": "Deserialization of `bool` in a map key can produce non-UTF-8 error message",
-          "url": "https://osv.dev/vulnerability/RUSTSEC-2026-0659"
-        }
-      ],
+      "scanned_components": 110,
+      "open": [],
       "notices": [],
       "counts": {
-        "critical": 1,
+        "critical": 0,
         "high": 0,
-        "moderate": 2,
+        "moderate": 0,
         "low": 0,
-        "unknown": 3,
-        "total": 6
+        "unknown": 0,
+        "total": 0
       },
       "errors": []
     },

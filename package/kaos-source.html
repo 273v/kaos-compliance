@@ -90,7 +90,7 @@ footer a{color:var(--muted)}
  <div class="triple">
   <span>License: Apache-2.0</span>
   <span>Runtime: Python 3.13+</span>
-  <span>Released: 2026-12-30</span>
+  <span>Released: 2027-01-02</span>
   <span><a href="https://github.com/273v/kaos-source">Repository</a></span>
  </div>
 </header>
@@ -98,14 +98,48 @@ footer a{color:var(--muted)}
 <section aria-labelledby="changes-h">
  <h2 id="changes-h">Changes since last sweep</h2>
  <div class="card">
-  <p style="color:var(--muted);margin:0">No signal changes detected since 2026-12-31.</p>
+  <p style="margin:0 0 var(--s-2);font-size:0.8125rem;color:var(--muted);font-family:var(--mono)">
+   2027-01-01 &rarr; 2027-01-02
+  </p>
+  <ul style="margin:0;padding-left:var(--s-5)">
+    <li>
+     <span class="pill g" aria-label="updates_ok: better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>updates_ok</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      False &rarr; True
+     </span>
+    </li>
+    <li>
+     <span class="pill r" aria-label="advisories_open: worse">
+      <span class="gly" aria-hidden="true">▼</span>
+      <span class="wd" aria-hidden="true">worse</span>
+     </span>
+     <strong>advisories_open</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      47 &rarr; 1
+     </span>
+    </li>
+    <li>
+     <span class="pill g" aria-label="Commits (90d): better">
+      <span class="gly" aria-hidden="true">▲</span>
+      <span class="wd" aria-hidden="true">better</span>
+     </span>
+     <strong>Commits (90d)</strong>:
+     <span style="font-family:var(--mono);color:var(--muted);font-size:0.8125rem">
+      1 &rarr; 3
+     </span>
+    </li>
+  </ul>
  </div>
 </section>
 
 <section aria-labelledby="sc-h">
  <div class="score-head">
   <h2 id="sc-h" style="margin:0">Trust scorecard</h2>
-  <div class="composite">Composite: 6/9 green</div>
+  <div class="composite">Composite: 7/9 green</div>
  </div>
  <div class="scorecard">
    <div class="check">
@@ -118,11 +152,11 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill r" aria-label="Security scans + dependency advisories: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 47 open advisories (OSV.dev): 6 critical, 24 high, 17 moderate</div></div>
+    <div class="body"><div class="lab">Security scans + dependency advisories</div><div class="note">security-light: success; security-full: failure; 1 open advisories (OSV.dev): 1 moderate</div></div>
    </div>
    <div class="check">
-    <span class="pill r" aria-label="Updates merged promptly: Fail"><span class="gly" aria-hidden="true">✗</span><span class="wd" aria-hidden="true">Fail</span></span>
-    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">2 open PR(s), 2 from Dependabot; oldest 66 day(s) old</div></div>
+    <span class="pill g" aria-label="Updates merged promptly: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
+    <div class="body"><div class="lab">Updates merged promptly</div><div class="note">No open PRs</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Signed release artifacts: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -134,7 +168,7 @@ footer a{color:var(--muted)}
    </div>
    <div class="check">
     <span class="pill g" aria-label="SBOM published: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
-    <div class="body"><div class="lab">SBOM published</div><div class="note">SBOM published — 59 components</div></div>
+    <div class="body"><div class="lab">SBOM published</div><div class="note">SBOM published — 58 components</div></div>
    </div>
    <div class="check">
     <span class="pill g" aria-label="Branch protection: Pass"><span class="gly" aria-hidden="true">✓</span><span class="wd" aria-hidden="true">Pass</span></span>
@@ -211,11 +245,11 @@ footer a{color:var(--muted)}
  <div class="card">
   <dl class="kv">
    <dt>Open advisories</dt><dd>
-47 <span style="color:var(--muted);font-size:0.75rem">across 59 locked dependencies (OSV.dev)</span>   </dd>
+1 <span style="color:var(--muted);font-size:0.75rem">across 58 locked dependencies (OSV.dev)</span>   </dd>
    <dt>Maintenance notices</dt><dd>
 0   </dd>
    <dt>Fixed in 90d</dt><dd><span style="color:var(--muted)">not tracked</span></dd>
-   <dt>Open Dependabot PRs</dt><dd>2</dd>
+   <dt>Open Dependabot PRs</dt><dd>0</dd>
    <dt>Suppressions (total)</dt>
    <dd>
      <span style="color:var(--muted)">not inspected (sibling clone absent)</span>
@@ -225,286 +259,10 @@ footer a{color:var(--muted)}
    <thead><tr><th scope="col">Advisory</th><th scope="col">Package</th><th scope="col">Severity</th><th scope="col">Summary</th></tr></thead>
    <tbody>
     <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-332p-7hrc-92wf" target="_blank" rel="noopener">GHSA-332p-7hrc-92wf</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5x8w-8jj5-q52h" target="_blank" rel="noopener">GHSA-5x8w-8jj5-q52h</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2" target="_blank" rel="noopener">GHSA-6q48-6c7w-9gw2</a></td>
-     <td data-h="Package">certifi 2026.4.22</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">certifi bundles emSign root CAs with compromised intermediate CA keys</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-8g5g-8vmr-9782" target="_blank" rel="noopener">GHSA-8g5g-8vmr-9782</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow in ImagingJpegDecode</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-v9pv-5gc8-w2m6" target="_blank" rel="noopener">GHSA-v9pv-5gc8-w2m6</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow multi-frame loaders can reuse stale native image storage after mode transitions</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-w889-685w-c8fh" target="_blank" rel="noopener">GHSA-w889-685w-c8fh</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">critical</td>
-     <td data-h="Summary">Pillow: Argument Injection in Ghostscript call, potentially leading into RCE</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-22hg-r758-rrw9" target="_blank" rel="noopener">GHSA-22hg-r758-rrw9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Infinite loop in MIC n_frames when the embedded TIFF</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-27h8-gf7j-v5hc" target="_blank" rel="noopener">GHSA-27h8-gf7j-v5hc</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-3j72-p6qg-6xp7" target="_blank" rel="noopener">GHSA-3j72-p6qg-6xp7</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: TarIO negative size field causes infinite CPU-spin loop</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-58r4-6rv3-gfh8" target="_blank" rel="noopener">GHSA-58r4-6rv3-gfh8</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Out-of-bounds access in _imagingmorph on a zero-width image</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-5xm2-6676-qcp9" target="_blank" rel="noopener">GHSA-5xm2-6676-qcp9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: APNG background disposal allocates full canvas before decompression bomb check</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-65qm-jvmh-6pqg" target="_blank" rel="noopener">GHSA-65qm-jvmh-6pqg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-78g4-xqwv-q3g8" target="_blank" rel="noopener">GHSA-78g4-xqwv-q3g8</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-7mwm-ghpf-9vrm" target="_blank" rel="noopener">GHSA-7mwm-ghpf-9vrm</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-9v9v-9qvf-h2hj" target="_blank" rel="noopener">GHSA-9v9v-9qvf-h2hj</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-c6hw-5grf-ff96" target="_blank" rel="noopener">GHSA-c6hw-5grf-ff96</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-cp9v-662q-vvx9" target="_blank" rel="noopener">GHSA-cp9v-662q-vvx9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-f2g6-542v-9j58" target="_blank" rel="noopener">GHSA-f2g6-542v-9j58</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-g4qv-2jxx-769h" target="_blank" rel="noopener">GHSA-g4qv-2jxx-769h</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-g7cr-3p24-7wf7" target="_blank" rel="noopener">GHSA-g7cr-3p24-7wf7</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-g842-9rc4-69pw" target="_blank" rel="noopener">GHSA-g842-9rc4-69pw</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-gg2r-wvfm-q9rx" target="_blank" rel="noopener">GHSA-gg2r-wvfm-q9rx</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: MSP RLE decoder expands a tiny file into unbounded memory</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-j4m9-6w36-pw47" target="_blank" rel="noopener">GHSA-j4m9-6w36-pw47</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Invalid free in FreeType glyph rendering when a stroker is active</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-jg86-v3jv-hrpm" target="_blank" rel="noopener">GHSA-jg86-v3jv-hrpm</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-mrfp-p49p-3hf2" target="_blank" rel="noopener">GHSA-mrfp-p49p-3hf2</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-p4wg-p73j-c528" target="_blank" rel="noopener">GHSA-p4wg-p73j-c528</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-pchr-8j38-3x4p" target="_blank" rel="noopener">GHSA-pchr-8j38-3x4p</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-q45j-58j2-45rg" target="_blank" rel="noopener">GHSA-q45j-58j2-45rg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xcvg-w56q-r89m" target="_blank" rel="noopener">GHSA-xcvg-w56q-r89m</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary">Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xvh5-g6gv-559v" target="_blank" rel="noopener">GHSA-xvh5-g6gv-559v</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">high</td>
-     <td data-h="Summary"> Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-24rc-8hj2-v98c" target="_blank" rel="noopener">GHSA-24rc-8hj2-v98c</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-254f-3936-288h" target="_blank" rel="noopener">GHSA-254f-3936-288h</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v" target="_blank" rel="noopener">GHSA-42vr-xj54-vc7v</a></td>
-     <td data-h="Package">pyjwt 2.14.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-4558-3h8r-v8xp" target="_blank" rel="noopener">GHSA-4558-3h8r-v8xp</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-462x-pgg6-55fp" target="_blank" rel="noopener">GHSA-462x-pgg6-55fp</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-4rm8-3hmm-39fg" target="_blank" rel="noopener">GHSA-4rm8-3hmm-39fg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-4rr5-89j8-mwwm" target="_blank" rel="noopener">GHSA-4rr5-89j8-mwwm</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-654x-cwwv-5j9c" target="_blank" rel="noopener">GHSA-654x-cwwv-5j9c</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-74r2-7ff9-mjj2" target="_blank" rel="noopener">GHSA-74r2-7ff9-mjj2</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-fc9g-5qg7-mf45" target="_blank" rel="noopener">GHSA-fc9g-5qg7-mf45</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Quadratic GIF comment copying during save</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-p8hx-v2p6-rp84" target="_blank" rel="noopener">GHSA-p8hx-v2p6-rp84</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-rfgq-q3w2-pmv2" target="_blank" rel="noopener">GHSA-rfgq-q3w2-pmv2</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Image.quantize() with empty palette leaks uninitialized stack memory</td>
-    </tr>
-    <tr>
      <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9" target="_blank" rel="noopener">GHSA-rr9w-vmjp-9cg9</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
+     <td data-h="Package">pillow 13.0.0</td>
      <td data-h="Severity">moderate</td>
      <td data-h="Summary">Pillow: ImageMath integer division and modulo can trigger a hardware exception</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-vx6w-vv9f-6gvg" target="_blank" rel="noopener">GHSA-vx6w-vv9f-6gvg</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-wqgw-9xfh-qf2g" target="_blank" rel="noopener">GHSA-wqgw-9xfh-qf2g</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449" target="_blank" rel="noopener">GHSA-x33g-cr3x-6449</a></td>
-     <td data-h="Package">pyjwt 2.14.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">PyJWT accepts inconsistent OKP x/d JWKs, causing public/private key identity confusion</td>
-    </tr>
-    <tr>
-     <td data-h="Advisory"><a href="https://osv.dev/vulnerability/GHSA-xgh8-jp6q-p5x8" target="_blank" rel="noopener">GHSA-xgh8-jp6q-p5x8</a></td>
-     <td data-h="Package">pillow 12.3.0</td>
-     <td data-h="Severity">moderate</td>
-     <td data-h="Summary">Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes</td>
     </tr>
    </tbody>
   </table>
@@ -535,9 +293,9 @@ footer a{color:var(--muted)}
    <dt>Maintainers</dt><dd>1</dd>
    <dt>Commits 90d</dt>
    <dd>
-    1
-<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-source Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,5.4 14.8,5.4 15.7,7.1 16.5,7.1 17.4,7.1 18.2,7.1 19.1,7.1 19.9,7.1 20.8,7.1 21.6,7.1 22.5,7.1 23.3,7.1 24.2,7.1 25.1,7.1 25.9,7.1 26.8,7.1 27.6,7.1 28.5,7.1 29.3,7.1 30.2,7.1 31.0,7.1 31.9,7.1 32.7,7.1 33.6,7.1 34.4,7.1 35.3,7.1 36.2,7.1 37.0,7.1 37.9,7.1 38.7,7.1 39.6,7.1 40.4,7.1 41.3,7.1 42.1,7.1 43.0,7.1 43.8,7.1 44.7,7.1 45.6,7.1 46.4,7.1 47.3,7.1 48.1,7.1 49.0,7.1 49.8,7.1 50.7,7.1 51.5,7.1 52.4,7.1 53.2,7.1 54.1,7.1 54.9,7.1 55.8,7.1 56.7,7.1 57.5,7.1 58.4,7.1 59.2,7.1 60.1,7.1 60.9,7.1 61.8,7.1 62.6,7.1 63.5,7.1 64.3,7.1 65.2,7.1 66.0,7.1 66.9,7.1 67.8,7.1 68.6,7.1 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,12.3 77.1,12.3 78.0,12.3"></polyline><circle cx="78.0" cy="12.3" r="1.5" fill="currentColor"></circle></svg>   </dd>
-   <dt>Releases 90d</dt><dd>—<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-source Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,2.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
+    3
+<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-source Commits 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,5.4 14.0,5.4 14.8,7.1 15.7,7.1 16.5,7.1 17.4,7.1 18.2,7.1 19.1,7.1 19.9,7.1 20.8,7.1 21.6,7.1 22.5,7.1 23.3,7.1 24.2,7.1 25.1,7.1 25.9,7.1 26.8,7.1 27.6,7.1 28.5,7.1 29.3,7.1 30.2,7.1 31.0,7.1 31.9,7.1 32.7,7.1 33.6,7.1 34.4,7.1 35.3,7.1 36.2,7.1 37.0,7.1 37.9,7.1 38.7,7.1 39.6,7.1 40.4,7.1 41.3,7.1 42.1,7.1 43.0,7.1 43.8,7.1 44.7,7.1 45.6,7.1 46.4,7.1 47.3,7.1 48.1,7.1 49.0,7.1 49.8,7.1 50.7,7.1 51.5,7.1 52.4,7.1 53.2,7.1 54.1,7.1 54.9,7.1 55.8,7.1 56.7,7.1 57.5,7.1 58.4,7.1 59.2,7.1 60.1,7.1 60.9,7.1 61.8,7.1 62.6,7.1 63.5,7.1 64.3,7.1 65.2,7.1 66.0,7.1 66.9,7.1 67.8,7.1 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,12.3 76.3,12.3 77.1,12.3 78.0,8.9"></polyline><circle cx="78.0" cy="8.9" r="1.5" fill="currentColor"></circle></svg>   </dd>
+   <dt>Releases 90d</dt><dd>—<svg class="spark" width="80" height="16" viewBox="0 0 80 16" role="img" aria-label="kaos-source Releases 90d: 90 days of history"><polyline fill="none" stroke="currentColor" stroke-width="1.25" points="2.0,2.0 2.9,2.0 3.7,2.0 4.6,2.0 5.4,2.0 6.3,2.0 7.1,2.0 8.0,2.0 8.8,2.0 9.7,2.0 10.5,2.0 11.4,2.0 12.2,2.0 13.1,2.0 14.0,2.0 14.8,2.0 15.7,2.0 16.5,2.0 17.4,2.0 18.2,2.0 19.1,2.0 19.9,2.0 20.8,2.0 21.6,2.0 22.5,2.0 23.3,2.0 24.2,2.0 25.1,2.0 25.9,2.0 26.8,2.0 27.6,2.0 28.5,2.0 29.3,2.0 30.2,2.0 31.0,2.0 31.9,2.0 32.7,2.0 33.6,2.0 34.4,2.0 35.3,2.0 36.2,2.0 37.0,2.0 37.9,2.0 38.7,2.0 39.6,2.0 40.4,2.0 41.3,2.0 42.1,2.0 43.0,2.0 43.8,2.0 44.7,2.0 45.6,2.0 46.4,2.0 47.3,2.0 48.1,2.0 49.0,2.0 49.8,2.0 50.7,2.0 51.5,2.0 52.4,2.0 53.2,2.0 54.1,2.0 54.9,2.0 55.8,2.0 56.7,2.0 57.5,2.0 58.4,2.0 59.2,2.0 60.1,2.0 60.9,2.0 61.8,2.0 62.6,2.0 63.5,2.0 64.3,2.0 65.2,2.0 66.0,2.0 66.9,2.0 67.8,2.0 68.6,14.0 69.5,14.0 70.3,14.0 71.2,14.0 72.0,14.0 72.9,14.0 73.7,14.0 74.6,14.0 75.4,14.0 76.3,14.0 77.1,14.0 78.0,14.0"></polyline><circle cx="78.0" cy="14.0" r="1.5" fill="currentColor"></circle></svg></dd>
   </dl>
  </div>
 </section>
@@ -592,7 +350,7 @@ footer a{color:var(--muted)}
  </div>
  <div class="card">
   <ul>
-<li><a href="https://github.com/273v/kaos-source">Repository</a></li><li><a href="https://pypi.org/project/kaos-source/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-source/actions/runs/52826290021">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-source/actions/runs/52826290056">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-source.json"><code>api/v1/package/kaos-source.json</code> &mdash; downloadable evidence bundle</a></li>
+<li><a href="https://github.com/273v/kaos-source">Repository</a></li><li><a href="https://pypi.org/project/kaos-source/">PyPI project</a></li><li><a href="https://github.com/273v/kaos-source/actions/runs/53309550331">Latest CI run</a></li><li><a href="https://github.com/273v/kaos-source/actions/runs/53309550374">Latest Security run</a></li><li><a href="methodology.html">Methodology</a></li>   <li><a href="api/v1/package/kaos-source.json"><code>api/v1/package/kaos-source.json</code> &mdash; downloadable evidence bundle</a></li>
   </ul>
  </div>
 </section>
@@ -613,7 +371,7 @@ footer a{color:var(--muted)}
 </div>
 
 <footer>
- Generated 2027-01-01 00:34 UTC
+ Generated 2027-01-02 16:18 UTC
  | Source: <a href="https://github.com/273v/kaos-compliance">github.com/273v/kaos-compliance</a>
  | Methodology: <a href="methodology.html">methodology.html</a>
  | Data: <a href="api/v1/snapshot.json">snapshot.json</a>
